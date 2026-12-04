@@ -1,0 +1,408 @@
+BlenderMCP addon registered
+Server thread started
+BlenderMCP server started on localhost:9876
+MCP_SERVER_STARTED
+Connected to client: ('127.0.0.1', 55726)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: ping
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 55732)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: get_scene_info
+Executing handler for get_scene_info
+Getting scene info...
+Scene info collected: 3 objects
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 43338)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Error in handler: {"exception_type": "TypeError", "message": "vector[index] = x: assigned value not a number", "traceback": "Traceback (most recent call last):\n  File \"/root/.config/blender/4.0/scripts/addons/blender_mcp.py\", line 2600, in execute_code\n    exec(code, namespace)\n  File \"<string>\", line 9, in <module>\n  File \"/home/user/bomb-clock/blender/bclib.py\", line 253, in build_eye\n    r = math.hypot(v.co.x, v.co.y); v.co.z = IRIS_Z + 0.45 * (1 - (r - PUPIL_R) / (IRIS_R - PUPIL_R)) ** 1.5\n                                    ^^^^^^\nTypeError: vector[index] = x: assigned value not a number\n"}
+Traceback (most recent call last):
+  File "/root/.config/blender/4.0/scripts/addons/blender_mcp.py", line 2600, in execute_code
+    exec(code, namespace)
+  File "<string>", line 9, in <module>
+  File "/home/user/bomb-clock/blender/bclib.py", line 253, in build_eye
+    r = math.hypot(v.co.x, v.co.y); v.co.z = IRIS_Z + 0.45 * (1 - (r - PUPIL_R) / (IRIS_R - PUPIL_R)) ** 1.5
+                                    ^^^^^^
+TypeError: vector[index] = x: assigned value not a number
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/.config/blender/4.0/scripts/addons/blender_mcp.py", line 1905, in _execute_command_internal
+    result = handler(**params)
+             ^^^^^^^^^^^^^^^^^
+  File "/root/.config/blender/4.0/scripts/addons/blender_mcp.py", line 2616, in execute_code
+    raise Exception(
+Exception: {"exception_type": "TypeError", "message": "vector[index] = x: assigned value not a number", "traceback": "Traceback (most recent call last):\n  File \"/root/.config/blender/4.0/scripts/addons/blender_mcp.py\", line 2600, in execute_code\n    exec(code, namespace)\n  File \"<string>\", line 9, in <module>\n  File \"/home/user/bomb-clock/blender/bclib.py\", line 253, in build_eye\n    r = math.hypot(v.co.x, v.co.y); v.co.z = IRIS_Z + 0.45 * (1 - (r - PUPIL_R) / (IRIS_R - PUPIL_R)) ** 1.5\n                                    ^^^^^^\nTypeError: vector[index] = x: assigned value not a number\n"}
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 38532)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Info: Total files 0 | Changed 0 | Failed 0
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 40960)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Error in handler: {"exception_type": "ModuleNotFoundError", "message": "No module named 'numpy'", "traceback": "Traceback (most recent call last):\n  File \"/root/.config/blender/4.0/scripts/addons/blender_mcp.py\", line 2600, in execute_code\n    exec(code, namespace)\n  File \"<string>\", line 431, in <module>\n  File \"<string>\", line 6, in _main\nModuleNotFoundError: No module named 'numpy'\n"}
+Traceback (most recent call last):
+  File "/root/.config/blender/4.0/scripts/addons/blender_mcp.py", line 2600, in execute_code
+    exec(code, namespace)
+  File "<string>", line 431, in <module>
+  File "<string>", line 6, in _main
+ModuleNotFoundError: No module named 'numpy'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/.config/blender/4.0/scripts/addons/blender_mcp.py", line 1905, in _execute_command_internal
+    result = handler(**params)
+             ^^^^^^^^^^^^^^^^^
+  File "/root/.config/blender/4.0/scripts/addons/blender_mcp.py", line 2616, in execute_code
+    raise Exception(
+Exception: {"exception_type": "ModuleNotFoundError", "message": "No module named 'numpy'", "traceback": "Traceback (most recent call last):\n  File \"/root/.config/blender/4.0/scripts/addons/blender_mcp.py\", line 2600, in execute_code\n    exec(code, namespace)\n  File \"<string>\", line 431, in <module>\n  File \"<string>\", line 6, in _main\nModuleNotFoundError: No module named 'numpy'\n"}
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 57364)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 50154)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Error: strokes set empty
+Error: strokes set empty
+Error: strokes set empty
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 50472)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+ERROR (bke.lib_id_delete): ./source/blender/blenkernel/intern/lib_id_delete.cc:395 id_delete: Deleting IMRender Result which still has 1 users (including 0 'extra' shallow users)
+
+ERROR (bke.lib_id): ./source/blender/blenkernel/intern/lib_id.cc:332 id_us_min: ID user decrement error: GREye (from '[Main]'): 0 <= 0
+Saved: '/home/user/bomb-clock/blender/look/probe/z_+26.00.png'
+Time: 00:05.34 (Saving: 00:00.01)
+
+Saved: '/home/user/bomb-clock/blender/look/probe/z_+20.00.png'
+Time: 00:04.79 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/z_+03.00.png'
+Time: 00:04.67 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/z_-02.00.png'
+Time: 00:04.53 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/z_-03.00.png'
+Time: 00:04.77 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/z_-03.30.png'
+Time: 00:04.56 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/z_-03.60.png'
+Time: 00:04.67 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/z_-04.00.png'
+Time: 00:04.07 (Saving: 00:00.01)
+
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 50470)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+ERROR (bke.lib_id_delete): ./source/blender/blenkernel/intern/lib_id_delete.cc:395 id_delete: Deleting IMRender Result which still has 1 users (including 0 'extra' shallow users)
+
+ERROR (bke.lib_id): ./source/blender/blenkernel/intern/lib_id.cc:332 id_us_min: ID user decrement error: GREye (from '[Main]'): 0 <= 0
+Saved: '/home/user/bomb-clock/blender/look/probe/z_+26.00.png'
+Time: 00:05.00 (Saving: 00:00.01)
+
+Saved: '/home/user/bomb-clock/blender/look/probe/z_+20.00.png'
+Time: 00:05.09 (Saving: 00:00.01)
+
+Saved: '/home/user/bomb-clock/blender/look/probe/z_+06.00.png'
+Time: 00:05.15 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/z_+01.00.png'
+Time: 00:04.59 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/z_-01.00.png'
+Time: 00:04.78 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/z_-01.30.png'
+Time: 00:04.93 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/z_-01.60.png'
+Time: 00:04.94 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/z_-02.00.png'
+Time: 00:04.88 (Saving: 00:00.01)
+
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 38740)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+ERROR (bke.lib_id_delete): ./source/blender/blenkernel/intern/lib_id_delete.cc:395 id_delete: Deleting IMRender Result which still has 1 users (including 0 'extra' shallow users)
+
+ERROR (bke.lib_id): ./source/blender/blenkernel/intern/lib_id.cc:332 id_us_min: ID user decrement error: GREye (from '[Main]'): 0 <= 0
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 41520)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Error: strokes set empty
+Error: strokes set empty
+Error: strokes set empty
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 54060)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Saved: '/home/user/bomb-clock/blender/look/f0_540.png'
+Time: 00:06.71 (Saving: 00:00.05)
+
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 58126)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+ERROR (bke.lib_id_delete): ./source/blender/blenkernel/intern/lib_id_delete.cc:395 id_delete: Deleting IMRender Result which still has 1 users (including 0 'extra' shallow users)
+
+ERROR (bke.lib_id): ./source/blender/blenkernel/intern/lib_id.cc:332 id_us_min: ID user decrement error: GREye (from '[Main]'): 0 <= 0
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 58138)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Saved: '/home/user/bomb-clock/blender/look/probe/f_000.png'
+Time: 00:06.81 (Saving: 00:00.01)
+
+Saved: '/home/user/bomb-clock/blender/look/probe/f_036.png'
+Time: 00:05.06 (Saving: 00:00.01)
+
+Saved: '/home/user/bomb-clock/blender/look/probe/f_040.png'
+Time: 00:05.12 (Saving: 00:00.01)
+
+Saved: '/home/user/bomb-clock/blender/look/probe/f_041.png'
+Time: 00:05.04 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/f_042.png'
+Time: 00:05.00 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/f_106.png'
+Time: 00:05.10 (Saving: 00:00.01)
+
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 38060)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+ERROR (bke.lib_id_delete): ./source/blender/blenkernel/intern/lib_id_delete.cc:395 id_delete: Deleting IMRender Result which still has 1 users (including 0 'extra' shallow users)
+
+ERROR (bke.lib_id): ./source/blender/blenkernel/intern/lib_id.cc:332 id_us_min: ID user decrement error: GREye (from '[Main]'): 0 <= 0
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 37630)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Saved: '/home/user/bomb-clock/blender/look/probe/f_000.png'
+Time: 00:04.94 (Saving: 00:00.01)
+
+Saved: '/home/user/bomb-clock/blender/look/probe/f_036.png'
+Time: 00:04.91 (Saving: 00:00.01)
+
+Saved: '/home/user/bomb-clock/blender/look/probe/f_040.png'
+Time: 00:04.96 (Saving: 00:00.01)
+
+Saved: '/home/user/bomb-clock/blender/look/probe/f_041.png'
+Time: 00:05.35 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/f_042.png'
+Time: 00:04.85 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/f_106.png'
+Time: 00:04.71 (Saving: 00:00.01)
+
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 55054)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+ERROR (bke.lib_id_delete): ./source/blender/blenkernel/intern/lib_id_delete.cc:395 id_delete: Deleting IMRender Result which still has 1 users (including 0 'extra' shallow users)
+
+ERROR (bke.lib_id): ./source/blender/blenkernel/intern/lib_id.cc:332 id_us_min: ID user decrement error: GREye (from '[Main]'): 0 <= 0
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 40592)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Saved: '/home/user/bomb-clock/blender/look/probe/f_000.png'
+Time: 00:05.04 (Saving: 00:00.01)
+
+Saved: '/home/user/bomb-clock/blender/look/probe/f_036.png'
+Time: 00:05.21 (Saving: 00:00.01)
+
+Saved: '/home/user/bomb-clock/blender/look/probe/f_040.png'
+Time: 00:05.36 (Saving: 00:00.01)
+
+Saved: '/home/user/bomb-clock/blender/look/probe/f_041.png'
+Time: 00:06.04 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/f_042.png'
+Time: 00:04.91 (Saving: 00:00.01)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/probe/f_106.png'
+Time: 00:04.84 (Saving: 00:00.01)
+
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 52458)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+ERROR (bke.lib_id_delete): ./source/blender/blenkernel/intern/lib_id_delete.cc:395 id_delete: Deleting IMRender Result which still has 1 users (including 0 'extra' shallow users)
+
+ERROR (bke.lib_id): ./source/blender/blenkernel/intern/lib_id.cc:332 id_us_min: ID user decrement error: GREye (from '[Main]'): 0 <= 0
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 39172)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: get_scene_info
+Executing handler for get_scene_info
+Getting scene info...
+Scene info collected: 10 objects
+Handler execution complete
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 41702)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/cull_44.png'
+Time: 00:07.29 (Saving: 00:00.07)
+
+Error: strokes set empty
+Saved: '/home/user/bomb-clock/blender/look/cull_100.png'
+Time: 00:07.92 (Saving: 00:00.08)
+
+Handler execution complete
+Client disconnected
+Client handler stopped

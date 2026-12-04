@@ -1,0 +1,21 @@
+{
+  "_doc": "Kinetic transitions and the case tracker. Read by remotion/src/motion.ts (picture) and audio/mix.py (foley). Times come from the scene table in cues.json; 'into' names the scene the transition leads into. pre/post = frames before/after the cut.",
+  "transitions": [
+    {"into": "S02", "kind": "split"},
+    {"into": "S03", "kind": "whip", "dir": "left", "pre": 4, "post": 4},
+    {"into": "S04", "kind": "dots", "angle": 135, "pre": 6, "post": 6, "ink": "INK"},
+    {"into": "S05", "kind": "slide", "pre": 8},
+    {"into": "S06", "kind": "zoom", "pre": 5, "post": 5, "focus": [540, 918]},
+    {"into": "S07", "kind": "whip", "dir": "right", "pre": 4, "post": 4},
+    {"into": "S08", "kind": "slide", "pre": 8},
+    {"into": "S09", "kind": "whip", "dir": "up", "pre": 4, "post": 4},
+    {"into": "S11", "kind": "slam", "post": 6},
+    {"into": "S11", "kind": "split"},
+    {"into": "S12", "kind": "whip", "dir": "left", "pre": 4, "post": 4},
+    {"into": "S13", "kind": "dots", "angle": 45, "pre": 6, "post": 6, "ink": "INK"}
+  ],
+  "exhibits": {"S01": "CASE 14-C", "S02": "EXHIBIT A", "S03": "EXHIBIT B", "S04": "EXHIBIT B", "S05": "EXHIBIT C", "S06": "EXHIBIT C",
+               "S07": "EXHIBIT D", "S08": "EXHIBIT E", "S09": "EXHIBIT F", "S10": "EXHIBIT G", "S11": "EXHIBIT H", "S12": "EXHIBIT I",
+               "S13": "EXHIBIT I", "S14": "EXHIBIT I"},
+  "case_back_in_s14": 140
+}

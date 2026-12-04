@@ -1,0 +1,17 @@
+{
+ "sections_beats": {
+  "groove": 10,
+  "full": 22,
+  "heart": 43,
+  "piano": 56,
+  "drums": 66,
+  "sweep": 70,
+  "resolve": 77,
+  "tail": 82
+ },
+ "stop_s": 37.6,
+ "freeze_s": 47.71,
+ "credits": [
+  "Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)"
+ ]
+}

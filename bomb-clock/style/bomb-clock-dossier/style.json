@@ -1,0 +1,13 @@
+{
+ "slug": "bomb-clock-dossier",
+ "en": "Bomb Clock Dossier",
+ "cn": "核弹时钟档案",
+ "based_on": "halftone-dossier",
+ "borrows": ["risograph"],
+ "size": "1080x1920",
+ "fps": 30,
+ "library_version": "439b98a",
+ "created": "2026-12-03",
+ "line": "A Cold War case file about your own body, printed on a risograph: paper world, three-plate halftone print, stamps and exhibits, vertical 9:16.",
+ "line_cn": "一份关于你自己身体的冷战档案，孔版印刷：纸张世界、三版网点套印、印章与证物编号，竖屏 9:16。"
+}

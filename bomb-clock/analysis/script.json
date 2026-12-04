@@ -1,0 +1,801 @@
+{
+ "lines": [
+  {
+   "id": "p01",
+   "scene": "S01",
+   "spoken": "There's carbon from a nuclear bomb test inside your eyes.",
+   "display": "There's carbon from a nuclear bomb test inside your eyes."
+  },
+  {
+   "id": "p02",
+   "scene": "S01",
+   "spoken": "Right now.",
+   "display": "Right now."
+  },
+  {
+   "id": "p03",
+   "scene": "S02",
+   "spoken": "Relax.",
+   "display": "Relax."
+  },
+  {
+   "id": "p04",
+   "scene": "S02",
+   "spoken": "The amount is tiny.",
+   "display": "The amount is tiny."
+  },
+  {
+   "id": "p05",
+   "scene": "S02",
+   "spoken": "It's also a clock.",
+   "display": "It's also a clock."
+  },
+  {
+   "id": "p06",
+   "scene": "S03",
+   "spoken": "Bomb tests from nineteen fifty-five to nineteen sixty-three nearly doubled the carbon fourteen in the air.",
+   "display": "Bomb tests from 1955 to 1963 nearly doubled the carbon-14 in the air."
+  },
+  {
+   "id": "p07",
+   "scene": "S04",
+   "spoken": "Plants soaked it up.",
+   "display": "Plants soaked it up."
+  },
+  {
+   "id": "p08",
+   "scene": "S04",
+   "spoken": "Cows ate the plants.",
+   "display": "Cows ate the plants."
+  },
+  {
+   "id": "p09",
+   "scene": "S04",
+   "spoken": "You ate both.",
+   "display": "You ate both."
+  },
+  {
+   "id": "p10",
+   "scene": "S05",
+   "spoken": "Every time one of your cells is born, it locks that year's carbon into its DNA.",
+   "display": "Every time one of your cells is born, it locks that year's carbon into its DNA."
+  },
+  {
+   "id": "p11",
+   "scene": "S05",
+   "spoken": "Like a receipt.",
+   "display": "Like a receipt."
+  },
+  {
+   "id": "p12",
+   "scene": "S06",
+   "spoken": "In two thousand five, a team in Sweden started reading the receipts.",
+   "display": "In 2005, a team in Sweden started reading the receipts."
+  },
+  {
+   "id": "p13",
+   "scene": "S07",
+   "spoken": "Fat cells?",
+   "display": "Fat cells?"
+  },
+  {
+   "id": "p14",
+   "scene": "S07",
+   "spoken": "One in ten gets replaced every year.",
+   "display": "One in ten gets replaced every year."
+  },
+  {
+   "id": "p15",
+   "scene": "S07",
+   "spoken": "Lose weight and they shrink.",
+   "display": "Lose weight and they shrink."
+  },
+  {
+   "id": "p16",
+   "scene": "S07",
+   "spoken": "They don't leave.",
+   "display": "They don't leave."
+  },
+  {
+   "id": "p17",
+   "scene": "S08",
+   "spoken": "Heart muscle?",
+   "display": "Heart muscle?"
+  },
+  {
+   "id": "p18",
+   "scene": "S08",
+   "spoken": "About one percent a year at twenty-five.",
+   "display": "About 1% a year at 25."
+  },
+  {
+   "id": "p19",
+   "scene": "S08",
+   "spoken": "Less than half of it ever gets replaced.",
+   "display": "Less than half of it ever gets replaced."
+  },
+  {
+   "id": "p20",
+   "scene": "S09",
+   "spoken": "The neurons at the back of your brain?",
+   "display": "The neurons at the back of your brain?"
+  },
+  {
+   "id": "p21",
+   "scene": "S09",
+   "spoken": "Same age as you.",
+   "display": "Same age as you."
+  },
+  {
+   "id": "p22",
+   "scene": "S10",
+   "spoken": "And the center of your eye lens?",
+   "display": "And the center of your eye lens?"
+  },
+  {
+   "id": "p23",
+   "scene": "S10",
+   "spoken": "Built around the day you were born.",
+   "display": "Built around the day you were born."
+  },
+  {
+   "id": "p24",
+   "scene": "S10",
+   "spoken": "Never swapped.",
+   "display": "Never swapped."
+  },
+  {
+   "id": "p25",
+   "scene": "S10",
+   "spoken": "Not once.",
+   "display": "Not once."
+  },
+  {
+   "id": "p26",
+   "scene": "S11",
+   "spoken": "So that new body every seven years thing?",
+   "display": "So that new-body-every-seven-years thing?"
+  },
+  {
+   "id": "p27",
+   "scene": "S11",
+   "spoken": "Your heart didn't get the memo.",
+   "display": "Your heart didn't get the memo."
+  },
+  {
+   "id": "p28",
+   "scene": "S12",
+   "spoken": "Here's the strange part.",
+   "display": "Here's the strange part."
+  },
+  {
+   "id": "p29",
+   "scene": "S12",
+   "spoken": "The signal is fading.",
+   "display": "The signal is fading."
+  },
+  {
+   "id": "p30",
+   "scene": "S13",
+   "spoken": "Babies born this decade barely carry it.",
+   "display": "Babies born this decade barely carry it."
+  },
+  {
+   "id": "p31",
+   "scene": "S14",
+   "spoken": "Which makes you part of the last few generations",
+   "display": "Which makes you part of the last few generations"
+  },
+  {
+   "id": "p32",
+   "scene": "S14",
+   "spoken": "with a birth year sealed inside your eyes.",
+   "display": "with a birth year sealed inside your eyes."
+  }
+ ],
+ "captions": [
+  {
+   "line": "p01",
+   "t0": 0,
+   "t1": 2,
+   "text": "There's carbon from",
+   "key": "carbon"
+  },
+  {
+   "line": "p02",
+   "t0": 0,
+   "t1": 1,
+   "text": "Right now.",
+   "key": "now"
+  },
+  {
+   "line": "p06",
+   "t0": 0,
+   "t1": 5,
+   "text": "Bomb tests from 1955",
+   "key": "1955"
+  },
+  {
+   "line": "p06",
+   "t0": 6,
+   "t1": 9,
+   "text": "to 1963",
+   "key": "1963"
+  },
+  {
+   "line": "p06",
+   "t0": 10,
+   "t1": 11,
+   "text": "nearly doubled",
+   "key": "doubled"
+  },
+  {
+   "line": "p06",
+   "t0": 12,
+   "t1": 14,
+   "text": "the carbon-14",
+   "key": "carbon-14"
+  },
+  {
+   "line": "p06",
+   "t0": 15,
+   "t1": 17,
+   "text": "in the air.",
+   "key": "air"
+  },
+  {
+   "line": "p07",
+   "t0": 1,
+   "t1": 3,
+   "text": "soaked it up.",
+   "key": "soaked"
+  },
+  {
+   "line": "p08",
+   "t0": 1,
+   "t1": 3,
+   "text": "ate the plants.",
+   "key": "ate"
+  },
+  {
+   "line": "p09",
+   "t0": 1,
+   "t1": 2,
+   "text": "ate both.",
+   "key": "both"
+  },
+  {
+   "line": "p10",
+   "t0": 0,
+   "t1": 1,
+   "text": "Every time",
+   "key": "time"
+  },
+  {
+   "line": "p10",
+   "t0": 2,
+   "t1": 5,
+   "text": "one of your cells",
+   "key": "cells"
+  },
+  {
+   "line": "p10",
+   "t0": 6,
+   "t1": 7,
+   "text": "is born,",
+   "key": "born"
+  },
+  {
+   "line": "p10",
+   "t0": 8,
+   "t1": 9,
+   "text": "it locks",
+   "key": "locks"
+  },
+  {
+   "line": "p10",
+   "t0": 10,
+   "t1": 12,
+   "text": "that year's carbon",
+   "key": "carbon"
+  },
+  {
+   "line": "p10",
+   "t0": 13,
+   "t1": 15,
+   "text": "into its DNA.",
+   "key": "DNA"
+  },
+  {
+   "line": "p11",
+   "t0": 0,
+   "t1": 2,
+   "text": "Like a receipt.",
+   "key": "receipt"
+  },
+  {
+   "line": "p12",
+   "t0": 4,
+   "t1": 7,
+   "text": "a team in Sweden",
+   "key": "Sweden"
+  },
+  {
+   "line": "p12",
+   "t0": 8,
+   "t1": 9,
+   "text": "started reading",
+   "key": "reading"
+  },
+  {
+   "line": "p12",
+   "t0": 10,
+   "t1": 11,
+   "text": "the receipts.",
+   "key": "receipts"
+  },
+  {
+   "line": "p13",
+   "t0": 0,
+   "t1": 1,
+   "text": "Fat cells?",
+   "key": "Fat"
+  },
+  {
+   "line": "p14",
+   "t0": 3,
+   "t1": 4,
+   "text": "gets replaced",
+   "key": "replaced"
+  },
+  {
+   "line": "p15",
+   "t0": 0,
+   "t1": 1,
+   "text": "Lose weight",
+   "key": "weight"
+  },
+  {
+   "line": "p17",
+   "t0": 0,
+   "t1": 1,
+   "text": "Heart muscle?",
+   "key": "Heart"
+  },
+  {
+   "line": "p20",
+   "t0": 0,
+   "t1": 1,
+   "text": "The neurons",
+   "key": "neurons"
+  },
+  {
+   "line": "p20",
+   "t0": 2,
+   "t1": 4,
+   "text": "at the back",
+   "key": "back"
+  },
+  {
+   "line": "p20",
+   "t0": 5,
+   "t1": 7,
+   "text": "of your brain?",
+   "key": "brain"
+  },
+  {
+   "line": "p22",
+   "t0": 0,
+   "t1": 2,
+   "text": "And the center",
+   "key": "center"
+  },
+  {
+   "line": "p22",
+   "t0": 3,
+   "t1": 6,
+   "text": "of your eye lens?",
+   "key": "lens"
+  },
+  {
+   "line": "p26",
+   "t0": 0,
+   "t1": 3,
+   "text": "So that new body",
+   "key": "body"
+  },
+  {
+   "line": "p27",
+   "t0": 0,
+   "t1": 2,
+   "text": "Your heart didn't",
+   "key": "heart"
+  },
+  {
+   "line": "p27",
+   "t0": 3,
+   "t1": 5,
+   "text": "get the memo.",
+   "key": "memo"
+  },
+  {
+   "line": "p28",
+   "t0": 0,
+   "t1": 3,
+   "text": "Here's the strange part.",
+   "key": "strange"
+  },
+  {
+   "line": "p29",
+   "t0": 0,
+   "t1": 3,
+   "text": "The signal is fading.",
+   "key": "fading"
+  },
+  {
+   "line": "p30",
+   "t0": 0,
+   "t1": 3,
+   "text": "Babies born this decade",
+   "key": "decade"
+  },
+  {
+   "line": "p30",
+   "t0": 4,
+   "t1": 6,
+   "text": "barely carry it.",
+   "key": "barely"
+  },
+  {
+   "line": "p31",
+   "t0": 0,
+   "t1": 2,
+   "text": "Which makes you",
+   "key": "you"
+  },
+  {
+   "line": "p31",
+   "t0": 3,
+   "t1": 4,
+   "text": "part of",
+   "key": "part"
+  }
+ ],
+ "marks": {
+  "S01_carbon": [
+   "p01",
+   1,
+   1
+  ],
+  "S01_nuclear": [
+   "p01",
+   4,
+   4
+  ],
+  "S01_bomb_test": [
+   "p01",
+   5,
+   6
+  ],
+  "S01_inside": [
+   "p01",
+   7,
+   7
+  ],
+  "S01_your": [
+   "p01",
+   8,
+   8
+  ],
+  "S01_eyes": [
+   "p01",
+   9,
+   9
+  ],
+  "S01_right_now": [
+   "p02",
+   0,
+   1
+  ],
+  "S02_relax": [
+   "p03",
+   0,
+   0
+  ],
+  "S02_tiny": [
+   "p04",
+   0,
+   3
+  ],
+  "S02_its_also_a": [
+   "p05",
+   0,
+   2
+  ],
+  "S02_clock": [
+   "p05",
+   3,
+   3
+  ],
+  "S03_bomb": [
+   "p06",
+   0,
+   1
+  ],
+  "S03_1955": [
+   "p06",
+   3,
+   5
+  ],
+  "S03_to": [
+   "p06",
+   6,
+   6
+  ],
+  "S03_1963": [
+   "p06",
+   7,
+   9
+  ],
+  "S03_doubled": [
+   "p06",
+   10,
+   11
+  ],
+  "S03_air": [
+   "p06",
+   12,
+   17
+  ],
+  "S04_plants": [
+   "p07",
+   0,
+   3
+  ],
+  "S04_cows": [
+   "p08",
+   0,
+   3
+  ],
+  "S04_you": [
+   "p09",
+   0,
+   0
+  ],
+  "S04_both": [
+   "p09",
+   1,
+   2
+  ],
+  "S05_every": [
+   "p10",
+   0,
+   1
+  ],
+  "S05_cells": [
+   "p10",
+   5,
+   5
+  ],
+  "S05_born": [
+   "p10",
+   7,
+   7
+  ],
+  "S05_locks": [
+   "p10",
+   9,
+   9
+  ],
+  "S05_carbon": [
+   "p10",
+   12,
+   12
+  ],
+  "S05_dna": [
+   "p10",
+   15,
+   15
+  ],
+  "S05_receipt": [
+   "p11",
+   0,
+   2
+  ],
+  "S06_2005": [
+   "p12",
+   0,
+   3
+  ],
+  "S06_team": [
+   "p12",
+   4,
+   7
+  ],
+  "S06_reading": [
+   "p12",
+   8,
+   9
+  ],
+  "S06_receipts": [
+   "p12",
+   10,
+   11
+  ],
+  "S07_fat": [
+   "p13",
+   0,
+   1
+  ],
+  "S07_one_in_ten": [
+   "p14",
+   0,
+   2
+  ],
+  "S07_every_year": [
+   "p14",
+   5,
+   6
+  ],
+  "S07_lose_weight": [
+   "p15",
+   0,
+   1
+  ],
+  "S07_shrink": [
+   "p15",
+   3,
+   4
+  ],
+  "S07_dont_leave": [
+   "p16",
+   0,
+   2
+  ],
+  "S08_heart": [
+   "p17",
+   0,
+   1
+  ],
+  "S08_one_percent": [
+   "p18",
+   0,
+   4
+  ],
+  "S08_25": [
+   "p18",
+   5,
+   7
+  ],
+  "S08_less_than_half": [
+   "p19",
+   0,
+   2
+  ],
+  "S08_ever": [
+   "p19",
+   5,
+   5
+  ],
+  "S08_replaced": [
+   "p19",
+   6,
+   7
+  ],
+  "S09_neurons": [
+   "p20",
+   0,
+   1
+  ],
+  "S09_brain": [
+   "p20",
+   5,
+   7
+  ],
+  "S09_same_age": [
+   "p21",
+   0,
+   3
+  ],
+  "S10_center": [
+   "p22",
+   0,
+   2
+  ],
+  "S10_lens": [
+   "p22",
+   3,
+   6
+  ],
+  "S10_built": [
+   "p23",
+   0,
+   0
+  ],
+  "S10_born": [
+   "p23",
+   4,
+   6
+  ],
+  "S10_never_swapped": [
+   "p24",
+   0,
+   1
+  ],
+  "S10_not_once": [
+   "p25",
+   0,
+   1
+  ],
+  "S11_so": [
+   "p26",
+   0,
+   0
+  ],
+  "S11_seven_years": [
+   "p26",
+   4,
+   6
+  ],
+  "S11_heart": [
+   "p27",
+   0,
+   1
+  ],
+  "S11_memo": [
+   "p27",
+   3,
+   5
+  ],
+  "S12_strange": [
+   "p28",
+   0,
+   3
+  ],
+  "S12_fading": [
+   "p29",
+   0,
+   3
+  ],
+  "S13_babies": [
+   "p30",
+   0,
+   3
+  ],
+  "S13_barely": [
+   "p30",
+   4,
+   4
+  ],
+  "S13_carry": [
+   "p30",
+   5,
+   6
+  ],
+  "S14_which": [
+   "p31",
+   0,
+   2
+  ],
+  "S14_last_few_generations": [
+   "p31",
+   5,
+   8
+  ],
+  "S14_birth_year": [
+   "p32",
+   0,
+   3
+  ],
+  "S14_sealed": [
+   "p32",
+   4,
+   4
+  ],
+  "S14_inside_your_eyes": [
+   "p32",
+   5,
+   7
+  ]
+ }
+}
