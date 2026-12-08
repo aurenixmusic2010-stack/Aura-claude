@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Day on Three Dollars · Farhan Siddiqui</title>
+<meta name="description" content="Writing sample by Farhan Siddiqui for The Borgen Project, told in a scrolling anime world.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+@property --sky1 { syntax: "<color>"; inherits: true; initial-value: #0B1340; }
+@property --sky2 { syntax: "<color>"; inherits: true; initial-value: #3A2A78; }
+@property --h1 { syntax: "<color>"; inherits: true; initial-value: #36488F; }
+@property --h2 { syntax: "<color>"; inherits: true; initial-value: #2A3A78; }
+@property --h3 { syntax: "<color>"; inherits: true; initial-value: #1E2A5A; }
+@property --stars { syntax: "<number>"; inherits: true; initial-value: 1; }
+@property --sunx { syntax: "<percentage>"; inherits: true; initial-value: 80%; }
+@property --suny { syntax: "<percentage>"; inherits: true; initial-value: 14%; }
+@property --sunc { syntax: "<color>"; inherits: true; initial-value: #FFF4C8; }
+
+:root {
+  --ink: #1D1530; --paper: #FFFDF8; --muted: #4B4463;
+  --pop: #FF4D8D; --sun: #FFD43B; --mint: #3DDCB4; --sky: #4CC9F0; --grape: #7B2CBF;
+  --ui: "M PLUS Rounded 1c", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Dela Gothic One", "M PLUS Rounded 1c", system-ui, sans-serif;
+  --serif: "Source Serif 4", Georgia, serif;
+  --bounce: cubic-bezier(.2, 1.55, .4, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--ui); color: var(--ink); background: #140a2e; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 8px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.sprite { position: absolute; width: 0; height: 0; }
+
+/* ---------------- world backdrop ---------------- */
+.world { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.world svg.layer { position: absolute; left: 0; width: 100%; will-change: transform; }
+.fx { position: fixed; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+.isl { animation: floaty 7s ease-in-out infinite; }
+.fx i { position: absolute; bottom: -20px; display: block; border-radius: 50%; animation: rise var(--dur) linear var(--delay) infinite; opacity: 0; }
+@keyframes rise { 0% { transform: translate3d(0, 0, 0) scale(.6); opacity: 0; } 10% { opacity: var(--o, .9); } 100% { transform: translate3d(var(--drift), -110vh, 0) scale(1); opacity: 0; } }
+
+[data-world="sky"] .world { background: linear-gradient(180deg, #170741 0%, #3B1388 30%, #8E2DE2 58%, #FF5FA2 82%, #FFB38A 100%); }
+[data-world="sky"] .grid-floor { position: absolute; left: -50%; right: -50%; bottom: -2px; height: 34vh; background:
+  repeating-linear-gradient(90deg, rgba(255,255,255,.0) 0 58px, rgba(125,249,255,.55) 58px 60px),
+  repeating-linear-gradient(0deg, rgba(255,255,255,0) 0 38px, rgba(255,120,200,.55) 38px 40px);
+  transform: perspective(380px) rotateX(62deg); transform-origin: 50% 100%; opacity: .55; animation: gridmove 3s linear infinite;
+  -webkit-mask-image: linear-gradient(to top, #000 30%, transparent 100%); mask-image: linear-gradient(to top, #000 30%, transparent 100%); }
+@keyframes gridmove { to { background-position: 0 0, 0 40px; } }
+[data-world="sky"] .fx i { background: radial-gradient(circle at 35% 35%, #FFF6C2, #FFC93C 60%, #E89B2A); border: 2px solid #7a4a12; }
+
+[data-world="lantern"] .world { background: linear-gradient(180deg, var(--sky1), var(--sky2)); transition: --sky1 1.4s ease, --sky2 1.4s ease, --h1 1.4s, --h2 1.4s, --h3 1.4s, --stars 1.4s, --sunx 1.6s ease, --suny 1.6s ease, --sunc 1.4s; }
+[data-world="lantern"] .stars { opacity: var(--stars); }
+[data-world="lantern"] .sun { position: absolute; left: var(--sunx); top: var(--suny); width: 120px; height: 120px; margin: -60px 0 0 -60px; border-radius: 50%; background: var(--sunc); box-shadow: 0 0 60px 20px color-mix(in srgb, var(--sunc) 60%, transparent), 0 0 0 4px rgba(255,255,255,.35) inset; }
+[data-world="lantern"] .fx i { background: radial-gradient(circle, #FFFBD0, #FFE45C 45%, rgba(255,228,92,0) 70%); box-shadow: 0 0 12px 4px rgba(255,230,120,.6); border: 0; }
+
+/* ---------------- top bar ---------------- */
+.topbar { position: fixed; top: 0; left: 0; right: 0; z-index: 20; display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: rgba(20, 10, 46, .62); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: #fff; }
+.fs { flex: 0 0 auto; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--sun); color: var(--ink); font-family: var(--display); font-size: .95rem; text-decoration: none; border: 2.5px solid var(--ink); box-shadow: 3px 3px 0 var(--pop); }
+.eps { display: flex; gap: 6px; flex: 1 1 auto; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.eps a { flex: 0 0 auto; text-decoration: none; font-weight: 800; font-size: .86rem; padding: 7px 12px; border-radius: 999px; color: #fff; border: 2px solid rgba(255,255,255,.35); }
+.eps a[aria-current="page"] { background: #fff; color: var(--ink); border-color: #fff; }
+.rt { flex: 0 0 auto; font-size: .8rem; font-weight: 700; opacity: .9; }
+.progress { position: absolute; left: 0; right: 0; bottom: -4px; height: 4px; }
+.progress i { display: block; height: 100%; width: 100%; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, #FF4D8D, #FFD43B, #3DDCB4, #4CC9F0, #B983FF); }
+@media (max-width: 560px) { .rt { display: none; } .eps a { padding: 7px 10px; font-size: .8rem; } }
+
+/* ---------------- hero ---------------- */
+main { position: relative; z-index: 2; }
+.hero { min-height: 100svh; display: grid; grid-template-columns: minmax(0, 620px) minmax(0, 420px); gap: 24px 40px; align-items: center; justify-content: center; padding: 96px 20px 60px; }
+.hero-copy { background: rgba(20, 10, 46, .66); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); color: #fff; border: 3px solid #fff; border-radius: 28px; padding: 28px 26px; box-shadow: 10px 10px 0 var(--pop); }
+.world-chip { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 14px; padding: 6px 14px; border-radius: 999px; background: var(--sun); color: var(--ink); font-weight: 800; font-size: .82rem; letter-spacing: .04em; border: 2.5px solid var(--ink); }
+.ep { margin: 0 0 8px; font-weight: 800; font-size: .9rem; letter-spacing: .12em; text-transform: uppercase; color: #7DF9FF; }
+.title { font-family: var(--display); font-weight: 400; font-size: clamp(2.2rem, 7.4vw, 4.2rem); line-height: 1.02; margin: 0 0 16px; letter-spacing: .01em;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF3A8 45%, #FFB3D9 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+  -webkit-text-stroke: 2px #1D1530; paint-order: stroke fill; filter: drop-shadow(4px 4px 0 #FF4D8D); text-wrap: balance; }
+.dek { font-family: var(--serif); font-style: italic; font-size: 1.25rem; line-height: 1.45; margin: 0 0 14px; }
+.by { margin: 0 0 14px; font-weight: 700; font-size: .92rem; color: rgba(255,255,255,.86); }
+.lore { margin: 0 0 20px; font-size: 1rem; line-height: 1.55; color: #FFE7F3; border-left: 4px solid var(--sun); padding-left: 12px; }
+.scroll-cue { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; border-radius: 999px; background: var(--pop); color: #fff; font-weight: 800; text-decoration: none; border: 3px solid #fff; box-shadow: 4px 4px 0 var(--ink); }
+.scroll-cue svg { width: 18px; height: 22px; animation: bob 1.4s ease-in-out infinite; }
+.hero-cast { position: relative; display: flex; flex-direction: column; align-items: center; }
+.hero-cast .chibi { width: min(78vw, 340px); height: auto; filter: drop-shadow(0 18px 18px rgba(0,0,0,.35)); animation: floaty 4s ease-in-out infinite; }
+.hero-cast .bubble { margin-bottom: 8px; max-width: 340px; }
+@media (max-width: 860px) {
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; padding: 70px 16px 40px; gap: 4px; }
+  .hero-cast { order: -1; flex-direction: row; align-items: flex-end; gap: 8px; width: 100%; max-width: 560px; margin: 0 auto; }
+  .hero-cast .chibi { order: -1; width: 132px; flex: 0 0 132px; }
+  .hero-cast .bubble { max-width: none; flex: 1 1 auto; margin-bottom: 36px; font-size: .95rem; padding: 20px 14px 12px; }
+  .hero-cast .role { display: none; }
+  .hero-copy { padding: 22px 18px; box-shadow: 7px 7px 0 var(--pop); }
+}
+
+/* ---------------- story beats ---------------- */
+.story { position: relative; padding: 20px 16px 40px; }
+.beat { display: grid; grid-template-columns: minmax(0, 680px) 290px; grid-template-areas: "panel cameo"; gap: 28px; justify-content: center; align-items: start; margin: 0 auto 64px; max-width: 1060px; }
+.beat.flip { grid-template-columns: 290px minmax(0, 680px); grid-template-areas: "cameo panel"; }
+.beat > .panel { grid-area: panel; }
+.beat > .cameo { grid-area: cameo; position: sticky; top: 16vh; }
+.panel { position: relative; z-index: 2; background: var(--paper); border: 3px solid var(--ink); border-radius: 24px; padding: 28px 26px 22px; box-shadow: 9px 9px 0 var(--tone, var(--pop)); }
+.panel::before { content: ""; position: absolute; inset: 0; border-radius: 21px; pointer-events: none; opacity: .06;
+  background: radial-gradient(circle, var(--ink) 1.2px, transparent 1.6px) 0 0 / 12px 12px; }
+.prose p { font-family: var(--serif); font-size: 1.125rem; line-height: 1.6; margin: 0 0 1em; max-width: 65ch; }
+.prose p:last-child { margin-bottom: 0; }
+.prose a { color: #6A1FB0; font-weight: 600; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.prose a:hover { background: #FFF0A8; }
+.tag { display: inline-block; margin: 0 0 14px; padding: 5px 14px; border-radius: 999px; background: var(--tone, var(--sun)); border: 2.5px solid var(--ink); font-family: var(--ui); font-weight: 800; font-size: .85rem; letter-spacing: .05em; text-transform: uppercase; transform: rotate(-2deg); }
+.prose .tag + p, .prose p + .tag { margin-top: 4px; }
+.prose p + .tag { margin-top: 10px; }
+@media (min-width: 700px) { .prose p { font-size: 1.1875rem; } .panel { padding: 34px 38px 28px; } }
+
+/* cameo: character + speech bubble */
+.cameo { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.char { position: relative; width: 100%; display: grid; place-items: center; transform: translateY(60px) scale(.4) rotate(-12deg); opacity: 0; }
+.char .chibi { width: 100%; max-width: 250px; height: auto; filter: drop-shadow(0 12px 10px rgba(0,0,0,.3)); }
+.beat.on .char { animation: pop .75s var(--bounce) forwards; }
+.beat.on .char .chibi { animation: floaty 3.6s ease-in-out .8s infinite; }
+.burst { position: absolute; inset: -8%; z-index: -1; opacity: 0; transform: scale(.2) rotate(0deg); }
+.beat.on .burst { animation: burst .9s ease-out forwards; }
+.bubble { position: relative; width: 100%; background: #fff; border: 3px solid var(--ink); border-radius: 22px; padding: 22px 16px 14px; box-shadow: 6px 6px 0 var(--tone, var(--pop)); font-weight: 700; font-size: 1.02rem; line-height: 1.42; transform-origin: 50% 100%; }
+.cameo .bubble { order: -1; transform: scale(.3); opacity: 0; }
+.beat.on .cameo .bubble { animation: bubblein .55s var(--bounce) .35s forwards; }
+.bubble::after { content: ""; position: absolute; left: 50%; bottom: -17px; width: 26px; height: 26px; margin-left: -13px; background: #fff; border-right: 3px solid var(--ink); border-bottom: 3px solid var(--ink); transform: rotate(45deg); border-bottom-right-radius: 6px; }
+.who { position: absolute; top: -15px; left: 14px; padding: 3px 12px; border-radius: 999px; background: var(--tone, var(--sun)); border: 2.5px solid var(--ink); font-weight: 800; font-size: .8rem; letter-spacing: .03em; }
+.bubble p { margin: 0; }
+.bubble .w { display: inline-block; opacity: 0; transform: translateY(6px); }
+.beat.on .bubble .w, .hero-cast .bubble .w { animation: word .3s ease-out forwards; animation-delay: calc(.55s + var(--i) * 45ms); }
+.role { font-size: .78rem; font-weight: 700; color: rgba(255,255,255,.9); background: rgba(20,10,46,.55); padding: 3px 10px; border-radius: 999px; margin-top: 2px; }
+@keyframes pop { 0% { transform: translateY(60px) scale(.4) rotate(-12deg); opacity: 0; } 60% { transform: translateY(-14px) scale(1.08) rotate(4deg); opacity: 1; } 100% { transform: none; opacity: 1; } }
+@keyframes burst { 0% { opacity: 0; transform: scale(.2) rotate(0deg); } 30% { opacity: 1; } 100% { opacity: 0; transform: scale(1.25) rotate(25deg); } }
+@keyframes bubblein { 0% { transform: scale(.3); opacity: 0; } 100% { transform: none; opacity: 1; } }
+@keyframes word { to { opacity: 1; transform: none; } }
+@keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes bob { 0%, 100% { transform: translateY(-3px); } 50% { transform: translateY(4px); } }
+
+/* svg character parts */
+.chibi .eye { transform-box: fill-box; transform-origin: center; animation: blink 5s infinite; }
+.chibi .waving { animation: wave 1.1s ease-in-out infinite; }
+.chibi .blinky { animation: glow 1.6s ease-in-out infinite; }
+.chibi .aura { animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.chibi .wing { transform-box: fill-box; animation: flap .5s ease-in-out infinite alternate; }
+.chibi .wing.l { transform-origin: 100% 60%; } .chibi .wing.r { transform-origin: 0% 60%; }
+@keyframes blink { 0%, 93%, 100% { transform: scaleY(1); } 95.5% { transform: scaleY(.08); } }
+@keyframes wave { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(14deg); } }
+@keyframes glow { 50% { opacity: .45; } }
+@keyframes pulse { 50% { transform: scale(1.06); opacity: .8; } }
+@keyframes flap { from { transform: rotate(-8deg); } to { transform: rotate(10deg); } }
+
+/* mobile: the character pops up above its panel and peeks over the edge */
+@media (max-width: 860px) {
+  .beat, .beat.flip { grid-template-columns: minmax(0, 1fr); grid-template-areas: "cameo" "panel"; gap: 0; margin-bottom: 44px; }
+  .beat > .cameo { position: relative; top: auto; flex-direction: row; align-items: flex-end; gap: 10px; margin-bottom: -26px; z-index: 1; }
+  .beat.flip > .cameo { flex-direction: row-reverse; }
+  .char { width: 124px; flex: 0 0 124px; }
+  .cameo .bubble { order: 0; flex: 1 1 auto; margin-bottom: 40px; font-size: .95rem; padding: 20px 14px 12px; }
+  .bubble::after { left: -12px; bottom: 22px; margin: 0; transform: rotate(135deg); }
+  .beat.flip .bubble::after { left: auto; right: -12px; transform: rotate(-45deg); }
+  .beat .role { display: none; }
+}
+
+/* ---------------- widgets ---------------- */
+.widget h2 { font-family: var(--display); font-weight: 400; font-size: 1.7rem; margin: 6px 0 6px; }
+.widget .lead { font-family: var(--serif); font-size: 1.0625rem; line-height: 1.55; margin: 0 0 18px; }
+.src { font-size: .8rem; line-height: 1.5; color: var(--muted); margin: 16px 0 0; font-weight: 500; }
+.src a { color: #6A1FB0; }
+.aid-read { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.aid-year { font-family: var(--display); font-size: 2.6rem; line-height: 1; }
+.aid-gni { text-align: right; }
+.aid-gni output { display: block; font-family: var(--display); font-size: 2.6rem; line-height: 1; color: #6A1FB0; }
+.aid-gni span { font-size: .85rem; color: var(--muted); font-weight: 700; }
+.track { position: relative; height: 46px; border-radius: 14px; border: 3px dashed #D9CFF0; margin-top: 6px; }
+.track.small { height: 22px; border-radius: 9px; }
+.fill { position: absolute; left: -3px; top: -3px; bottom: -3px; width: calc(100% + 6px); border-radius: 14px; border: 3px solid var(--ink); transform-origin: 0 50%; transition: transform .45s var(--bounce);
+  background: repeating-linear-gradient(-45deg, #FF8FC7 0 12px, #FF6FB5 12px 24px); }
+.track.small .fill { border-radius: 9px; background: linear-gradient(90deg, #7DF9FF, #4CC9F0); }
+.fill.hatched { background: repeating-linear-gradient(-45deg, #FF8FC7 0 6px, #fff 6px 12px); }
+.bar-label { display: flex; justify-content: space-between; font-size: .88rem; font-weight: 700; margin-top: 6px; }
+.aid-ctl { margin-top: 20px; }
+.aid-ctl label { display: block; font-weight: 800; font-size: .9rem; margin-bottom: 4px; }
+input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 44px; background: transparent; cursor: pointer; touch-action: none; }
+input[type="range"]::-webkit-slider-runnable-track { height: 12px; border-radius: 12px; border: 3px solid var(--ink); background: linear-gradient(90deg, #FFD43B var(--p, 0%), #EFE8FF var(--p, 0%)); }
+input[type="range"]::-moz-range-track { height: 12px; border-radius: 12px; border: 3px solid var(--ink); background: #EFE8FF; }
+input[type="range"]::-moz-range-progress { height: 12px; border-radius: 12px; background: #FFD43B; }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 34px; height: 34px; margin-top: -14px; border-radius: 50%; border: 3px solid var(--ink); background: radial-gradient(circle at 35% 35%, #FFF6C2, #FFC93C 60%); box-shadow: 0 3px 0 var(--ink); }
+input[type="range"]::-moz-range-thumb { width: 30px; height: 30px; border-radius: 50%; border: 3px solid var(--ink); background: #FFC93C; }
+.ticks { display: flex; justify-content: space-between; font-weight: 800; font-size: .85rem; color: var(--muted); }
+.aid-note { font-family: var(--serif); font-size: 1rem; line-height: 1.5; margin: 14px 0 0; min-height: 3em; }
+
+.wallet { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 16px; border-radius: 18px; border: 3px solid var(--ink); background: linear-gradient(135deg, #2B1066, #6A1FB0); color: #fff; }
+.wallet span { font-weight: 800; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; }
+.wallet output { font-family: var(--display); font-size: 2.2rem; color: #FFD43B; }
+.coins { display: flex; flex-wrap: wrap; gap: 4px; margin: 12px 0 16px; min-height: 34px; }
+.coins svg { width: 30px; height: 30px; transition: transform .35s var(--bounce), opacity .3s; }
+.coins svg.gone { transform: translateY(-16px) scale(.2); opacity: 0; }
+.items { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (min-width: 640px) { .items { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.item { width: 100%; min-height: 112px; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 10px 12px; border-radius: 16px; border: 3px solid var(--ink); background: #fff; text-align: left; cursor: pointer; font: inherit; box-shadow: 0 4px 0 var(--ink); transition: transform .15s, background .2s, opacity .2s; }
+.item:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
+.item svg { width: 42px; height: 42px; }
+.item .nm { font-size: .88rem; font-weight: 700; line-height: 1.25; }
+.item .pr { font-family: var(--display); font-size: 1rem; }
+.item[aria-pressed="true"] { background: #FFF0A8; }
+.item[aria-pressed="true"] .pr::before { content: "Bought · "; font-family: var(--ui); font-weight: 800; font-size: .85rem; }
+.item[aria-disabled="true"] { opacity: .42; box-shadow: none; cursor: not-allowed; }
+.item.shake { animation: shake .35s; }
+@keyframes shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+.game-end { margin: 16px 0 0; padding: 14px 16px; border-radius: 18px; border: 3px solid var(--ink); background: #1D1530; color: #fff; font-family: var(--serif); font-size: 1.125rem; line-height: 1.5; }
+.game-end small { display: block; margin-top: 6px; font-family: var(--ui); font-size: .86rem; color: #FFD9EC; }
+.btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 3px solid var(--ink); background: var(--sun); color: var(--ink); font: inherit; font-weight: 800; text-decoration: none; cursor: pointer; box-shadow: 3px 3px 0 var(--ink); }
+.btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.btn.alt { background: #7DF9FF; }
+
+/* ---------------- ending ---------------- */
+.ending { position: relative; z-index: 2; padding: 10px 16px 90px; }
+.end-panel { max-width: 900px; margin: 0 auto; }
+.end-panel h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 4px 0 10px; }
+.end-panel h3 { font-weight: 800; font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; margin: 26px 0 10px; color: #6A1FB0; }
+.end-panel .shows { font-family: var(--serif); font-size: 1.0625rem; line-height: 1.55; margin: 0; }
+.cast { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+.cast div { border: 3px solid var(--ink); border-radius: 18px; padding: 8px 10px 10px; background: #fff; text-align: center; box-shadow: 4px 4px 0 var(--tone); }
+.cast svg { width: 96px; height: 110px; }
+.cast b { display: block; font-size: .98rem; }
+.cast span { font-size: .8rem; color: var(--muted); font-weight: 700; }
+.dl { display: flex; gap: 10px; flex-wrap: wrap; }
+.sources { margin: 0; padding-left: 1.3em; font-size: .9rem; line-height: 1.5; font-weight: 500; }
+.sources li { margin-bottom: 8px; }
+.sources a { color: #6A1FB0; word-break: break-word; }
+.method { font-size: .85rem; line-height: 1.5; color: var(--muted); font-weight: 500; }
+.contact { font-family: var(--serif); font-size: 1.125rem; }
+.contact a { color: #6A1FB0; font-weight: 600; }
+.next-ep { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 28px; padding: 18px 20px; border-radius: 20px; border: 3px solid var(--ink); background: linear-gradient(120deg, #FF4D8D, #B983FF 55%, #4CC9F0); color: #fff; text-decoration: none; box-shadow: 6px 6px 0 var(--ink); }
+.next-ep small { display: block; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; font-size: .75rem; }
+.next-ep b { font-family: var(--display); font-weight: 400; font-size: 1.35rem; text-shadow: 2px 2px 0 var(--ink); }
+.next-ep svg { width: 30px; height: 30px; flex: 0 0 auto; }
+.foot { text-align: center; color: #fff; font-size: .85rem; margin-top: 26px; opacity: .85; }
+
+/* ---------------- reduced motion ---------------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+  .char, .cameo .bubble, .bubble .w { transform: none !important; opacity: 1 !important; }
+  .fx { display: none; }
+  .world svg.layer { transform: none !important; }
+}
+
+/* ---------------- print ---------------- */
+@media print {
+  body { background: #fff; }
+  .world, .fx, .topbar, .cameo, .hero-cast, .scroll-cue, .lore, .world-chip, .widget, .next-ep, .cast, .dl { display: none !important; }
+  .hero { min-height: 0; display: block; padding: 0; }
+  .hero-copy { background: none; color: #111; border: 0; box-shadow: none; padding: 0; backdrop-filter: none; }
+  .title { color: #111; -webkit-text-stroke: 0; filter: none; background: none; font-size: 26pt; }
+  .ep, .by { color: #333; }
+  .beat { display: block; margin: 0 0 8pt; }
+  .panel { border: 0; box-shadow: none; padding: 0; background: none; }
+  .panel::before { display: none; }
+  .prose p { font-size: 11.5pt; }
+  .tag { border: 0; background: none; padding: 0; transform: none; color: #6A1FB0; }
+}
+</style>
+</head>
+<body data-world="lantern">
+
+<svg class="sprite" aria-hidden="true" focusable="false"><title>Item icons</title><defs>
+    <symbol id="i-jug" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M44 30 v-9 a5 5 0 0 1 5 -5 h18 a5 5 0 0 1 5 5 v9" fill="none"/>
+      <rect x="80" y="18" width="12" height="14" rx="3" fill="#2E8C88"/>
+      <path d="M30 30 h52 l12 12 v58 a6 6 0 0 1 -6 6 h-58 a6 6 0 0 1 -6 -6 v-64 a6 6 0 0 1 6 -6z" fill="#F2A541"/>
+      <path d="M40 52 l38 38 M78 52 l-38 38" stroke-width="3.5" opacity=".35"/>
+      <path d="M36 44 h12" stroke="#F6F1E7" stroke-width="4"/></g></symbol>
+    <symbol id="i-bag" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M46 28 a14 14 0 0 1 28 0" fill="none"/>
+      <path d="M30 52 h-6 v30 h6 M90 52 h6 v30 h-6" fill="none"/>
+      <rect x="28" y="28" width="64" height="80" rx="20" fill="#2E8C88"/>
+      <rect x="38" y="68" width="44" height="30" rx="9" fill="#F6F1E7"/>
+      <path d="M38 78 h44"/><circle cx="60" cy="48" r="6" fill="#F2A541"/></g></symbol>
+    <symbol id="i-coins" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M8 108 h104"/>
+      <rect x="12" y="94" width="30" height="10" rx="5" fill="#F2A541"/><rect x="12" y="82" width="30" height="10" rx="5" fill="#F2A541"/><rect x="12" y="70" width="30" height="10" rx="5" fill="#F2A541"/><rect x="12" y="58" width="30" height="10" rx="5" fill="#F2A541"/><rect x="12" y="46" width="30" height="10" rx="5" fill="#F2A541"/><rect x="12" y="34" width="30" height="10" rx="5" fill="#F2A541"/>
+      <rect x="46" y="94" width="30" height="10" rx="5" fill="#F2A541"/><rect x="46" y="82" width="30" height="10" rx="5" fill="#F2A541"/><rect x="46" y="70" width="30" height="10" rx="5" fill="#F2A541"/>
+      <rect x="80" y="94" width="30" height="10" rx="5" fill="#F2A541"/>
+      <path d="M58 22 q24 0 36 30" fill="none" stroke="#2E8C88" stroke-width="5"/><path d="M84 48 l10 6 l4 -12" fill="none" stroke="#2E8C88" stroke-width="5"/></g></symbol>
+    <symbol id="i-lamp" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M26 36 L38 12 H94 L82 36 Z" fill="#2E8C88"/>
+      <path d="M53 12 l-12 24 M70 12 l-12 24 M32 24 H88" stroke-width="3" fill="none"/>
+      <path d="M60 36 v10"/>
+      <path d="M14 74 h-8 M114 74 h-8 M24 52 l-7 -5 M96 52 l7 -5 M24 96 l-7 5 M96 96 l7 5" stroke="#F2A541" stroke-width="5"/>
+      <path d="M40 48 h40 l-5 50 a8 8 0 0 1 -8 7 h-14 a8 8 0 0 1 -8 -7 z" fill="#F6F1E7"/>
+      <circle cx="60" cy="74" r="13" fill="#F2A541"/></g></symbol>
+    <symbol id="i-dome" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M60 14 v-6"/><rect x="54" y="14" width="12" height="12" rx="3" fill="#F2A541"/>
+      <path d="M34 56 a26 28 0 0 1 52 0 z" fill="#F6F1E7"/>
+      <path d="M60 30 v26 M48 33 q-5 10 -5 23 M72 33 q5 10 5 23" stroke-width="3" fill="none"/>
+      <rect x="34" y="56" width="52" height="12" fill="#F6F1E7"/>
+      <rect x="20" y="68" width="80" height="9" rx="2" fill="#2E8C88"/>
+      <path d="M28 77 V96 M39 77 V96 M50 77 V96 M60 77 V96 M70 77 V96 M81 77 V96 M92 77 V96" stroke-width="3.5"/>
+      <rect x="16" y="96" width="88" height="12" rx="2" fill="#F6F1E7"/><path d="M8 110 h104"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <circle cx="18" cy="38" r="8" fill="#F2A541"/><circle cx="102" cy="28" r="7" fill="#F2A541"/><circle cx="104" cy="62" r="5" fill="#F2A541"/>
+      <rect x="34" y="8" width="52" height="104" rx="11" fill="#2E8C88"/>
+      <rect x="41" y="20" width="38" height="72" rx="5" fill="#F6F1E7"/>
+      <circle cx="60" cy="42" r="12" fill="#F2A541"/><path d="M54 42 l4 5 l8 -9" fill="none" stroke-width="3.5"/>
+      <path d="M48 66 h24 M51 77 h18" stroke-width="3.5"/><circle cx="60" cy="102" r="3.5" fill="#F6F1E7"/></g></symbol>
+    <symbol id="i-pot" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M44 30 q-7 -8 0 -16 M60 26 q-7 -8 0 -16 M76 30 q-7 -8 0 -16" fill="none" stroke="#2E8C88"/>
+      <path d="M26 50 q34 -20 68 0 z" fill="#2E8C88"/><circle cx="60" cy="38" r="5" fill="#F2A541"/>
+      <path d="M26 62 h-10 M94 62 h10"/>
+      <path d="M24 52 h72 v36 a16 16 0 0 1 -16 16 h-40 a16 16 0 0 1 -16 -16 z" fill="#F2A541"/>
+      <path d="M36 66 h48" stroke="#F6F1E7"/></g></symbol>
+    <symbol id="i-bowl" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M26 60 q8 -30 34 -30 q26 0 34 30 z" fill="#F6F1E7"/>
+      <path d="M44 46 l4 2 M60 40 l4 1 M72 48 l4 -1 M52 54 l4 1 M66 56 l3 -2" stroke-width="3"/>
+      <path d="M16 60 h88 a44 40 0 0 1 -88 0 z" fill="#2E8C88"/>
+      <path d="M44 100 h32" /><path d="M30 72 h60" stroke="#F6F1E7" stroke-width="3.5" opacity=".7"/></g></symbol>
+    <symbol id="i-bus" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="12" y="26" width="96" height="60" rx="12" fill="#F2A541"/>
+      <rect x="20" y="36" width="22" height="18" rx="4" fill="#F6F1E7"/><rect x="49" y="36" width="22" height="18" rx="4" fill="#F6F1E7"/><rect x="78" y="36" width="22" height="18" rx="4" fill="#F6F1E7"/>
+      <path d="M12 68 h96" stroke="#2E8C88" stroke-width="6"/>
+      <circle cx="36" cy="88" r="10" fill="#0F1B2D"/><circle cx="84" cy="88" r="10" fill="#0F1B2D"/>
+      <path d="M8 104 h104" /></g></symbol>
+    <symbol id="i-soap" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <circle cx="38" cy="34" r="10" fill="#F6F1E7"/><circle cx="62" cy="22" r="6" fill="#F6F1E7"/><circle cx="84" cy="36" r="12" fill="#F6F1E7"/>
+      <rect x="20" y="56" width="80" height="44" rx="14" fill="#A9D8D4"/>
+      <path d="M36 70 q6 -4 12 0" fill="none" stroke="#F6F1E7" stroke-width="4"/></g></symbol>
+  </defs></svg>
+
+<div class="world" id="world" aria-hidden="true"></div>
+<div class="fx" id="fx" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="fs" href="#top" aria-label="Back to the top">FS</a>
+  <nav class="eps" aria-label="Episodes">
+    <a href="anime-1-explainer.html" id="ep1">Ep 1 · Explainer</a>
+    <a href="anime-2-narrative.html" id="ep2">Ep 2 · Narrative</a>
+  </nav>
+  <span class="rt" id="rt"></span>
+  <div class="progress" aria-hidden="true"><i id="prog"></i></div>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero"></section>
+  <article class="story" id="story" aria-labelledby="story-title"></article>
+  <section class="ending" id="ending"></section>
+</main>
+
+<script>
+const WORLD = "lantern";
+const DATA = /*DATA:START*/{"title":"A Day on Three Dollars","dek":"Spend one day below the poverty line. The money runs out before the day does.","words":735,"readMin":4,"paras":[{"hs":["5:00 a.m."],"p":"You wake up at 5, in the dark, because the line at the water kiosk is long by 6. Today you have three dollars. Everything your family needs has to fit inside it."},{"hs":[],"p":"The solar lamp on the shelf kept a little charge from yesterday's sun. In its weak light you find the two yellow jerrycans by the door and step outside. The air smells of wet earth and last night's cooking smoke. Somewhere down the road, a radio is already on."},{"hs":[],"p":"The three dollars come from the World Bank, which sets its poverty line in dollars adjusted for local prices. The line is meant to buy roughly what $3 bought in an American store in 2021. Here in western Kenya, by my math from <a href=\"https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=KE\" target=\"_blank\" rel=\"noopener\">World Bank price data<\/a>, that comes to about 160 shillings a day at 2025 prices, or about $1.24 at the bank's exchange rate. You are one of roughly <a href=\"https://unstats.un.org/sdgs/report/2026/Goal-01/\" target=\"_blank\" rel=\"noopener\">826 million people<\/a> living below that line."},{"hs":["6:00 a.m."],"p":"The kiosk charges by the jerrycan. You pay for two, and the coins leave your hand before the sun is fully up. One jerrycan rides on your head. The other pulls at your arm the whole way home, and the walk back takes longer than the walk there."},{"hs":[],"p":"Your daughter is awake when you return. She hands you a folded note from her teacher: the exam fee is due Friday. Pay part of it today, and tomorrow there may be no water money. Wait, and she may spend exam day sitting outside the classroom while the others write."},{"hs":[],"p":"The note goes into your pocket. Friday is three days away."},{"hs":["7:30 a.m."],"p":"Work, when it comes, is in town. Traders at the market pay people to carry sacks, and they pick whoever shows up early. The minibus gets you there on time, but the fare both ways eats most of what the water left you. Walk, and you keep the fare and arrive after the trucks are unloaded."},{"hs":[],"p":"You take the bus. That means no lunch."},{"hs":["1:00 p.m."],"p":"By midday the market smells of diesel and frying dough. A woman at a roadside stall turns mandazi in a black pan, and the smell follows you down the row. Your fingers find the coins in your pocket and count them. You don't buy one."},{"hs":["6:00 p.m."],"p":"On the way home you buy maize flour for ugali and a bunch of greens. That is dinner. Soap can wait another day. So can phone credit, though without it you will miss the call if a trader needs hands tomorrow."},{"hs":["9:00 p.m."],"p":"Your son coughs through dinner. The clinic is a bus ride away, and a visit costs the fare plus a day without pay. You decide to wait and see if it passes. You turn the lamp down to save the charge and run through tomorrow in your head: water, fare, flour, the fee."},{"hs":["The other morning"],"p":"Run the morning again with one difference. Your phone buzzes before dawn. A text says money has arrived, a large sum, all at once, and you can spend it on whatever you decide matters."},{"hs":[],"p":"For 10,500 households in Siaya county, in western Kenya, that text was real. Between 2014 and 2017, the nonprofit GiveDirectly sent each of them a one-time payment of $1,000 by mobile money, with no conditions attached. Researchers from UC Berkeley and the University of Oxford then tracked what followed, including data on more than 100,000 births."},{"hs":[],"p":"Among mothers who were pregnant when the money came, infant deaths fell 48 percent, <a href=\"https://cega.berkeley.edu/article/cash-transfers-cut-infant-mortality/\" target=\"_blank\" rel=\"noopener\">the researchers found<\/a>. Deaths before age five fell 45 percent. The team links the change to more hospital births, more rest for pregnant women and better nutrition, with the biggest gains in villages near a health clinic."},{"hs":[],"p":"The money traveled, too. An earlier study of the same payments found that neighbors who got nothing still gained, as the local economy grew by about $2.50 for every dollar sent. The infant results come from a working paper, and other researchers will test them. Still, the drop in deaths is on par with malaria prevention and routine vaccination, according to Berkeley's Center for Effective Global Action, and the program was never designed to save lives."},{"hs":[],"p":"Picture the morning again. You are in the water line at 5, same as always, with two yellow jerrycans. The exam fee is paid. Your son saw a nurse on Tuesday, and the cough is gone. For once, the three dollars only has to cover today."}],"sources":[{"html":"World Bank, World Development Indicators: PPP conversion factor, private consumption (Kenya, 2021: 42.43 shillings per international dollar), <a href=\"https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=KE\" target=\"_blank\" rel=\"noopener\">data.worldbank.org<\/a>; consumer price index (Kenya, 2021: 212.47; 2025: 267.83), <a href=\"https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=KE\" target=\"_blank\" rel=\"noopener\">data.worldbank.org<\/a>; official exchange rate (Kenya, 2025: 129.30 shillings per U.S. dollar), <a href=\"https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=KE\" target=\"_blank\" rel=\"noopener\">data.worldbank.org<\/a>"},{"html":"United Nations Statistics Division, <em>The Sustainable Development Goals Report 2026<\/em>, Goal 1. <a href=\"https://unstats.un.org/sdgs/report/2026/Goal-01/\" target=\"_blank\" rel=\"noopener\">unstats.un.org<\/a>"},{"html":"Center for Effective Global Action, UC Berkeley, \"Cash Transfers Dramatically Cut Infant Mortality in Kenya, New Research Finds,\" August 18, 2025. <a href=\"https://cega.berkeley.edu/article/cash-transfers-cut-infant-mortality/\" target=\"_blank\" rel=\"noopener\">cega.berkeley.edu<\/a>"}],"notes":["Note on the shilling figure: $3.00 x 42.43 (2021 PPP factor) x (267.83 / 212.47, CPI 2025 over 2021) = about 160 shillings a day. Divided by the 2025 exchange rate of 129.30, that is about $1.24.","The scenes in this piece are a composite written in the second person. No real person is quoted or described."]}/*DATA:END*/;
+/* Contact address, assembled at runtime so it is not stored as one plain string. */
+const CONTACT_EMAIL = ["aurenixmusic2010", "gmail.com"].join("@");
+
+(function () {
+  "use strict";
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const reduced = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ================= character maker =================
+     Parts-based chibi characters: hair style, bangs, colors, outfit, accessories, pose, expression. */
+  const OUT = "#2A1838";
+  let UID = 0;
+  function mix(a, b, t) {
+    const x = parseInt(a.slice(1), 16), y = parseInt(b.slice(1), 16);
+    const c = (s) => Math.round(((x >> s) & 255) * (1 - t) + ((y >> s) & 255) * t);
+    return "#" + ((1 << 24) | (c(16) << 16) | (c(8) << 8) | c(0)).toString(16).slice(1);
+  }
+  const dark = (h, t = 0.3) => mix(h, "#1a0f2e", t), light = (h, t = 0.45) => mix(h, "#ffffff", t);
+  function star(cx, cy, R, r, n = 5) {
+    let d = "";
+    for (let i = 0; i < n * 2; i++) { const a = (-90 + i * 180 / n) * Math.PI / 180, rr = i % 2 ? r : R; d += (i ? "L" : "M") + (cx + rr * Math.cos(a)).toFixed(1) + " " + (cy + rr * Math.sin(a)).toFixed(1); }
+    return d + "Z";
+  }
+  const SW = 'stroke="' + OUT + '" stroke-width="3.5" stroke-linejoin="round"';
+  const cap = (x1, y1, x2, y2, fill, w) =>
+    '<path d="M' + x1 + " " + y1 + " L" + x2 + " " + y2 + '" stroke="' + OUT + '" stroke-width="' + (w + 7) + '" stroke-linecap="round" fill="none"/>' +
+    '<path d="M' + x1 + " " + y1 + " L" + x2 + " " + y2 + '" stroke="' + fill + '" stroke-width="' + w + '" stroke-linecap="round" fill="none"/>';
+
+  const BACK = {
+    long: "M34 96 C26 40 62 14 100 14 C138 14 174 40 166 96 C170 140 174 180 168 214 C150 222 136 214 128 204 C120 214 80 214 72 204 C64 214 50 222 32 214 C26 180 30 140 34 96 Z",
+    bob: "M34 96 C28 38 64 12 100 12 C136 12 172 38 166 96 C168 124 162 142 150 152 C140 146 60 146 50 152 C38 142 32 124 34 96 Z",
+    twin: "M38 92 C32 40 64 14 100 14 C136 14 168 40 162 92 L158 118 L42 118 Z",
+    spiky: "M40 92 C34 44 60 16 100 16 C140 16 166 44 160 92 L166 110 L150 102 L152 122 L48 122 L50 102 L34 110 Z",
+    buns: "M36 96 C30 40 64 16 100 16 C136 16 170 40 164 96 C166 120 160 136 150 144 L50 144 C40 136 34 120 36 96 Z"
+  };
+  const TAILS = "M48 60 C8 70 0 142 18 208 C24 218 36 214 38 202 C36 172 40 140 54 108 Z|M152 60 C192 70 200 142 182 208 C176 218 164 214 162 202 C164 172 160 140 146 108 Z";
+  const SPIKES = "M64 28 L54 4 L80 18 L90 -4 L104 16 L120 0 L122 20 L146 8 L138 32 Z";
+  const BANGS = {
+    soft: "M40 100 C32 46 66 20 100 20 C134 20 168 46 160 100 C154 88 148 76 142 66 C140 74 134 80 124 82 C126 72 122 62 116 54 C112 66 102 76 90 80 C94 70 92 60 88 54 C82 66 72 76 60 80 C64 70 62 62 60 58 C52 70 46 84 40 100 Z",
+    spiky: "M40 100 C32 44 64 18 100 18 C136 18 168 44 160 100 L150 76 L146 88 L134 60 L126 82 L114 52 L104 80 L92 54 L84 80 L72 58 L64 84 L54 66 L50 86 Z",
+    part: "M40 100 C32 46 66 20 100 20 C134 20 168 46 160 100 C150 80 136 64 118 56 C124 66 124 74 120 82 C112 66 100 56 84 52 C74 62 64 74 58 84 C58 72 56 64 54 60 C48 72 42 86 40 100 Z"
+  };
+  const POSES = {
+    idle: [56, 198, 144, 198], wave: [56, 198, 160, 116], cheer: [38, 120, 162, 120],
+    point: [56, 198, 176, 156], hold: [84, 190, 116, 190], think: [58, 198, 114, 134]
+  };
+
+  function eyes(e, u, x) {
+    const Y = 96, P = [76, 124];
+    if (x === "happy" || x === "laugh") return P.map((c) => '<path d="M' + (c - 13) + " " + (Y + 5) + " Q" + c + " " + (Y - 12) + " " + (c + 13) + " " + (Y + 5) + '" fill="none" stroke="' + OUT + '" stroke-width="5" stroke-linecap="round"/>').join("");
+    if (x === "sleepy") return P.map((c) => '<path d="M' + (c - 12) + " " + (Y + 2) + " Q" + c + " " + (Y + 11) + " " + (c + 12) + " " + (Y + 2) + '" fill="none" stroke="' + OUT + '" stroke-width="5" stroke-linecap="round"/>').join("");
+    if (x === "star") return P.map((c) => '<g class="eye"><path d="' + star(c, Y + 3, 16, 7) + '" fill="' + e + '" ' + SW + '/><circle cx="' + (c - 3) + '" cy="' + (Y - 1) + '" r="3.5" fill="#fff"/></g>').join("");
+    const sm = x === "surprised";
+    return P.map((c, i) =>
+      '<g class="eye"><ellipse cx="' + c + '" cy="' + (Y + 2) + '" rx="14" ry="' + (sm ? 15 : 17) + '" fill="#fff"/>' +
+      '<ellipse cx="' + c + '" cy="' + (Y + 4) + '" rx="' + (sm ? 8 : 11.5) + '" ry="' + (sm ? 10 : 15) + '" fill="url(#ir-' + u + ')"/>' +
+      '<ellipse cx="' + c + '" cy="' + (Y + 5) + '" rx="' + (sm ? 3.5 : 5.2) + '" ry="' + (sm ? 5 : 7.5) + '" fill="' + OUT + '" opacity=".85"/>' +
+      '<circle cx="' + (c - 4) + '" cy="' + (Y - 3) + '" r="' + (sm ? 3.2 : 4.8) + '" fill="#fff"/><circle cx="' + (c + 4.5) + '" cy="' + (Y + 10) + '" r="2.2" fill="#fff" opacity=".9"/>' +
+      '<path d="M' + (c - 16) + " " + (Y - 9) + " Q" + c + " " + (Y - 21) + " " + (c + 16) + " " + (Y - 10) + '" fill="none" stroke="' + OUT + '" stroke-width="5" stroke-linecap="round"/>' +
+      '<path d="M' + (i ? c + 15 : c - 15) + " " + (Y - 10) + " l" + (i ? 6 : -6) + ' -5" stroke="' + OUT + '" stroke-width="3.5" stroke-linecap="round"/></g>').join("");
+  }
+  function mouth(x) {
+    if (["talk", "happy", "star", "laugh"].includes(x)) return '<path d="M89 121 Q100 141 111 121 Z" fill="#9B2C4A" ' + SW + '/><path d="M94 131 Q100 126 106 131 Q100 136 94 131 Z" fill="#FF8DA6"/>';
+    if (x === "sad") return '<path d="M92 131 Q100 123 108 131" fill="none" stroke="' + OUT + '" stroke-width="3.5" stroke-linecap="round"/>';
+    if (x === "surprised") return '<ellipse cx="100" cy="128" rx="5.5" ry="7" fill="#9B2C4A" ' + SW + '/>';
+    if (x === "determined") return '<path d="M91 127 Q100 123 109 127" fill="none" stroke="' + OUT + '" stroke-width="3.5" stroke-linecap="round"/>';
+    if (x === "worried") return '<path d="M90 128 q5 -5 10 0 q5 5 10 0" fill="none" stroke="' + OUT + '" stroke-width="3.5" stroke-linecap="round"/>';
+    if (x === "sleepy") return '<ellipse cx="100" cy="127" rx="4" ry="3.2" fill="#9B2C4A" stroke="' + OUT + '" stroke-width="2.5"/>';
+    return '<path d="M89 123 q5.5 6 11 0 q5.5 6 11 0" fill="none" stroke="' + OUT + '" stroke-width="3.5" stroke-linecap="round"/>';
+  }
+  function brows(x) {
+    let l = "M64 72 Q75 65 87 70", r = "M113 70 Q125 65 136 72";
+    if (x === "sad" || x === "worried") { l = "M64 71 L87 63"; r = "M113 63 L136 71"; }
+    if (x === "determined") { l = "M64 63 L87 71"; r = "M113 71 L136 63"; }
+    if (x === "surprised") { l = "M64 64 Q75 56 87 62"; r = "M113 62 Q125 56 136 64"; }
+    return '<path d="' + l + " " + r + '" fill="none" stroke="' + OUT + '" stroke-width="3.5" stroke-linecap="round"/>';
+  }
+  function face(c, u, x) {
+    let f = '<ellipse cx="64" cy="117" rx="10" ry="5.5" fill="#FF7FA8" opacity=".5"/><ellipse cx="136" cy="117" rx="10" ry="5.5" fill="#FF7FA8" opacity=".5"/>';
+    f += eyes(c.eye, u, x) + mouth(x);
+    if (x === "sad") f += '<path d="M60 110 q-7 11 0 15 q7 -4 0 -15z" fill="#8FD8FF" stroke="' + OUT + '" stroke-width="2"/>';
+    if (x === "worried") f += '<path d="M156 58 q-7 11 0 15 q7 -4 0 -15z" fill="#8FD8FF" stroke="' + OUT + '" stroke-width="2"/>';
+    return f;
+  }
+  function outfit(c) {
+    const t = c.top, a = c.accent;
+    let o = "";
+    if (c.outfit === "dress") o += '<path d="M58 198 Q100 188 142 198 L162 234 Q100 248 38 234 Z" fill="' + t + '" ' + SW + '/>';
+    o += '<path d="M66 160 Q100 148 134 160 L140 210 Q100 220 60 210 Z" fill="' + t + '" ' + SW + '/>';
+    if (c.outfit === "sailor") o += '<path d="M68 158 L100 190 L132 158 L122 153 L100 174 L78 153 Z" fill="#fff" ' + SW + '/><path d="M75 160 L100 184 L125 160" fill="none" stroke="' + a + '" stroke-width="3"/><path d="M90 178 L100 186 L110 178 L106 202 L100 193 L94 202 Z" fill="' + a + '" ' + SW + "/>";
+    if (c.outfit === "hoodie") o += '<path d="M66 162 Q100 138 134 162 Q100 154 66 162 Z" fill="' + dark(t, 0.15) + '" ' + SW + '/><path d="M92 160 v20 M108 160 v20" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M80 190 h40 l-4 16 h-32 z" fill="' + dark(t, 0.12) + '" ' + SW + "/>";
+    if (c.outfit === "dress") o += '<path d="M62 196 Q100 186 138 196" fill="none" stroke="' + a + '" stroke-width="6"/><circle cx="100" cy="192" r="6.5" fill="' + a + '" ' + SW + "/>";
+    if (c.outfit === "robe") o += '<path d="M100 152 L86 212 M100 152 L114 212" stroke="' + a + '" stroke-width="4"/><path d="M62 198 h76" stroke="' + a + '" stroke-width="7"/>';
+    return o;
+  }
+  const PROPS = {
+    note: '<rect x="84" y="166" width="32" height="40" rx="4" fill="#fff" ' + SW + '/><path d="M90 177 h20 M90 185 h20 M90 193 h13" stroke="#9AA3C0" stroke-width="2.5" stroke-linecap="round"/>',
+    phone: '<rect x="88" y="160" width="24" height="44" rx="6" fill="#6EE7C8" ' + SW + '/><rect x="92" y="166" width="16" height="27" rx="3" fill="#ECFFF8"/><path d="M95 180 l3.5 4 l7 -8" stroke="#0E9F7E" stroke-width="3" fill="none" stroke-linecap="round"/>',
+    lamp: '<path d="M82 168 L92 154 H120 L110 168 Z" fill="#3FB6B0" ' + SW + '/><path d="M88 170 h24 l-3 32 h-18 z" fill="#FFF6D6" ' + SW + '/><circle cx="100" cy="186" r="7" fill="#FFC93C"/>',
+    jug: '<path d="M83 168 h26 l9 9 v26 a4 4 0 0 1 -4 4 h-31 a4 4 0 0 1 -4 -4 v-31 a4 4 0 0 1 4 -4z" fill="#FFC93C" ' + SW + '/><rect x="110" y="158" width="9" height="11" rx="2" fill="#3FB6B0" ' + SW + "/>",
+    mega: '<path d="M170 150 L194 136 L194 178 L170 164 Z" fill="#FFD43B" ' + SW + "/>"
+  };
+  function accessories(c) {
+    const acc = c.acc || [], ac = c.accent;
+    let a = "";
+    if (acc.includes("glasses")) a += '<g fill="#fff" fill-opacity=".16" stroke="' + OUT + '" stroke-width="3.5"><rect x="56" y="80" width="40" height="32" rx="12"/><rect x="104" y="80" width="40" height="32" rx="12"/></g><path d="M96 92 h8" stroke="' + OUT + '" stroke-width="3.5"/>';
+    if (acc.includes("headphones")) a += '<path d="M36 94 C32 18 168 18 164 94" fill="none" stroke="' + OUT + '" stroke-width="13" stroke-linecap="round"/><path d="M36 94 C32 18 168 18 164 94" fill="none" stroke="' + ac + '" stroke-width="6.5" stroke-linecap="round"/><rect x="24" y="80" width="19" height="34" rx="8" fill="' + ac + '" ' + SW + '/><rect x="157" y="80" width="19" height="34" rx="8" fill="' + ac + '" ' + SW + "/>";
+    if (acc.includes("star")) a += '<path d="' + star(146, 50, 13, 5.5) + '" fill="#FFD84D" ' + SW + "/>";
+    if (acc.includes("drop")) a += '<path d="M148 34 q-12 17 0 24 q12 -7 0 -24z" fill="#7FD6FF" ' + SW + "/>";
+    if (acc.includes("panel")) a += '<g transform="rotate(-18 146 46)"><rect x="131" y="37" width="32" height="19" rx="3" fill="#3FB6B0" ' + SW + '/><path d="M141.5 37 v19 M152 37 v19 M131 46.5 h32" stroke="' + OUT + '" stroke-width="2"/></g>';
+    if (acc.includes("antenna")) a += '<path d="M112 22 Q118 2 134 -4" fill="none" stroke="' + OUT + '" stroke-width="3.5" stroke-linecap="round"/><circle cx="136" cy="-5" r="7" fill="' + ac + '" ' + SW + ' class="blinky"/>';
+    if (acc.includes("badge")) a += '<rect x="110" y="168" width="20" height="13" rx="3" fill="#fff" ' + SW + '/><path d="M114 173 h12 M114 177 h8" stroke="' + ac + '" stroke-width="2"/>';
+    return a;
+  }
+  function chibi(c, x = "smile", pose = "idle", label) {
+    const u = "c" + (++UID), h = c.hair, hands = POSES[pose] || POSES.idle;
+    const HF = 'fill="url(#hr-' + u + ')" ' + SW;
+    let g = '<defs><linearGradient id="ir-' + u + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + dark(c.eye, 0.55) + '"/><stop offset=".6" stop-color="' + c.eye + '"/><stop offset="1" stop-color="' + light(c.eye, 0.55) + '"/></linearGradient>' +
+      '<linearGradient id="hr-' + u + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + light(h, 0.2) + '"/><stop offset="1" stop-color="' + dark(h, 0.18) + '"/></linearGradient>' +
+      (c.glow ? '<radialGradient id="gl-' + u + '"><stop offset="0" stop-color="' + c.glow + '" stop-opacity=".8"/><stop offset="1" stop-color="' + c.glow + '" stop-opacity="0"/></radialGradient>' : "") + "</defs>";
+    if (c.glow) g += '<circle class="aura" cx="100" cy="118" r="116" fill="url(#gl-' + u + ')"/>';
+    if ((c.acc || []).includes("wings")) g += '<ellipse class="wing l" cx="52" cy="160" rx="34" ry="20" transform="rotate(-25 52 160)" fill="#E9FBFF" fill-opacity=".85" ' + SW + '/><ellipse class="wing r" cx="148" cy="160" rx="34" ry="20" transform="rotate(25 148 160)" fill="#E9FBFF" fill-opacity=".85" ' + SW + "/>";
+    if (c.style === "buns") g += '<circle cx="56" cy="24" r="21" ' + HF + '/><circle cx="144" cy="24" r="21" ' + HF + "/>";
+    if (c.style === "twin") TAILS.split("|").forEach((d) => { g += '<path d="' + d + '" ' + HF + "/>"; });
+    g += '<path d="' + BACK[c.style] + '" ' + HF + "/>";
+    if (c.style === "twin") g += '<circle cx="50" cy="62" r="8" fill="' + c.accent + '" ' + SW + '/><circle cx="150" cy="62" r="8" fill="' + c.accent + '" ' + SW + "/>";
+    if (c.style === "spiky") g += '<path d="' + SPIKES + '" ' + HF + "/>";
+    g += cap(90, 212, 88, 232, c.legs || "#3B2F63", 10) + cap(110, 212, 112, 232, c.legs || "#3B2F63", 10);
+    g += '<ellipse cx="86" cy="238" rx="11.5" ry="6.5" fill="' + (c.shoes || "#FF6B9A") + '" ' + SW + '/><ellipse cx="114" cy="238" rx="11.5" ry="6.5" fill="' + (c.shoes || "#FF6B9A") + '" ' + SW + "/>";
+    g += '<path d="M91 138 L91 156 L109 156 L109 138 Z" fill="' + c.skin + '" ' + SW + "/>";
+    g += outfit(c);
+    g += '<path d="M44 86 C44 46 70 30 100 30 C130 30 156 46 156 86 C156 118 134 146 100 146 C66 146 44 118 44 86 Z" fill="' + c.skin + '" ' + SW + "/>";
+    g += '<g class="face">' + face(c, u, x) + "</g>";
+    g += '<path d="' + BANGS[c.bangs || "soft"] + '" ' + HF + "/>";
+    g += '<path d="M60 50 Q74 38 92 35 M110 35 Q126 37 140 47" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="5" stroke-linecap="round"/>';
+    g += brows(x) + accessories(c);
+    g += '<g class="arm-l">' + cap(70, 164, hands[0], hands[1], c.top, 11) + "</g>";
+    g += '<g class="arm-r' + (pose === "wave" ? " waving" : "") + '" style="transform-origin:130px 164px">' + cap(130, 164, hands[2], hands[3], c.top, 11) +
+      '<circle cx="' + hands[2] + '" cy="' + hands[3] + '" r="7.5" fill="' + c.skin + '" ' + SW + "/></g>";
+    if (c.prop && (pose === "hold")) g += PROPS[c.prop];
+    if (pose === "point" && c.prop === "mega") g += PROPS.mega;
+    g += '<circle cx="' + hands[0] + '" cy="' + hands[1] + '" r="7.5" fill="' + c.skin + '" ' + SW + "/>";
+    if (pose === "hold") g += '<circle cx="' + hands[2] + '" cy="' + hands[3] + '" r="7.5" fill="' + c.skin + '" ' + SW + "/>";
+    return '<svg class="chibi" viewBox="0 -14 200 266" role="img" aria-labelledby="t-' + u + '"><title id="t-' + u + '">' + esc(label || c.name) + "</title>" + g + "</svg>";
+  }
+  /* coin spirit mascot */
+  function coin(c, x = "smile", label, size = 1) {
+    const u = "m" + (++UID);
+    let g = '<defs><linearGradient id="ir-' + u + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B1D05"/><stop offset=".6" stop-color="#8A4B12"/><stop offset="1" stop-color="#E0A060"/></linearGradient>' +
+      '<radialGradient id="cb-' + u + '" cx=".35" cy=".3"><stop offset="0" stop-color="#FFF6C2"/><stop offset=".55" stop-color="#FFC93C"/><stop offset="1" stop-color="#F09A1A"/></radialGradient></defs>';
+    g += '<g class="coin-body" style="transform-origin:100px 150px;transform:scale(' + size + ')">';
+    g += '<ellipse class="wing l" cx="38" cy="128" rx="30" ry="17" transform="rotate(-22 38 128)" fill="#fff" ' + SW + '/><ellipse class="wing r" cx="162" cy="128" rx="30" ry="17" transform="rotate(22 162 128)" fill="#fff" ' + SW + "/>";
+    g += '<path d="M100 84 q-6 -20 -24 -22 q14 -4 22 10 q6 -18 24 -14 q-16 6 -22 26" fill="#5BD49A" ' + SW + "/>";
+    g += '<circle cx="100" cy="148" r="64" fill="url(#cb-' + u + ')" ' + SW + '/><circle cx="100" cy="148" r="50" fill="none" stroke="#E08A12" stroke-width="5" opacity=".75"/>';
+    g += '<path d="M60 118 Q72 96 98 92" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="7" stroke-linecap="round"/>';
+    g += '<g transform="translate(0 50)">' + face({ eye: "#8A4B12" }, u, x) + brows(x) + "</g>";
+    g += "</g>";
+    return '<svg class="chibi coin" viewBox="0 -14 200 266" role="img" aria-labelledby="t-' + u + '"><title id="t-' + u + '">' + esc(label || c.name) + "</title>" + g + "</svg>";
+  }
+  function miniCoin(i) {
+    return '<svg viewBox="0 0 40 40" aria-hidden="true"><title>Coin</title><circle cx="20" cy="20" r="16" fill="#FFC93C" stroke="' + OUT + '" stroke-width="3"/><circle cx="20" cy="20" r="11" fill="none" stroke="#E08A12" stroke-width="2.5"/><circle cx="15" cy="19" r="2.2" fill="' + OUT + '"/><circle cx="25" cy="19" r="2.2" fill="' + OUT + '"/><path d="M16.5 25 q3.5 3 7 0" stroke="' + OUT + '" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
+  }
+  function burst(color) {
+    let d = "";
+    for (let i = 0; i < 16; i++) { const a = i * Math.PI / 8, r1 = 60, r2 = i % 2 ? 92 : 100; d += "M" + (100 + r1 * Math.cos(a)).toFixed(1) + " " + (100 + r1 * Math.sin(a)).toFixed(1) + " L" + (100 + r2 * Math.cos(a)).toFixed(1) + " " + (100 + r2 * Math.sin(a)).toFixed(1) + " "; }
+    return '<svg class="burst" viewBox="0 0 200 200" aria-hidden="true"><title>Pop</title><path d="' + d + '" stroke="' + color + '" stroke-width="7" stroke-linecap="round"/><path d="' + star(100, 100, 30, 12, 4) + '" fill="#fff" opacity=".9"/></svg>';
+  }
+
+  /* ================= the two worlds ================= */
+  const WORLDS = {
+    sky: {
+      file: "anime-1-explainer.html", other: "anime-2-narrative.html", otherTitle: "A Day on Three Dollars", ep: 1,
+      chip: "World 01 · Sky Ledger", kind: "News explainer",
+      lore: "In the Sky Ledger, every coin has a spirit, and the spirits remember what the money did. In 2025, a lot of them got smaller.",
+      shows: "A news explainer: a reported case up top, then the numbers, then fixes and one clear ask. Every figure links to a source, and every line the characters say comes from the reporting.",
+      cast: {
+        kiko: { name: "Kiko", role: "Cloud reporter", style: "twin", bangs: "soft", hair: "#FF7EB6", eye: "#00A6D6", skin: "#FFE0C7", outfit: "sailor", top: "#3B5BDB", accent: "#3DDCB4", acc: ["glasses", "badge"], prop: "note", tone: "#7DF9FF" },
+        ren: { name: "Ren", role: "Hill sprinter", style: "spiky", bangs: "spiky", hair: "#FF9F1C", eye: "#E85D04", skin: "#E0A878", outfit: "hoodie", top: "#FF5D8F", accent: "#7B61FF", acc: ["headphones"], prop: "mega", shoes: "#7DF9FF", tone: "#FFB3D9" },
+        mochi: { name: "Mochi", role: "Coin spirit, U.S. aid", coin: true, tone: "#FFD43B" }
+      },
+      hero: { who: "kiko", x: "happy", pose: "wave", say: "Welcome to the Sky Ledger! Scroll down. The coins have a story to tell." },
+      beats: [
+        { paras: [0, 1], who: "kiko", x: "sad", pose: "hold", say: "These kitchens cook where big relief groups can't reach. Remember that for later." },
+        { paras: [2, 3], who: "ren", x: "surprised", pose: "idle", say: "1.8 million people benefit from those kitchens. That number stuck with me." },
+        { paras: [4], who: "mochi", x: "worried", say: "I was a $63 billion coin in 2024. By 2025, I was under $29 billion." },
+        { paras: [5, 6], who: "kiko", x: "determined", pose: "hold", say: "22 cents of every $100 became 9 cents. That's the 0.09 in the title." },
+        { widget: "aid", who: "mochi", x: "worried", say: "Drag the slider and watch me shrink. Gently, please." },
+        { paras: [7, 8], who: "ren", x: "sad", pose: "idle", say: "826 million people live on less than $3 a day. One in ten people on Earth." },
+        { paras: [9], who: "kiko", x: "star", pose: "hold", say: "Cash reaches the poorest fifth better than most spending. The UN measured it." },
+        { paras: [10], who: "ren", x: "determined", pose: "point", say: "The House and Senate set the final numbers. That's where your voice lands." },
+        { paras: [11], who: "kiko", x: "happy", pose: "wave", say: "Sudan's kitchens reached neighborhoods convoys couldn't. Fund groups like them directly." },
+        { paras: [12], who: "ren", x: "laugh", pose: "cheer", say: "Write your House member and both senators. Then write again at the vote!" }
+      ]
+    },
+    lantern: {
+      file: "anime-2-narrative.html", other: "anime-1-explainer.html", otherTitle: "The 0.09 Percent Problem", ep: 2,
+      chip: "World 02 · Lanternfall Valley", kind: "Narrative",
+      lore: "In Lanternfall Valley, the things you rely on have spirits. Three of them keep you company through one long day, from 5 a.m. to the next sunrise.",
+      shows: "A second-person narrative, close to the senses. You live the trade-offs, the sky changes with the hours, and the story lands on a randomized study of cash sent by mobile money.",
+      cast: {
+        lumi: { name: "Lumi", role: "Solar lamp spirit", style: "long", bangs: "part", hair: "#FFD54A", eye: "#FF8A00", skin: "#FFDDBB", outfit: "dress", top: "#FF8FAB", accent: "#FF4D8D", acc: ["panel"], glow: "#FFE58A", prop: "lamp", tone: "#FFE066" },
+        drip: { name: "Drip", role: "Water spirit", style: "bob", bangs: "soft", hair: "#4FC3F7", eye: "#1565C0", skin: "#B9784A", outfit: "hoodie", top: "#2EC4B6", accent: "#FFD43B", acc: ["drop"], prop: "jug", shoes: "#FFD43B", tone: "#8EE3FF" },
+        pip: { name: "Pip", role: "Phone fairy", style: "buns", bangs: "soft", hair: "#B98CFF", eye: "#7C3AED", skin: "#7A4A2A", outfit: "robe", top: "#34D399", accent: "#FF4D8D", acc: ["antenna", "wings", "star"], glow: "#D9C6FF", prop: "phone", tone: "#C9B6FF" },
+        sen: { name: "Sen", role: "Spare change", coin: true, tone: "#FFD43B" }
+      },
+      hero: { who: "lumi", x: "happy", pose: "wave", say: "It's 5 a.m. I saved a little charge from yesterday's sun. Scroll, and I'll light the way." },
+      beats: [
+        { paras: [0, 1], time: "night", who: "lumi", x: "smile", pose: "hold", say: "Three dollars for the whole day. Let's find the jerrycans first." },
+        { paras: [2], time: "night", who: "lumi", x: "determined", pose: "think", say: "In western Kenya, the $3 line works out to about 160 shillings a day." },
+        { paras: [3], time: "dawn", who: "drip", x: "happy", pose: "hold", say: "Two jerrycans, paid in coins. I'm heavier on the way home." },
+        { paras: [4, 5], time: "dawn", who: "lumi", x: "sad", pose: "idle", say: "Exam fee, or water money for tomorrow. Friday is three days away." },
+        { paras: [6, 7], time: "morning", who: "drip", x: "worried", pose: "idle", say: "Bus fare both ways, or lunch. You picked the bus." },
+        { paras: [8], time: "noon", who: "lumi", x: "sad", pose: "think", say: "Mandazi in a black pan. You count the coins and keep walking." },
+        { paras: [9, 10], time: "evening", who: "lumi", x: "sleepy", pose: "idle", say: "Turn me down low. We'll need my charge at 5." },
+        { widget: "budget", time: "night", who: "sen", x: "worried", say: "Your turn. Spend the $3.00 and see what gets left out." },
+        { paras: [11, 12], time: "dawn", who: "pip", x: "star", pose: "hold", say: "Bzzt! A text. In Siaya county, 10,500 households got $1,000 each by mobile money." },
+        { paras: [13], time: "morning", who: "pip", x: "happy", pose: "wave", say: "Among mothers who were pregnant when it came, infant deaths fell 48 percent." },
+        { paras: [14], time: "noon", who: "drip", x: "laugh", pose: "cheer", say: "Neighbors who got nothing still gained. The money traveled." },
+        { paras: [15], time: "dawn", who: "lumi", x: "laugh", pose: "cheer", say: "Same water line at 5. Fee paid, cough gone. Today's $3 only has to cover today." }
+      ]
+    }
+  };
+  const W = WORLDS[WORLD], S = DATA;
+
+  const TIMES = {
+    night:   { sky1: "#0B1340", sky2: "#3A2A78", h1: "#36488F", h2: "#2A3A78", h3: "#1E2A5A", stars: 1,   sunx: "78%", suny: "16%", sunc: "#FFF4C8" },
+    dawn:    { sky1: "#4B4DB5", sky2: "#FFB38A", h1: "#9C6FB8", h2: "#7A5FB0", h3: "#5A4E9E", stars: .25, sunx: "16%", suny: "62%", sunc: "#FFB347" },
+    morning: { sky1: "#67C8FF", sky2: "#FFF1B8", h1: "#86DDA0", h2: "#5CCB8E", h3: "#3FB27F", stars: 0,   sunx: "28%", suny: "30%", sunc: "#FFE066" },
+    noon:    { sky1: "#3AA8FF", sky2: "#C9F1FF", h1: "#7AD89A", h2: "#4CC27E", h3: "#2FA36B", stars: 0,   sunx: "50%", suny: "12%", sunc: "#FFF3A0" },
+    evening: { sky1: "#6B3FA8", sky2: "#FF8A65", h1: "#A3609E", h2: "#7D4E9E", h3: "#5B3F8C", stars: .45, sunx: "82%", suny: "58%", sunc: "#FF7A45" }
+  };
+
+  /* ================= backdrop ================= */
+  function rnd(seed) { let s = seed; return () => (s = (s * 16807) % 2147483647) / 2147483647; }
+  function buildWorld() {
+    const w = $("#world"), r = rnd(WORLD === "sky" ? 7 : 11);
+    let stars = "";
+    for (let i = 0; i < 90; i++) { const x = r() * 1600, y = r() * 620, s = r() * 2.2 + 0.6; stars += '<circle cx="' + x.toFixed(0) + '" cy="' + y.toFixed(0) + '" r="' + s.toFixed(1) + '" fill="#fff" opacity="' + (0.4 + r() * 0.6).toFixed(2) + '"/>'; }
+    for (let i = 0; i < 10; i++) { const x = r() * 1600, y = r() * 520; stars += '<path d="' + star(x, y, 9, 2.6, 4) + '" fill="#FFF6C2"/>'; }
+    if (WORLD === "sky") {
+      const island = (x, y, s, kind, top, k) => {
+        let b = '<g transform="translate(' + x + " " + y + ") scale(" + s + ')"><g class="isl" style="animation-delay:-' + k * 1.3 + 's">' +
+          '<path d="M-120 0 Q-60 -22 0 -18 Q70 -22 120 0 L70 40 L30 110 L0 150 L-30 96 L-80 40 Z" fill="#6B3FA8" stroke="#2A1838" stroke-width="5" stroke-linejoin="round"/>' +
+          '<path d="M-70 40 L-30 96 L0 150 L-10 70 Z" fill="#4C2A84"/>' +
+          '<path d="M-124 2 Q-60 -30 0 -24 Q70 -30 124 2 Q60 16 0 12 Q-60 16 -124 2 Z" fill="' + top + '" stroke="#2A1838" stroke-width="5" stroke-linejoin="round"/>';
+        if (kind === "dome") b += '<rect x="-46" y="-56" width="92" height="34" fill="#FFF6E8" stroke="#2A1838" stroke-width="5"/><path d="M-30 -56 a30 34 0 0 1 60 0 z" fill="#FFF6E8" stroke="#2A1838" stroke-width="5"/><rect x="-7" y="-104" width="14" height="16" rx="3" fill="#FFD43B" stroke="#2A1838" stroke-width="4"/><path d="M-34 -22 v-30 M-17 -22 v-30 M0 -22 v-30 M17 -22 v-30 M34 -22 v-30" stroke="#2A1838" stroke-width="4"/>';
+        if (kind === "kitchen") b += '<path d="M-40 -60 L0 -92 L40 -60 Z" fill="#FF6FB5" stroke="#2A1838" stroke-width="5" stroke-linejoin="round"/><rect x="-34" y="-60" width="68" height="44" fill="#FFF6E8" stroke="#2A1838" stroke-width="5"/><rect x="-10" y="-40" width="20" height="24" fill="#FFD43B" stroke="#2A1838" stroke-width="4"/><path d="M20 -100 q-8 -10 0 -20 M30 -96 q-8 -10 0 -20" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"/>';
+        if (kind === "tower") b += '<rect x="-18" y="-110" width="36" height="94" rx="6" fill="#7DF9FF" stroke="#2A1838" stroke-width="5"/><circle cx="0" cy="-84" r="9" fill="#FFD43B" stroke="#2A1838" stroke-width="4"/><path d="M-18 -60 h36 M-18 -40 h36" stroke="#2A1838" stroke-width="4"/>';
+        return b + "</g></g>";
+      };
+      w.innerHTML =
+        '<svg class="layer" data-shift="0.08" style="top:0;height:110%" viewBox="0 0 1600 1100" preserveAspectRatio="xMidYMid slice"><title>Stars</title>' + stars +
+          '<defs><radialGradient id="moonglow"><stop offset="0" stop-color="#FFE08A" stop-opacity=".7"/><stop offset="1" stop-color="#FFE08A" stop-opacity="0"/></radialGradient>' +
+          '<linearGradient id="aur" x1="0" x2="1"><stop offset="0" stop-color="#7DF9FF" stop-opacity="0"/><stop offset=".5" stop-color="#7DF9FF" stop-opacity=".45"/><stop offset="1" stop-color="#FF8FC7" stop-opacity="0"/></linearGradient></defs>' +
+          '<path d="M-100 260 C200 120 420 340 760 200 S1300 120 1700 260 L1700 330 C1300 200 1100 300 760 280 S200 220 -100 340 Z" fill="url(#aur)"/>' +
+          '<circle cx="1280" cy="210" r="190" fill="url(#moonglow)"/><circle cx="1280" cy="210" r="96" fill="#FFE08A" stroke="#2A1838" stroke-width="6"/><circle cx="1280" cy="210" r="72" fill="none" stroke="#F0A830" stroke-width="7"/>' +
+          '<path d="M1250 206 q10 9 20 0 M1290 206 q10 9 20 0" stroke="#2A1838" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M1270 232 q10 7 20 0" stroke="#2A1838" stroke-width="4" fill="none" stroke-linecap="round"/></svg>' +
+        '<svg class="layer" data-shift="0.75" style="top:0;height:175%" viewBox="0 0 1600 1750" preserveAspectRatio="xMidYMin slice"><title>Floating islands</title>' +
+          island(230, 330, 0.75, "kitchen", "#7CE0A3", 0) + island(800, 600, 0.5, "tower", "#8EF0C0", 2) + island(1420, 660, 0.9, "dome", "#7CE0A3", 4) +
+          island(330, 1080, 0.6, "tower", "#9BF3C8", 1) + island(1290, 1190, 0.7, "kitchen", "#7CE0A3", 3) + island(760, 1480, 0.62, "dome", "#8EF0C0", 5) + "</svg>" +
+        '<div class="grid-floor"></div>';
+    } else {
+      const house = (x, y, s, roof) => '<g transform="translate(' + x + " " + y + ") scale(" + s + ')"><rect x="-30" y="-36" width="60" height="40" fill="#FFF3DC" stroke="#2A1838" stroke-width="4"/><path d="M-38 -34 L0 -64 L38 -34 Z" fill="' + roof + '" stroke="#2A1838" stroke-width="4" stroke-linejoin="round"/><rect x="-8" y="-20" width="16" height="24" fill="#FFC93C" stroke="#2A1838" stroke-width="3.5"/></g>';
+      const tower = (x, y) => '<g transform="translate(' + x + " " + y + ')"><path d="M-24 0 L-16 -80 M24 0 L16 -80 M-20 -40 L20 -40" stroke="#2A1838" stroke-width="5"/><rect x="-34" y="-128" width="68" height="50" rx="10" fill="#4FC3F7" stroke="#2A1838" stroke-width="5"/><path d="M0 -117 q-11 14 0 22 q11 -8 0 -22z" fill="#fff"/></g>';
+      w.innerHTML =
+        '<svg class="layer stars" data-shift="0.06" style="top:0;height:76%" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice"><title>Stars</title>' + stars + "</svg>" +
+        '<div class="sun"></div>' +
+        '<svg class="layer" data-shift="-0.05" style="bottom:-2px;height:62%" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice"><title>Hills</title>' +
+          '<path d="M0 300 C200 220 380 240 560 300 S900 220 1120 270 S1450 230 1600 280 L1600 620 L0 620 Z" fill="var(--h3)" stroke="#2A1838" stroke-width="4"/>' +
+          '<path d="M0 400 C240 330 420 360 640 400 S1020 320 1240 380 S1500 360 1600 390 L1600 620 L0 620 Z" fill="var(--h2)" stroke="#2A1838" stroke-width="4"/>' +
+          house(300, 372, 1, "#C9D3E6") + house(380, 382, 0.8, "#AEB9D1") + house(1180, 372, 0.9, "#C9D3E6") + tower(980, 360) +
+          '<path d="M0 500 C300 450 520 470 800 510 S1300 460 1600 500 L1600 620 L0 620 Z" fill="var(--h1)" stroke="#2A1838" stroke-width="4"/>' +
+          '</svg>';
+    }
+    // drifting particles: coins in the sky world, fireflies in the valley
+    const fx = $("#fx"), n = WORLD === "sky" ? 16 : 22;
+    let p = "";
+    for (let i = 0; i < n; i++) {
+      const s = WORLD === "sky" ? 10 + r() * 14 : 5 + r() * 6;
+      p += '<i style="left:' + (r() * 100).toFixed(1) + "%;width:" + s.toFixed(0) + "px;height:" + s.toFixed(0) + "px;--dur:" + (12 + r() * 14).toFixed(1) + "s;--delay:-" + (r() * 20).toFixed(1) + "s;--drift:" + ((r() - 0.5) * 160).toFixed(0) + "px;--o:" + (WORLD === "sky" ? 0.85 : 0.95) + '"></i>';
+    }
+    fx.innerHTML = p;
+  }
+  function setTime(t) {
+    if (WORLD !== "lantern" || !TIMES[t]) return;
+    const T = TIMES[t], s = $("#world").style;
+    s.setProperty("--sky1", T.sky1); s.setProperty("--sky2", T.sky2); s.setProperty("--h1", T.h1); s.setProperty("--h2", T.h2); s.setProperty("--h3", T.h3);
+    s.setProperty("--stars", T.stars); s.setProperty("--sunx", T.sunx); s.setProperty("--suny", T.suny); s.setProperty("--sunc", T.sunc);
+    $("#fx").style.opacity = T.stars > 0.2 ? 1 : 0.15;
+  }
+
+  /* ================= page content ================= */
+  function words(text) {
+    return text.split(/\s+/).map((w, i) => '<span class="w" style="--i:' + i + '">' + esc(w) + "</span>").join(" ");
+  }
+  function bubble(who, text) {
+    return '<div class="bubble"><b class="who">' + esc(who.name) + '</b><p aria-label="' + esc(text) + '"><span aria-hidden="true">' + words(text) + "</span></p></div>";
+  }
+  function draw(who, x, pose, label) {
+    return who.coin ? coin(who, x, label) : chibi(who, x, pose, label);
+  }
+  function buildHero() {
+    const h = W.hero, who = W.cast[h.who];
+    $("#hero").innerHTML =
+      '<div class="hero-copy"><p class="world-chip">' + esc(W.chip) + "</p>" +
+      '<p class="ep">Episode ' + W.ep + " · " + esc(W.kind) + "</p>" +
+      '<h1 class="title" id="story-title">' + esc(S.title) + "</h1>" +
+      '<p class="dek">' + S.dek + "</p>" +
+      '<p class="by">By Farhan Siddiqui · ' + S.words + " words · " + S.readMin + " min read · Writing sample for The Borgen Project</p>" +
+      '<p class="lore">' + esc(W.lore) + "</p>" +
+      '<a class="scroll-cue" href="#story">Scroll to read <svg viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><title>Down arrow</title><path d="M9 2v17M2 12l7 7 7-7"/></svg></a></div>' +
+      '<div class="hero-cast" style="--tone:' + who.tone + '">' + bubble(who, h.say) + draw(who, h.x, h.pose, who.name + ", " + who.role) +
+      '<span class="role">' + esc(who.name) + " · " + esc(who.role) + "</span></div>";
+    $("#rt").textContent = S.readMin + " min read";
+    $("#ep" + W.ep).setAttribute("aria-current", "page");
+  }
+  function paraHTML(i) {
+    const p = S.paras[i];
+    return p.hs.map((h) => '<h2 class="tag">' + esc(h) + "</h2>").join("") + "<p>" + p.p + "</p>";
+  }
+  function buildStory() {
+    const st = $("#story");
+    let html = "";
+    W.beats.forEach((b, n) => {
+      const who = W.cast[b.who];
+      const panel = b.widget === "aid" ? aidHTML() : b.widget === "budget" ? budgetHTML() : '<div class="panel prose">' + b.paras.map(paraHTML).join("") + "</div>";
+      html += '<section class="beat' + (n % 2 ? " flip" : "") + '" data-time="' + (b.time || "") + '" style="--tone:' + who.tone + '">' + panel +
+        '<aside class="cameo" aria-label="' + esc(who.name) + ' says">' +
+        '<div class="char">' + burst(who.tone) + draw(who, b.x, b.pose, who.name + ", " + who.role) + "</div>" + bubble(who, b.say) +
+        '<span class="role">' + esc(who.role) + "</span></aside></section>";
+    });
+    st.innerHTML = html;
+    const used = W.beats.flatMap((b) => b.paras || []).sort((a, b) => a - b);
+    if (used.length !== S.paras.length) console.warn("Paragraph mapping mismatch", used.length, S.paras.length);
+  }
+
+  /* ---------------- Aid Shrink (sample 1) ----------------
+     U.S. totals: OECD preliminary data via Al Jazeera (Apr 9, 2026). All-donor totals and 2026 projection: UN SDG Report 2026, Goal 17.
+     Share of national income: U.S. aid / World Bank GNI (2024: $28.99T, 2025: $30.59T). */
+  const AID = {
+    2024: { us: 63, usL: "about $63 billion", gni: "0.22%", dac: 214.6, dacL: "$214.6 billion", note: "Before the cuts: about 22 cents of every $100 the country earned went to foreign aid." },
+    2025: { us: 29, usL: "just under $29 billion", gni: "0.09%", dac: 174.3, dacL: "$174.3 billion", note: "U.S. aid fell 56.9 percent, three quarters of the record drop across all major donors. About 9 cents per $100." },
+    2026: { us: 29, usL: "no U.S. projection yet", gni: "n/a", dac: 162.3, dacL: "about $162 billion, projected", note: "No U.S. figure has been published. Across all major donors, a further 6.9 percent decline is projected." }
+  };
+  function aidHTML() {
+    return '<div class="panel widget"><span class="tag">Interactive · Aid Shrink</span><h2>Drag the years</h2>' +
+      '<p class="lead">The pink bar is U.S. foreign aid. Mochi, the coin spirit beside it, is too. Move the slider from 2024 to 2026.</p>' +
+      '<div class="aid-read"><div class="aid-year" id="aid-year" aria-hidden="true">2024</div><div class="aid-gni"><output id="aid-gni" for="aid-range">0.22%</output><span>of U.S. national income</span></div></div>' +
+      '<div class="track" aria-hidden="true"><div class="fill" id="aid-us"></div></div><div class="bar-label"><span>U.S. aid</span><b id="aid-us-l">about $63 billion</b></div>' +
+      '<div class="track small" aria-hidden="true" style="margin-top:14px"><div class="fill" id="aid-dac"></div></div><div class="bar-label"><span>All major donors</span><b id="aid-dac-l">$214.6 billion</b></div>' +
+      '<div class="aid-ctl"><label for="aid-range">Year</label><input type="range" id="aid-range" min="2024" max="2026" step="0.01" value="2024">' +
+      '<div class="ticks" aria-hidden="true"><span>2024</span><span>2025</span><span>2026</span></div></div>' +
+      '<p class="aid-note" id="aid-note" aria-live="polite"></p>' +
+      '<p class="src">Sources: OECD preliminary data via <a href="https://www.aljazeera.com/news/2026/4/9/us-led-historic-foreign-aid-decline-in-2025-amid-trump-cuts-oecd" target="_blank" rel="noopener">Al Jazeera</a> (April 9, 2026); <a href="https://unstats.un.org/sdgs/report/2026/Goal-17/" target="_blank" rel="noopener">UN SDG Report 2026, Goal 17</a>; <a href="https://data.worldbank.org/indicator/NY.GNP.MKTP.CD?locations=US" target="_blank" rel="noopener">World Bank GNI</a>. Share of national income and the 2026 dollar figure are the author\'s calculations.</p></div>';
+  }
+  function initAid() {
+    const range = $("#aid-range");
+    if (!range) return;
+    const coinBody = range.closest(".beat").querySelector(".coin-body");
+    let shown = null;
+    const lerp = (a, b, t) => a + (b - a) * t;
+    function render(v, snap) {
+      const y0 = Math.floor(Math.min(v, 2025.999)), t = v - y0, A = AID[y0], B = AID[Math.min(y0 + 1, 2026)];
+      const us = lerp(A.us, B.us, t), dac = lerp(A.dac, B.dac, t);
+      $("#aid-us").style.transform = "scaleX(" + (us / 63).toFixed(4) + ")";
+      $("#aid-dac").style.transform = "scaleX(" + (dac / 214.6).toFixed(4) + ")";
+      if (coinBody) coinBody.style.transform = "scale(" + (0.35 + 0.65 * us / 63).toFixed(3) + ")";
+      range.style.setProperty("--p", ((v - 2024) / 2 * 100).toFixed(1) + "%");
+      const yr = Math.round(v);
+      $("#aid-us").classList.toggle("hatched", yr === 2026);
+      if (yr !== shown || snap) {
+        shown = yr; const d = AID[yr];
+        $("#aid-year").textContent = yr; $("#aid-gni").textContent = d.gni; $("#aid-us-l").textContent = d.usL; $("#aid-dac-l").textContent = d.dacL; $("#aid-note").textContent = d.note;
+        range.setAttribute("aria-valuetext", yr + ": U.S. aid " + d.usL + ", " + (d.gni === "n/a" ? "no share of income yet" : d.gni + " of national income") + ". All major donors " + d.dacL + ".");
+      }
+    }
+    const snapTo = (y) => { range.value = y; render(y, true); };
+    range.addEventListener("input", () => render(parseFloat(range.value)));
+    range.addEventListener("change", () => snapTo(Math.round(parseFloat(range.value))));
+    range.addEventListener("keydown", (e) => {
+      const y = Math.round(parseFloat(range.value)); let n = null;
+      if (["ArrowRight", "ArrowUp", "PageUp"].includes(e.key)) n = Math.min(2026, y + 1);
+      if (["ArrowLeft", "ArrowDown", "PageDown"].includes(e.key)) n = Math.max(2024, y - 1);
+      if (e.key === "Home") n = 2024; if (e.key === "End") n = 2026;
+      if (n !== null) { e.preventDefault(); snapTo(n); }
+    });
+    if (coinBody) coinBody.style.transition = "transform .45s cubic-bezier(.2,1.55,.4,1)";
+    snapTo(2024);
+  }
+
+  /* ---------------- $3 Budget (sample 2) ----------------
+     Prices are illustrative shares of a $3.00 day, not survey prices. */
+  const ITEMS = [
+    { id: "water", name: "Two jerrycans of water", price: 40, art: "jug" },
+    { id: "food", name: "Maize flour and greens for dinner", price: 110, art: "bowl" },
+    { id: "bus", name: "Bus fare, both ways", price: 90, art: "bus" },
+    { id: "fee", name: "Part of the exam fee", price: 75, art: "bag" },
+    { id: "credit", name: "Phone credit", price: 25, art: "phone" },
+    { id: "soap", name: "A bar of soap", price: 30, art: "soap" }
+  ];
+  const money = (c) => "$" + (c / 100).toFixed(2);
+  const ICON_T = { jug: "Water jerrycan", bowl: "Bowl of food", bus: "Minibus", bag: "School bag", phone: "Phone", soap: "Soap" };
+  function budgetHTML() {
+    return '<div class="panel widget"><span class="tag">Interactive · $3 Budget</span><h2>Spend the day</h2>' +
+      '<p class="lead">You have $3.00 until tomorrow. Tap what you buy. Tap again to put it back. Each little coin is 25 cents.</p>' +
+      '<div class="wallet"><span>Left today</span><output id="wallet" aria-live="polite">$3.00</output></div>' +
+      '<div class="coins" id="coins" aria-hidden="true">' + Array.from({ length: 12 }, (_, i) => miniCoin(i)).join("") + "</div>" +
+      '<ul class="items">' + ITEMS.map((it) => '<li><button type="button" class="item" data-id="' + it.id + '" aria-pressed="false"><svg viewBox="0 0 120 120" aria-hidden="true"><title>' + ICON_T[it.art] + '</title><use href="#i-' + it.art + '"/></svg><span class="nm">' + esc(it.name) + '</span><span class="pr">' + money(it.price) + "</span></button></li>").join("") + "</ul>" +
+      '<div class="game-end" id="game-end" role="status" hidden></div>' +
+      '<p style="margin:14px 0 0"><button type="button" class="btn" id="game-reset">Start the day over</button></p><span class="sr-only" id="game-msg" aria-live="assertive"></span>' +
+      '<p class="src">Prices are illustrative, scaled to a $3.00 day. The $3.00 line and the 826 million figure: <a href="https://unstats.un.org/sdgs/report/2026/Goal-01/" target="_blank" rel="noopener">UN SDG Report 2026, Goal 1</a>. In Kenya the line comes to about 160 shillings a day at 2025 prices, by the author\'s calculation from World Bank <a href="https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=KE" target="_blank" rel="noopener">PPP</a> and <a href="https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=KE" target="_blank" rel="noopener">price</a> data.</p></div>';
+  }
+  function initBudget() {
+    const wallet = $("#wallet");
+    if (!wallet) return;
+    const bought = new Set(), price = (id) => ITEMS.find((i) => i.id === id).price;
+    const left = () => 300 - [...bought].reduce((a, id) => a + price(id), 0);
+    const btns = $$(".item"), end = $("#game-end"), msg = $("#game-msg"), coins = $$("#coins svg");
+    function update() {
+      const l = left();
+      wallet.textContent = money(l);
+      const keep = Math.ceil(l / 25);
+      coins.forEach((c, i) => c.classList.toggle("gone", i >= keep));
+      const open = ITEMS.filter((i) => !bought.has(i.id));
+      btns.forEach((b) => { const id = b.dataset.id, has = bought.has(id); b.setAttribute("aria-pressed", has ? "true" : "false"); b.setAttribute("aria-disabled", !has && price(id) > l ? "true" : "false"); });
+      const stuck = open.length > 0 && open.every((i) => i.price > l);
+      if (l === 0 || stuck) {
+        end.innerHTML = "Most of the 826 million people below this line make this choice every day." + (open.length ? "<small>Left out today: " + esc(open.map((i) => i.name.toLowerCase()).join(", ")) + ".</small>" : "");
+        end.hidden = false;
+      } else end.hidden = true;
+    }
+    btns.forEach((b) => b.addEventListener("click", () => {
+      const id = b.dataset.id, it = ITEMS.find((i) => i.id === id);
+      if (bought.has(id)) { bought.delete(id); msg.textContent = "Put back: " + it.name + ". " + money(left()) + " left."; }
+      else if (it.price <= left()) { bought.add(id); msg.textContent = "Bought: " + it.name + ". " + money(left()) + " left."; }
+      else { msg.textContent = "Not enough left for " + it.name.toLowerCase() + "."; if (!reduced()) { b.classList.remove("shake"); void b.offsetWidth; b.classList.add("shake"); } return; }
+      update();
+    }));
+    $("#game-reset").addEventListener("click", () => { bought.clear(); msg.textContent = "New day. $3.00 left."; update(); });
+    update();
+  }
+
+  /* ---------------- ending credits ---------------- */
+  function buildEnding() {
+    const cast = Object.values(W.cast).map((c) => '<div style="--tone:' + c.tone + '">' + draw(c, c.coin ? "happy" : "happy", "idle", c.name + ", " + c.role) + "<b>" + esc(c.name) + "</b><span>" + esc(c.role) + "</span></div>").join("");
+    $("#ending").innerHTML =
+      '<div class="panel end-panel" style="--tone:#7DF9FF"><span class="tag">Ending · Episode ' + W.ep + "</span><h2>Thanks for reading</h2>" +
+      '<p class="shows">' + esc(W.shows) + "</p>" +
+      "<h3>Cast</h3><div class=\"cast\">" + cast + "</div>" +
+      "<h3>Download PDFs</h3><div class=\"dl\"><a class=\"btn\" href=\"sample-1.pdf\" download>Sample 1 (PDF)</a><a class=\"btn alt\" href=\"sample-2.pdf\" download>Sample 2 (PDF)</a></div>" +
+      "<h3>Sources</h3><ol class=\"sources\">" + S.sources.map((s) => "<li>" + s.html + "</li>").join("") + "</ol>" + S.notes.map((n) => '<p class="method">' + n + "</p>").join("") +
+      '<h3>Contact</h3><p class="contact">Farhan Siddiqui · <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + "</a></p>" +
+      '<a class="next-ep" href="' + W.other + '"><span><small>' + (W.ep === 1 ? "Next episode" : "Previous episode") + "</small><b>" + esc(W.otherTitle) + '</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><title>Arrow</title><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>' +
+      '<p class="foot">Writing samples by Farhan Siddiqui for The Borgen Project Writer/Journalist Internship. Characters and worlds are original illustrations.</p>';
+  }
+
+  /* ---------------- scroll engine ---------------- */
+  function initScroll() {
+    const beats = $$(".beat"), layers = $$(".world .layer"), prog = $("#prog");
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting && e.intersectionRatio > 0.18) e.target.classList.add("on");
+        else if (!e.isIntersecting) e.target.classList.remove("on");
+      });
+    }, { threshold: [0, 0.18, 0.5] });
+    beats.forEach((b) => io.observe(b));
+    let ticking = false, lastTime = "";
+    function frame() {
+      ticking = false;
+      const y = window.scrollY, max = document.documentElement.scrollHeight - innerHeight;
+      prog.style.transform = "scaleX(" + (max > 0 ? Math.min(1, y / max) : 0).toFixed(4) + ")";
+      const pr = max > 0 ? Math.min(1, y / max) : 0;
+      if (!reduced()) layers.forEach((l) => { l.style.transform = "translate3d(0," + (-pr * parseFloat(l.dataset.shift || 0) * innerHeight).toFixed(1) + "px,0)"; });
+      if (WORLD === "lantern") {
+        const mid = innerHeight * 0.5;
+        let cur = "night";
+        for (const b of beats) { const r = b.getBoundingClientRect(); if (r.top < mid && b.dataset.time) cur = b.dataset.time; }
+        if (y < innerHeight * 0.4) cur = "night";
+        if (cur !== lastTime) { lastTime = cur; setTime(cur); }
+      }
+    }
+    const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
+    addEventListener("scroll", onScroll, { passive: true });
+    addEventListener("resize", onScroll);
+    frame();
+  }
+
+  if (!DATA) return;
+  document.title = S.title + " · Farhan Siddiqui";
+  buildWorld();
+  buildHero();
+  buildStory();
+  buildEnding();
+  initAid();
+  initBudget();
+  initScroll();
+})();
+</script>
+</body>
+</html>
