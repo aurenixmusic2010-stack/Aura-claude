@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Farhan Siddiqui · Writing Samples</title>
+<meta name="description" content="Two writing samples on global poverty: a news explainer on the 2025 aid cuts and a second-person narrative about a day on $3.">
+<meta name="theme-color" content="#0F1B2D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<script>
+  (function () {
+    var m = location.search.match(/[?&]print=(\d)/);
+    if (m) document.documentElement.setAttribute('data-print', m[1]);
+  })();
+</script>
+<style>
+:root {
+  --navy: #0F1B2D; --navy-2: #16263D; --navy-3: #22385A;
+  --paper: #F6F1E7; --paper-2: #EDE5D4; --paper-3: #E2D7C1;
+  --amber: #F2A541; --amber-soft: #F8D29A;
+  --teal: #2E8C88; --teal-ink: #1F6B68; --teal-soft: #A9D8D4;
+  --ink: #0F1B2D; --ink-2: #4A5462;
+  --on-navy-2: rgba(246, 241, 231, .74);
+  --ui: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --ease: cubic-bezier(.2, .75, .2, 1);
+  --bar-h: 56px; --ctl-h: 76px;
+}
+@media (max-width: 520px) { .readtime { display: none; } .tabs button { padding: 8px 8px; } :root { --bar-h: 50px; --ctl-h: 64px; } .card { top: 4px; bottom: 22px; width: calc(100% - 14px); } .card-inner { padding: 22px 18px 26px; } .spot { width: 72px; height: 72px; } .nav { width: 46px; height: 46px; } }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: var(--navy); color: var(--paper); font-family: var(--ui);
+  -webkit-font-smoothing: antialiased; overflow: hidden; overscroll-behavior: none;
+}
+[hidden] { display: none !important; }
+button { font: inherit; color: inherit; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; border-radius: 6px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.print-view { display: none; }
+
+/* ---------- screens ---------- */
+.screen { position: fixed; inset: 0; transition: opacity .5s var(--ease), transform .6s var(--ease), visibility 0s linear 0s; }
+body.reading #intro { opacity: 0; transform: translate3d(-6%, 0, 0); visibility: hidden; transition: opacity .45s ease, transform .6s var(--ease), visibility 0s linear .6s; }
+#reader { opacity: 0; visibility: hidden; transform: translate3d(6%, 0, 0); transition: opacity .45s ease, transform .6s var(--ease), visibility 0s linear .6s; }
+body.reading #reader { opacity: 1; visibility: visible; transform: none; transition: opacity .5s ease .08s, transform .6s var(--ease), visibility 0s; }
+
+/* ---------- intro ---------- */
+#intro { display: flex; flex-direction: column; background:
+  radial-gradient(120% 70% at 30% 18%, #1C3150 0%, rgba(15,27,45,0) 60%),
+  radial-gradient(90% 60% at 85% 90%, rgba(46,140,136,.20) 0%, rgba(15,27,45,0) 60%), var(--navy); }
+.intro-stage { position: relative; flex: 1 1 52%; min-height: 260px; }
+#scene { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; border-radius: 0; }
+#scene:active { cursor: grabbing; }
+#scene:focus-visible { outline-offset: -6px; border-radius: 18px; }
+.scene-fallback { position: absolute; inset: 10% 8%; width: 84%; height: 80%; }
+.drag-tip { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); margin: 0; font-size: .8rem; letter-spacing: .04em; color: var(--on-navy-2); white-space: nowrap; pointer-events: none; }
+.intro-copy { flex: 0 0 auto; padding: 8px 24px calc(28px + env(safe-area-inset-bottom)); max-width: 640px; margin: 0 auto; width: 100%; touch-action: pan-y; }
+.eyebrow { margin: 0 0 12px; font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--amber); }
+#intro h1 { margin: 0 0 14px; font-weight: 700; font-size: clamp(1.55rem, 5.4vw, 2.6rem); line-height: 1.16; letter-spacing: -.015em; text-wrap: balance; }
+.intro-by { margin: 0 0 24px; font-family: var(--serif); font-size: 1.125rem; line-height: 1.5; color: var(--on-navy-2); }
+.intro-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 2px solid var(--amber); background: var(--amber); color: var(--navy); font-weight: 700; font-size: 1rem; text-decoration: none; cursor: pointer; transition: transform .2s var(--ease), background .2s; }
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(1px); }
+.btn.ghost { background: transparent; color: inherit; border-color: currentColor; }
+.btn svg { width: 20px; height: 20px; }
+.swipe-hint { display: inline-flex; align-items: center; gap: 10px; margin: 0; font-size: .95rem; color: var(--on-navy-2); }
+.swipe-hint svg { width: 34px; height: 20px; animation: nudge 1.6s var(--ease) infinite; }
+@keyframes nudge { 0%, 100% { transform: translateX(6px); opacity: .55; } 50% { transform: translateX(-6px); opacity: 1; } }
+@media (min-width: 900px) {
+  #intro { flex-direction: row; align-items: stretch; }
+  .intro-stage { flex: 1 1 58%; }
+  .intro-copy { flex: 0 0 42%; align-self: center; padding: 0 56px 0 8px; margin: 0; }
+}
+
+/* ---------- reader chrome ---------- */
+#reader { display: flex; flex-direction: column; background: radial-gradient(100% 60% at 50% 0%, #1A2C47 0%, var(--navy) 70%); }
+.bar { flex: 0 0 var(--bar-h); display: flex; align-items: center; gap: 10px; padding: 0 12px; padding-top: env(safe-area-inset-top); }
+.home { flex: 0 0 auto; width: 40px; height: 40px; border-radius: 12px; border: 2px solid rgba(246,241,231,.35); background: transparent; font-weight: 800; letter-spacing: -.04em; cursor: pointer; }
+.tabs { display: flex; gap: 4px; flex: 1 1 auto; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.tabs button { flex: 0 0 auto; border: 0; background: transparent; color: var(--on-navy-2); padding: 8px 10px; border-radius: 10px; font-size: .9rem; font-weight: 600; cursor: pointer; position: relative; }
+.tabs button[aria-current="true"] { color: var(--paper); }
+.tabs button[aria-current="true"]::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: 2px; height: 3px; border-radius: 3px; background: var(--amber); }
+.tabs .n { color: var(--amber); margin-right: 4px; }
+.readtime { flex: 0 0 auto; font-size: .82rem; color: var(--on-navy-2); white-space: nowrap; }
+.stage { position: relative; flex: 1 1 auto; perspective: 1400px; perspective-origin: 50% 40%; touch-action: pan-y; overflow: hidden; }
+.stage.dragging { cursor: grabbing; user-select: none; -webkit-user-select: none; }
+.controls { flex: 0 0 var(--ctl-h); display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 14px env(safe-area-inset-bottom); max-width: 760px; width: 100%; margin: 0 auto; }
+.nav { width: 52px; height: 52px; border-radius: 50%; border: 2px solid rgba(246,241,231,.4); background: var(--navy-2); display: grid; place-items: center; cursor: pointer; transition: background .2s, border-color .2s, opacity .2s; }
+.nav:hover { border-color: var(--amber); }
+.nav[disabled] { opacity: .3; cursor: default; }
+.nav svg { width: 22px; height: 22px; }
+.dots-wrap { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; }
+.dots { display: flex; gap: 2px; flex-wrap: wrap; justify-content: center; }
+.dot { width: 22px; height: 26px; padding: 0; border: 0; background: transparent; cursor: pointer; display: grid; place-items: center; }
+.dot::before { content: ""; width: 8px; height: 8px; border-radius: 99px; background: rgba(246,241,231,.38); transition: width .3s var(--ease), background .3s; }
+.dot[aria-current="true"]::before { width: 18px; background: var(--amber); }
+.pos { font-size: .78rem; color: var(--on-navy-2); letter-spacing: .03em; }
+.kb-hint { position: absolute; left: 0; right: 0; bottom: 6px; text-align: center; font-size: .78rem; color: var(--on-navy-2); pointer-events: none; transition: opacity .6s; }
+.kb-hint.gone { opacity: 0; }
+
+/* ---------- cards ---------- */
+.card {
+  position: absolute; left: 0; right: 0; top: 8px; bottom: 26px; margin: 0 auto; width: min(calc(100% - 20px), 760px);
+  background: var(--paper); color: var(--ink); border-radius: 22px;
+  box-shadow: 0 30px 60px -30px rgba(0,0,0,.6), 0 2px 0 rgba(255,255,255,.4) inset;
+  transform-origin: 50% 50%; backface-visibility: hidden;
+  transition: transform .55s var(--ease), opacity .45s ease, visibility 0s linear 0s;
+  will-change: transform, opacity;
+}
+.card[data-pos="past"] { transform: translate3d(-58%, 0, -120px) rotateY(32deg); opacity: 0; pointer-events: none; }
+.card[data-pos="future"] { transform: translate3d(58%, 0, -120px) rotateY(-32deg); opacity: 0; pointer-events: none; }
+.card[data-pos="now"] { transform: none; opacity: 1; }
+.card.far { visibility: hidden; transition: transform .55s var(--ease), opacity .45s ease, visibility 0s linear .55s; }
+.stage.dragging .card { transition: none; }
+.card-inner { position: absolute; inset: 0; overflow-y: auto; overscroll-behavior: contain; padding: 26px 22px 30px; border-radius: inherit; -webkit-overflow-scrolling: touch; }
+.card::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 46px; border-radius: 0 0 22px 22px; background: linear-gradient(rgba(246,241,231,0), var(--paper) 85%); pointer-events: none; opacity: 0; transition: opacity .25s; }
+.card.more::after { opacity: 1; }
+.card-inner > * { max-width: 65ch; margin-left: auto; margin-right: auto; }
+@media (min-width: 700px) { .card-inner { padding: 44px 56px 44px; } }
+
+.kicker { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--teal-ink); }
+.kicker::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 2px var(--ink); }
+.prose { font-family: var(--serif); font-size: 1.125rem; line-height: 1.6; color: var(--ink); }
+@media (min-width: 700px) { .prose { font-size: 1.1875rem; } }
+.prose p { margin: 0 0 1em; hanging-punctuation: first; }
+.prose a { color: var(--teal-ink); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.prose a:hover { color: var(--ink); background: var(--amber-soft); }
+.prose h3 { font-family: var(--ui); font-size: .82rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--teal-ink); margin: 1.6em 0 .7em; }
+.prose h3:first-child { margin-top: 0; }
+.spot { float: right; width: 88px; height: 88px; margin: 0 0 8px 16px; shape-outside: circle(50%); }
+@media (min-width: 700px) { .spot { width: 112px; height: 112px; margin-right: -12px; } }
+
+.title-card .card-inner { display: flex; flex-direction: column; justify-content: center; }
+.title-art { width: min(46vw, 190px); height: min(46vw, 190px); margin: 0 auto 8px 0 !important; }
+.title-card h2 { font-family: var(--ui); font-weight: 800; font-size: clamp(2.1rem, 8vw, 3.5rem); line-height: 1.02; letter-spacing: -.03em; margin: 0 0 16px; color: var(--ink); text-wrap: balance; }
+.dek { font-family: var(--serif); font-style: italic; font-size: 1.25rem; line-height: 1.45; margin: 0 0 22px; color: var(--ink); }
+.meta { font-size: .9rem; color: var(--ink-2); display: flex; gap: 8px 16px; flex-wrap: wrap; margin: 0; }
+.meta b { color: var(--ink); }
+.swipe-note { margin-top: 26px !important; font-size: .9rem; color: var(--ink-2); display: flex; align-items: center; gap: 8px; }
+.swipe-note svg { width: 28px; height: 16px; animation: nudge 1.6s var(--ease) infinite; }
+
+/* ---------- widgets ---------- */
+.widget h3 { font-family: var(--ui); font-weight: 800; font-size: 1.6rem; letter-spacing: -.02em; margin: 0 0 8px; }
+.widget .lead { font-family: var(--serif); font-size: 1.0625rem; line-height: 1.55; margin: 0 0 22px; color: var(--ink); }
+.src { font-size: .8rem; line-height: 1.5; color: var(--ink-2); margin: 18px 0 0; }
+.src a { color: var(--teal-ink); }
+
+.aid-read { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.aid-year { font-weight: 800; font-size: 2.6rem; letter-spacing: -.03em; line-height: 1; }
+.aid-gni { text-align: right; }
+.aid-gni output { display: block; font-weight: 800; font-size: 2.6rem; line-height: 1; color: var(--teal-ink); letter-spacing: -.02em; }
+.aid-gni span { font-size: .85rem; color: var(--ink-2); }
+.track { position: relative; height: 54px; border-radius: 12px; border: 2.5px dashed var(--paper-3); margin: 6px 0 4px; }
+.track.small { height: 22px; border-radius: 8px; }
+.fill { position: absolute; left: -2.5px; top: -2.5px; bottom: -2.5px; width: calc(100% + 5px); border-radius: 12px; border: 2.5px solid var(--ink); background: var(--teal); transform-origin: 0 50%; transition: transform .45s var(--ease), background .3s; }
+.track.small .fill { border-radius: 8px; background: var(--navy-3); }
+.fill.hatched { background: repeating-linear-gradient(135deg, var(--teal) 0 8px, var(--teal-soft) 8px 16px); }
+.bar-label { display: flex; justify-content: space-between; gap: 8px; font-size: .9rem; margin-top: 6px; }
+.bar-label b { }
+.aid-ctl { margin-top: 22px; }
+.aid-ctl label { display: block; font-weight: 700; font-size: .9rem; margin-bottom: 6px; }
+input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 44px; background: transparent; cursor: pointer; touch-action: none; }
+input[type="range"]::-webkit-slider-runnable-track { height: 10px; border-radius: 10px; background: linear-gradient(90deg, var(--amber) var(--p, 0%), var(--paper-3) var(--p, 0%)); border: 2px solid var(--ink); }
+input[type="range"]::-moz-range-track { height: 10px; border-radius: 10px; background: var(--paper-3); border: 2px solid var(--ink); }
+input[type="range"]::-moz-range-progress { height: 10px; border-radius: 10px; background: var(--amber); }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 30px; height: 30px; margin-top: -12px; border-radius: 50%; background: var(--amber); border: 3px solid var(--ink); box-shadow: 0 3px 0 var(--ink); }
+input[type="range"]::-moz-range-thumb { width: 26px; height: 26px; border-radius: 50%; background: var(--amber); border: 3px solid var(--ink); }
+.ticks { display: flex; justify-content: space-between; font-size: .85rem; font-weight: 600; color: var(--ink-2); margin-top: -4px; }
+.aid-note { font-family: var(--serif); font-size: 1rem; line-height: 1.5; min-height: 3em; margin: 16px 0 0; }
+
+.wallet { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border: 2.5px solid var(--ink); border-radius: 16px; background: var(--navy); color: var(--paper); }
+.wallet span { font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; color: var(--on-navy-2); font-weight: 600; }
+.wallet output { font-weight: 800; font-size: 2.2rem; color: var(--amber); letter-spacing: -.02em; }
+.meter { height: 10px; border-radius: 10px; background: var(--paper-3); margin: 10px 0 18px; overflow: hidden; border: 2px solid var(--ink); }
+.meter i { display: block; height: 100%; background: var(--amber); transform-origin: 0 50%; transition: transform .35s var(--ease); }
+.items { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (min-width: 620px) { .items { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.item { width: 100%; min-height: 112px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 10px 12px; border-radius: 14px; border: 2.5px solid var(--ink); background: #fff; text-align: left; cursor: pointer; transition: transform .15s var(--ease), background .2s, opacity .2s; box-shadow: 0 3px 0 var(--ink); }
+.item:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--ink); }
+.item svg { width: 40px; height: 40px; }
+.item .nm { font-size: .9rem; font-weight: 600; line-height: 1.25; }
+.item .pr { font-weight: 800; }
+.item[aria-pressed="true"] { background: var(--amber-soft); }
+.item[aria-pressed="true"] .pr::before { content: "Bought · "; font-weight: 600; }
+.item[aria-disabled="true"] { opacity: .45; box-shadow: none; cursor: not-allowed; }
+.item.shake { animation: shake .35s; }
+@keyframes shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+.game-end { margin: 18px 0 0; padding: 14px 16px; border-radius: 14px; background: var(--navy); color: var(--paper); font-family: var(--serif); font-size: 1.125rem; line-height: 1.5; }
+.game-end small { display: block; font-family: var(--ui); font-size: .85rem; color: var(--on-navy-2); margin-top: 6px; }
+.game-row { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin-top: 14px; }
+.btn.small { min-height: 40px; padding: 0 16px; font-size: .9rem; }
+.btn.dark { background: var(--navy); border-color: var(--navy); color: var(--paper); }
+
+/* ---------- end card ---------- */
+.end h2 { font-family: var(--ui); font-weight: 800; font-size: 1.9rem; letter-spacing: -.02em; margin: 0 0 14px; }
+.end h3 { font-family: var(--ui); font-size: .82rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--teal-ink); margin: 26px 0 10px; }
+.shows { display: grid; gap: 12px; }
+@media (min-width: 620px) { .shows { grid-template-columns: 1fr 1fr; } }
+.shows div { border: 2.5px solid var(--ink); border-radius: 14px; padding: 14px 16px; background: #fff; }
+.shows b { display: block; font-size: 1rem; margin-bottom: 4px; }
+.shows p { margin: 0; font-family: var(--serif); font-size: 1rem; line-height: 1.5; }
+.sources { margin: 0; padding-left: 1.3em; font-size: .9rem; line-height: 1.5; color: var(--ink); }
+.sources li { margin-bottom: 8px; }
+.sources a { color: var(--teal-ink); word-break: break-word; }
+.method { font-size: .85rem; line-height: 1.5; color: var(--ink-2); }
+.dl { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.dl .btn { border-color: var(--ink); background: var(--navy); color: var(--paper); }
+.contact { font-family: var(--serif); font-size: 1.125rem; }
+.contact a { color: var(--teal-ink); font-weight: 600; }
+
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .card, .card[data-pos] { transform: none !important; transition: opacity .3s linear, visibility 0s linear .3s !important; }
+  .card[data-pos="now"] { transition: opacity .3s linear, visibility 0s !important; }
+  .screen, #reader, body.reading #intro, body.reading #reader { transform: none !important; }
+  .swipe-hint svg, .swipe-note svg { animation: none; }
+  .fill, .meter i { transition: none; }
+}
+
+/* ---------- print ---------- */
+@media print {
+  @page { size: Letter; margin: .85in .9in .8in; }
+  html, body { height: auto; overflow: visible; background: #fff !important; color: #111; }
+  .screen, .sprite { display: none !important; }
+  .print-view { display: block !important; }
+  [data-print="1"] .print-article[data-sample="2"], [data-print="2"] .print-article[data-sample="1"] { display: none; }
+  .print-article + .print-article { break-before: page; }
+  .print-article { font-family: var(--serif); font-size: 11.5pt; line-height: 1.55; color: #111; }
+  .p-kicker { font-family: var(--ui); font-size: 8.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #1F6B68; margin: 0 0 10pt; }
+  .print-article h1 { font-family: var(--ui); font-size: 26pt; line-height: 1.05; letter-spacing: -.02em; margin: 0 0 10pt; }
+  .p-dek { font-style: italic; font-size: 13.5pt; line-height: 1.4; margin: 0 0 8pt; }
+  .p-by { font-family: var(--ui); font-size: 9pt; color: #444; margin: 0 0 18pt; padding-bottom: 10pt; border-bottom: 1px solid #bbb; }
+  .print-article h3 { font-family: var(--ui); font-size: 9pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1F6B68; margin: 16pt 0 6pt; break-after: avoid; }
+  .print-article p { margin: 0 0 9pt; orphans: 3; widows: 3; }
+  .print-article sup { font-family: var(--ui); font-size: 7pt; line-height: 0; color: #1F6B68; padding-left: 1px; }
+  .print-article a { color: inherit; text-decoration: none; }
+  .p-notes { margin-top: 20pt; padding-top: 10pt; border-top: 1px solid #999; font-size: 9pt; line-height: 1.45; break-inside: avoid-page; }
+  .p-notes h2 { font-family: var(--ui); font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 6pt; }
+  .p-notes ol { margin: 0 0 8pt; padding-left: 1.4em; }
+  .p-notes li { margin-bottom: 4pt; }
+  .p-notes a { word-break: break-all; color: #1F6B68; font-size: 0; }
+  .p-notes a::after { content: attr(href); font-size: 8.5pt; }
+  .p-notes p { font-style: italic; margin: 0 0 4pt; }
+}
+</style>
+</head>
+<body>
+
+<!-- Illustration sprite: flat colors, thick friendly outlines -->
+<svg class="sprite" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <title>Illustration library</title>
+  <defs>
+    <symbol id="i-jug" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M44 30 v-9 a5 5 0 0 1 5 -5 h18 a5 5 0 0 1 5 5 v9" fill="none"/>
+      <rect x="80" y="18" width="12" height="14" rx="3" fill="#2E8C88"/>
+      <path d="M30 30 h52 l12 12 v58 a6 6 0 0 1 -6 6 h-58 a6 6 0 0 1 -6 -6 v-64 a6 6 0 0 1 6 -6z" fill="#F2A541"/>
+      <path d="M40 52 l38 38 M78 52 l-38 38" stroke-width="3.5" opacity=".35"/>
+      <path d="M36 44 h12" stroke="#F6F1E7" stroke-width="4"/></g></symbol>
+    <symbol id="i-bag" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M46 28 a14 14 0 0 1 28 0" fill="none"/>
+      <path d="M30 52 h-6 v30 h6 M90 52 h6 v30 h-6" fill="none"/>
+      <rect x="28" y="28" width="64" height="80" rx="20" fill="#2E8C88"/>
+      <rect x="38" y="68" width="44" height="30" rx="9" fill="#F6F1E7"/>
+      <path d="M38 78 h44"/><circle cx="60" cy="48" r="6" fill="#F2A541"/></g></symbol>
+    <symbol id="i-coins" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M8 108 h104"/>
+      <rect x="12" y="94" width="30" height="10" rx="5" fill="#F2A541"/><rect x="12" y="82" width="30" height="10" rx="5" fill="#F2A541"/><rect x="12" y="70" width="30" height="10" rx="5" fill="#F2A541"/><rect x="12" y="58" width="30" height="10" rx="5" fill="#F2A541"/><rect x="12" y="46" width="30" height="10" rx="5" fill="#F2A541"/><rect x="12" y="34" width="30" height="10" rx="5" fill="#F2A541"/>
+      <rect x="46" y="94" width="30" height="10" rx="5" fill="#F2A541"/><rect x="46" y="82" width="30" height="10" rx="5" fill="#F2A541"/><rect x="46" y="70" width="30" height="10" rx="5" fill="#F2A541"/>
+      <rect x="80" y="94" width="30" height="10" rx="5" fill="#F2A541"/>
+      <path d="M58 22 q24 0 36 30" fill="none" stroke="#2E8C88" stroke-width="5"/><path d="M84 48 l10 6 l4 -12" fill="none" stroke="#2E8C88" stroke-width="5"/></g></symbol>
+    <symbol id="i-lamp" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M26 36 L38 12 H94 L82 36 Z" fill="#2E8C88"/>
+      <path d="M53 12 l-12 24 M70 12 l-12 24 M32 24 H88" stroke-width="3" fill="none"/>
+      <path d="M60 36 v10"/>
+      <path d="M14 74 h-8 M114 74 h-8 M24 52 l-7 -5 M96 52 l7 -5 M24 96 l-7 5 M96 96 l7 5" stroke="#F2A541" stroke-width="5"/>
+      <path d="M40 48 h40 l-5 50 a8 8 0 0 1 -8 7 h-14 a8 8 0 0 1 -8 -7 z" fill="#F6F1E7"/>
+      <circle cx="60" cy="74" r="13" fill="#F2A541"/></g></symbol>
+    <symbol id="i-dome" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M60 14 v-6"/><rect x="54" y="14" width="12" height="12" rx="3" fill="#F2A541"/>
+      <path d="M34 56 a26 28 0 0 1 52 0 z" fill="#F6F1E7"/>
+      <path d="M60 30 v26 M48 33 q-5 10 -5 23 M72 33 q5 10 5 23" stroke-width="3" fill="none"/>
+      <rect x="34" y="56" width="52" height="12" fill="#F6F1E7"/>
+      <rect x="20" y="68" width="80" height="9" rx="2" fill="#2E8C88"/>
+      <path d="M28 77 V96 M39 77 V96 M50 77 V96 M60 77 V96 M70 77 V96 M81 77 V96 M92 77 V96" stroke-width="3.5"/>
+      <rect x="16" y="96" width="88" height="12" rx="2" fill="#F6F1E7"/><path d="M8 110 h104"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <circle cx="18" cy="38" r="8" fill="#F2A541"/><circle cx="102" cy="28" r="7" fill="#F2A541"/><circle cx="104" cy="62" r="5" fill="#F2A541"/>
+      <rect x="34" y="8" width="52" height="104" rx="11" fill="#2E8C88"/>
+      <rect x="41" y="20" width="38" height="72" rx="5" fill="#F6F1E7"/>
+      <circle cx="60" cy="42" r="12" fill="#F2A541"/><path d="M54 42 l4 5 l8 -9" fill="none" stroke-width="3.5"/>
+      <path d="M48 66 h24 M51 77 h18" stroke-width="3.5"/><circle cx="60" cy="102" r="3.5" fill="#F6F1E7"/></g></symbol>
+    <symbol id="i-pot" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M44 30 q-7 -8 0 -16 M60 26 q-7 -8 0 -16 M76 30 q-7 -8 0 -16" fill="none" stroke="#2E8C88"/>
+      <path d="M26 50 q34 -20 68 0 z" fill="#2E8C88"/><circle cx="60" cy="38" r="5" fill="#F2A541"/>
+      <path d="M26 62 h-10 M94 62 h10"/>
+      <path d="M24 52 h72 v36 a16 16 0 0 1 -16 16 h-40 a16 16 0 0 1 -16 -16 z" fill="#F2A541"/>
+      <path d="M36 66 h48" stroke="#F6F1E7"/></g></symbol>
+    <symbol id="i-bowl" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M26 60 q8 -30 34 -30 q26 0 34 30 z" fill="#F6F1E7"/>
+      <path d="M44 46 l4 2 M60 40 l4 1 M72 48 l4 -1 M52 54 l4 1 M66 56 l3 -2" stroke-width="3"/>
+      <path d="M16 60 h88 a44 40 0 0 1 -88 0 z" fill="#2E8C88"/>
+      <path d="M44 100 h32" /><path d="M30 72 h60" stroke="#F6F1E7" stroke-width="3.5" opacity=".7"/></g></symbol>
+    <symbol id="i-bus" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="12" y="26" width="96" height="60" rx="12" fill="#F2A541"/>
+      <rect x="20" y="36" width="22" height="18" rx="4" fill="#F6F1E7"/><rect x="49" y="36" width="22" height="18" rx="4" fill="#F6F1E7"/><rect x="78" y="36" width="22" height="18" rx="4" fill="#F6F1E7"/>
+      <path d="M12 68 h96" stroke="#2E8C88" stroke-width="6"/>
+      <circle cx="36" cy="88" r="10" fill="#0F1B2D"/><circle cx="84" cy="88" r="10" fill="#0F1B2D"/>
+      <path d="M8 104 h104" /></g></symbol>
+    <symbol id="i-soap" viewBox="0 0 120 120"><g stroke="#0F1B2D" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <circle cx="38" cy="34" r="10" fill="#F6F1E7"/><circle cx="62" cy="22" r="6" fill="#F6F1E7"/><circle cx="84" cy="36" r="12" fill="#F6F1E7"/>
+      <rect x="20" y="56" width="80" height="44" rx="14" fill="#A9D8D4"/>
+      <path d="M36 70 q6 -4 12 0" fill="none" stroke="#F6F1E7" stroke-width="4"/></g></symbol>
+  </defs>
+</svg>
+
+<!-- ================= INTRO ================= -->
+<section id="intro" class="screen" aria-labelledby="intro-title">
+  <div class="intro-stage">
+    <canvas id="scene" tabindex="0" role="img" aria-label="A brushed-metal FS monogram beside a low-poly globe. Drag, or use the arrow keys while focused, to spin them."></canvas>
+    <svg class="scene-fallback" id="scene-fallback" viewBox="0 0 400 220" role="img" aria-labelledby="fb-t" hidden>
+      <title id="fb-t">FS monogram beside a globe</title>
+      <text x="40" y="150" font-family="Schibsted Grotesk, sans-serif" font-weight="800" font-size="130" fill="#D9DEE4" stroke="#0F1B2D" stroke-width="3">FS</text>
+      <circle cx="300" cy="110" r="80" fill="#2E8C88" stroke="#F6F1E7" stroke-width="4"/>
+      <path d="M260 70 q20 -10 40 0 q10 20 -10 30 q-20 5 -30 -30z M300 130 q30 -10 40 10 q-10 30 -40 20z" fill="#F6F1E7"/>
+    </svg>
+    <p class="drag-tip" aria-hidden="true">Drag to spin</p>
+  </div>
+  <div class="intro-copy" id="intro-copy">
+    <p class="eyebrow">Writing samples</p>
+    <h1 id="intro-title">Two stories about the same problem: what poverty costs, and what fixes it.</h1>
+    <p class="intro-by">Farhan Siddiqui, Writing Samples for The Borgen Project.</p>
+    <div class="intro-actions">
+      <button class="btn" id="start" type="button">Start reading
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><title>Arrow</title><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <p class="swipe-hint">
+        <svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><title>Swipe left</title><path d="M31 10H4M11 3L4 10l7 7"/></svg>
+        Swipe to read
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= READER ================= -->
+<section id="reader" class="screen" aria-label="Writing samples reader" inert>
+  <header class="bar">
+    <button class="home" id="home" type="button" aria-label="Back to the start screen">FS</button>
+    <nav class="tabs" aria-label="Sections">
+      <button type="button" data-jump="s1"><span class="n">1</span>Explainer</button>
+      <button type="button" data-jump="s2"><span class="n">2</span>Narrative</button>
+      <button type="button" data-jump="end">Sources</button>
+    </nav>
+    <span class="readtime" id="readtime"></span>
+  </header>
+  <div class="stage" id="stage" role="region" aria-roledescription="carousel" aria-label="Story cards">
+    <p class="kb-hint" id="kb-hint" aria-hidden="true">Swipe, or use the arrow keys</p>
+  </div>
+  <div class="controls">
+    <button class="nav" id="prev" type="button" aria-label="Previous card">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><title>Previous</title><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <div class="dots-wrap">
+      <div class="dots" id="dots" role="group" aria-label="Cards in this section"></div>
+      <span class="pos" id="pos"></span>
+    </div>
+    <button class="nav" id="next" type="button" aria-label="Next card">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><title>Next</title><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+</section>
+
+<!-- ================= PRINT ================= -->
+<div class="print-view" id="print-view"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+/* Article text is synced from sample-1.md and sample-2.md. */
+const DATA = /*DATA:START*/{"samples":[{"id":"s1","num":1,"kind":"News explainer","title":"The 0.09 Percent Problem","dek":"The U.S. cut its foreign aid by more than half in 2025. The first people to feel it were already hungry.","words":688,"readMin":3,"cards":[{"type":"title","art":"coins"},{"type":"text","art":"pot","blocks":[{"p":"When Washington froze foreign aid in early 2025, about 80 percent of Sudan's 1,460 community kitchens shut down. The kitchens were feeding a country at war."},{"p":"They are run by Emergency Response Rooms, neighborhood volunteer groups that cook where UN agencies and big relief groups cannot reach. Since the civil war began in April 2023, the kitchens have kept hundreds of thousands of people alive, relief workers told <a href=\"https://www.aljazeera.com/features/2025/3/5/sudanese-starve-as-soup-kitchens-close-down-and-warring-parties-block-aid\" target=\"_blank\" rel=\"noopener\">Al Jazeera<\/a>. Part of their money came from USAID, which covered 44 percent of Sudan's $1.8 billion humanitarian response in 2024, according to UN figures in the same report."}]},{"type":"text","art":null,"blocks":[{"p":"\"We are speaking about 1.8 million people who benefit from these kitchens,\" Hajooj Kuka, a spokesperson for the response rooms in Khartoum state, told Al Jazeera in March 2025. By then, donations from Sudanese abroad had reopened hundreds of kitchens. Sixty-three percent were still closed. At the time, more than 600,000 people in Sudan faced famine-level hunger and some 8 million more were close to it, according to the UN-backed hunger monitor cited in the report."},{"h":"The numbers"},{"p":"Sudan was one stop in a record year. Aid from the 34 members of the OECD's Development Assistance Committee, the club of major donor governments, fell 23.1 percent in 2025, to $174.3 billion, <a href=\"https://unstats.un.org/sdgs/report/2026/Goal-17/\" target=\"_blank\" rel=\"noopener\">the UN reports<\/a>. That is the largest one-year drop ever recorded, and it puts global aid back at 2015 levels."}]},{"type":"text","art":null,"blocks":[{"p":"The United States drove three quarters of the decline. U.S. aid fell 56.9 percent, from about $63 billion in 2024 to just under $29 billion in 2025, <a href=\"https://www.aljazeera.com/news/2026/4/9/us-led-historic-foreign-aid-decline-in-2025-amid-trump-cuts-oecd\" target=\"_blank\" rel=\"noopener\">according to OECD data<\/a>."},{"p":"As a share of gross national income, using <a href=\"https://data.worldbank.org/indicator/NY.GNP.MKTP.CD?locations=US\" target=\"_blank\" rel=\"noopener\">World Bank figures<\/a>, U.S. aid fell from about 0.22 percent in 2024 to about 0.09 percent in 2025. Of every $100 Americans earned, aid went from 22 cents to 9."},{"p":"Other donors are not filling the hole. Twenty-six of the 34 committee members cut their aid in 2025. Five of the biggest donors (France, Germany, Japan, the United Kingdom and the United States) made up 95.7 percent of the drop. A further 6.9 percent decline is projected for 2026."}]},{"type":"widget","widget":"aid"},{"type":"text","art":"bowl","blocks":[{"h":"Who feels it first"},{"p":"Much of the cut came out of emergency help. The UN says the 2025 drop came largely from falling humanitarian aid, smaller budgets for hosting refugees inside donor countries, and a 27 percent cut in core funding for UN agencies."},{"p":"The people on the receiving end have almost no cushion. About 826 million people, one in ten worldwide, live on less than $3 a day, and 71 percent of them are in sub-Saharan Africa, according to the <a href=\"https://unstats.un.org/sdgs/report/2026/Goal-01/\" target=\"_blank\" rel=\"noopener\">UN's 2026 progress report<\/a>. Even before the 2025 cuts, aid aimed squarely at poverty was thin. Grants for poverty reduction fell 8.7 percent in 2024, to $19.1 billion. That works out to 0.02 percent of donor countries' national income."}]},{"type":"text","art":"phone","blocks":[{"h":"What would help"},{"p":"None of the fixes below needs a new agency. Start with the money that is left. A smaller budget goes further in programs that reach the poorest households directly, and cash transfers do that better than most spending. In government budgets, the UN found, 32 percent of spending on cash and near-cash transfers reaches the poorest fifth of people, compared with 18 percent of health spending."},{"p":"Congress is the second lever. Foreign aid lives in the spending bills it writes every year. The White House can ask for cuts, but the House and Senate set the final numbers. Members who never hear from voters about aid have little reason to fight for it."}]},{"type":"text","art":"dome","blocks":[{"p":"The third is local groups. Sudan's kitchens reached neighborhoods that convoys could not, and when U.S. money stopped, they raised some of it back from the diaspora and small charities. Donors can fund groups like these directly instead of routing every dollar through large contractors."},{"h":"Your move"},{"p":"Next year's aid budget will be decided by 535 people in Congress, and three of them represent you. Write to your House member and both senators. Tell them you want foreign aid funded in the next spending bill and name one program you care about, such as emergency food or child health. You can <a href=\"https://www.house.gov/representatives/find-your-representative\" target=\"_blank\" rel=\"noopener\">find your representative<\/a> by ZIP code. When the bill comes up for a vote, write again."}]}],"print":[{"p":"When Washington froze foreign aid in early 2025, about 80 percent of Sudan's 1,460 community kitchens shut down. The kitchens were feeding a country at war."},{"p":"They are run by Emergency Response Rooms, neighborhood volunteer groups that cook where UN agencies and big relief groups cannot reach. Since the civil war began in April 2023, the kitchens have kept hundreds of thousands of people alive, relief workers told <a href=\"https://www.aljazeera.com/features/2025/3/5/sudanese-starve-as-soup-kitchens-close-down-and-warring-parties-block-aid\" target=\"_blank\" rel=\"noopener\">Al Jazeera<\/a>. Part of their money came from USAID, which covered 44 percent of Sudan's $1.8 billion humanitarian response in 2024, according to UN figures in the same report."},{"p":"\"We are speaking about 1.8 million people who benefit from these kitchens,\" Hajooj Kuka, a spokesperson for the response rooms in Khartoum state, told Al Jazeera in March 2025. By then, donations from Sudanese abroad had reopened hundreds of kitchens. Sixty-three percent were still closed. At the time, more than 600,000 people in Sudan faced famine-level hunger and some 8 million more were close to it, according to the UN-backed hunger monitor cited in the report."},{"h":"The numbers"},{"p":"Sudan was one stop in a record year. Aid from the 34 members of the OECD's Development Assistance Committee, the club of major donor governments, fell 23.1 percent in 2025, to $174.3 billion, <a href=\"https://unstats.un.org/sdgs/report/2026/Goal-17/\" target=\"_blank\" rel=\"noopener\">the UN reports<\/a>. That is the largest one-year drop ever recorded, and it puts global aid back at 2015 levels."},{"p":"The United States drove three quarters of the decline. U.S. aid fell 56.9 percent, from about $63 billion in 2024 to just under $29 billion in 2025, <a href=\"https://www.aljazeera.com/news/2026/4/9/us-led-historic-foreign-aid-decline-in-2025-amid-trump-cuts-oecd\" target=\"_blank\" rel=\"noopener\">according to OECD data<\/a>."},{"p":"As a share of gross national income, using <a href=\"https://data.worldbank.org/indicator/NY.GNP.MKTP.CD?locations=US\" target=\"_blank\" rel=\"noopener\">World Bank figures<\/a>, U.S. aid fell from about 0.22 percent in 2024 to about 0.09 percent in 2025. Of every $100 Americans earned, aid went from 22 cents to 9."},{"p":"Other donors are not filling the hole. Twenty-six of the 34 committee members cut their aid in 2025. Five of the biggest donors (France, Germany, Japan, the United Kingdom and the United States) made up 95.7 percent of the drop. A further 6.9 percent decline is projected for 2026."},{"h":"Who feels it first"},{"p":"Much of the cut came out of emergency help. The UN says the 2025 drop came largely from falling humanitarian aid, smaller budgets for hosting refugees inside donor countries, and a 27 percent cut in core funding for UN agencies."},{"p":"The people on the receiving end have almost no cushion. About 826 million people, one in ten worldwide, live on less than $3 a day, and 71 percent of them are in sub-Saharan Africa, according to the <a href=\"https://unstats.un.org/sdgs/report/2026/Goal-01/\" target=\"_blank\" rel=\"noopener\">UN's 2026 progress report<\/a>. Even before the 2025 cuts, aid aimed squarely at poverty was thin. Grants for poverty reduction fell 8.7 percent in 2024, to $19.1 billion. That works out to 0.02 percent of donor countries' national income."},{"h":"What would help"},{"p":"None of the fixes below needs a new agency. Start with the money that is left. A smaller budget goes further in programs that reach the poorest households directly, and cash transfers do that better than most spending. In government budgets, the UN found, 32 percent of spending on cash and near-cash transfers reaches the poorest fifth of people, compared with 18 percent of health spending."},{"p":"Congress is the second lever. Foreign aid lives in the spending bills it writes every year. The White House can ask for cuts, but the House and Senate set the final numbers. Members who never hear from voters about aid have little reason to fight for it."},{"p":"The third is local groups. Sudan's kitchens reached neighborhoods that convoys could not, and when U.S. money stopped, they raised some of it back from the diaspora and small charities. Donors can fund groups like these directly instead of routing every dollar through large contractors."},{"h":"Your move"},{"p":"Next year's aid budget will be decided by 535 people in Congress, and three of them represent you. Write to your House member and both senators. Tell them you want foreign aid funded in the next spending bill and name one program you care about, such as emergency food or child health. You can <a href=\"https://www.house.gov/representatives/find-your-representative\" target=\"_blank\" rel=\"noopener\">find your representative<\/a> by ZIP code. When the bill comes up for a vote, write again."}],"sources":[{"html":"Mat Nashed, \"Sudanese starve as soup kitchens close and warring parties block aid,\" Al Jazeera, March 5, 2025. <a href=\"https://www.aljazeera.com/features/2025/3/5/sudanese-starve-as-soup-kitchens-close-down-and-warring-parties-block-aid\" target=\"_blank\" rel=\"noopener\">aljazeera.com<\/a>","urls":["https://www.aljazeera.com/features/2025/3/5/sudanese-starve-as-soup-kitchens-close-down-and-warring-parties-block-aid"]},{"html":"United Nations Statistics Division, <em>The Sustainable Development Goals Report 2026<\/em>, Goal 17. <a href=\"https://unstats.un.org/sdgs/report/2026/Goal-17/\" target=\"_blank\" rel=\"noopener\">unstats.un.org<\/a>","urls":["https://unstats.un.org/sdgs/report/2026/Goal-17/"]},{"html":"Joseph Stepansky, \"US led 'historic' foreign aid decline in 2025 amid Trump cuts: OECD,\" Al Jazeera, April 9, 2026. <a href=\"https://www.aljazeera.com/news/2026/4/9/us-led-historic-foreign-aid-decline-in-2025-amid-trump-cuts-oecd\" target=\"_blank\" rel=\"noopener\">aljazeera.com<\/a>","urls":["https://www.aljazeera.com/news/2026/4/9/us-led-historic-foreign-aid-decline-in-2025-amid-trump-cuts-oecd"]},{"html":"World Bank, World Development Indicators, GNI (current US$), United States, 2024 and 2025. <a href=\"https://data.worldbank.org/indicator/NY.GNP.MKTP.CD?locations=US\" target=\"_blank\" rel=\"noopener\">data.worldbank.org<\/a>","urls":["https://data.worldbank.org/indicator/NY.GNP.MKTP.CD?locations=US"]},{"html":"United Nations Statistics Division, <em>The Sustainable Development Goals Report 2026<\/em>, Goal 1. <a href=\"https://unstats.un.org/sdgs/report/2026/Goal-01/\" target=\"_blank\" rel=\"noopener\">unstats.un.org<\/a>","urls":["https://unstats.un.org/sdgs/report/2026/Goal-01/"]},{"html":"U.S. House of Representatives, \"Find Your Representative.\" <a href=\"https://www.house.gov/representatives/find-your-representative\" target=\"_blank\" rel=\"noopener\">house.gov<\/a>","urls":["https://www.house.gov/representatives/find-your-representative"]}],"notes":["Note on the share of national income: OECD aid totals (source 3) divided by World Bank GNI (source 4): $63 billion / $28.99 trillion = 0.22 percent for 2024; $29 billion / $30.59 trillion = 0.09 percent for 2025. The OECD's own ratios use its own income measure and may differ slightly."]},{"id":"s2","num":2,"kind":"Narrative","title":"A Day on Three Dollars","dek":"Spend one day below the poverty line. The money runs out before the day does.","words":735,"readMin":4,"cards":[{"type":"title","art":"lamp"},{"type":"text","art":"jug","blocks":[{"h":"5:00 a.m."},{"p":"You wake up at 5, in the dark, because the line at the water kiosk is long by 6. Today you have three dollars. Everything your family needs has to fit inside it."},{"p":"The solar lamp on the shelf kept a little charge from yesterday's sun. In its weak light you find the two yellow jerrycans by the door and step outside. The air smells of wet earth and last night's cooking smoke. Somewhere down the road, a radio is already on."}]},{"type":"text","art":"coins","blocks":[{"p":"The three dollars come from the World Bank, which sets its poverty line in dollars adjusted for local prices. The line is meant to buy roughly what $3 bought in an American store in 2021. Here in western Kenya, by my math from <a href=\"https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=KE\" target=\"_blank\" rel=\"noopener\">World Bank price data<\/a>, that comes to about 160 shillings a day at 2025 prices, or about $1.24 at the bank's exchange rate. You are one of roughly <a href=\"https://unstats.un.org/sdgs/report/2026/Goal-01/\" target=\"_blank\" rel=\"noopener\">826 million people<\/a> living below that line."},{"h":"6:00 a.m."},{"p":"The kiosk charges by the jerrycan. You pay for two, and the coins leave your hand before the sun is fully up. One jerrycan rides on your head. The other pulls at your arm the whole way home, and the walk back takes longer than the walk there."}]},{"type":"text","art":"bag","blocks":[{"p":"Your daughter is awake when you return. She hands you a folded note from her teacher: the exam fee is due Friday. Pay part of it today, and tomorrow there may be no water money. Wait, and she may spend exam day sitting outside the classroom while the others write."},{"p":"The note goes into your pocket. Friday is three days away."},{"h":"7:30 a.m."},{"p":"Work, when it comes, is in town. Traders at the market pay people to carry sacks, and they pick whoever shows up early. The minibus gets you there on time, but the fare both ways eats most of what the water left you. Walk, and you keep the fare and arrive after the trucks are unloaded."},{"p":"You take the bus. That means no lunch."}]},{"type":"text","art":"bus","blocks":[{"h":"1:00 p.m."},{"p":"By midday the market smells of diesel and frying dough. A woman at a roadside stall turns mandazi in a black pan, and the smell follows you down the row. Your fingers find the coins in your pocket and count them. You don't buy one."},{"h":"6:00 p.m."},{"p":"On the way home you buy maize flour for ugali and a bunch of greens. That is dinner. Soap can wait another day. So can phone credit, though without it you will miss the call if a trader needs hands tomorrow."},{"h":"9:00 p.m."},{"p":"Your son coughs through dinner. The clinic is a bus ride away, and a visit costs the fare plus a day without pay. You decide to wait and see if it passes. You turn the lamp down to save the charge and run through tomorrow in your head: water, fare, flour, the fee."}]},{"type":"widget","widget":"budget"},{"type":"text","art":"phone","blocks":[{"h":"The other morning"},{"p":"Run the morning again with one difference. Your phone buzzes before dawn. A text says money has arrived, a large sum, all at once, and you can spend it on whatever you decide matters."},{"p":"For 10,500 households in Siaya county, in western Kenya, that text was real. Between 2014 and 2017, the nonprofit GiveDirectly sent each of them a one-time payment of $1,000 by mobile money, with no conditions attached. Researchers from UC Berkeley and the University of Oxford then tracked what followed, including data on more than 100,000 births."},{"p":"Among mothers who were pregnant when the money came, infant deaths fell 48 percent, <a href=\"https://cega.berkeley.edu/article/cash-transfers-cut-infant-mortality/\" target=\"_blank\" rel=\"noopener\">the researchers found<\/a>. Deaths before age five fell 45 percent. The team links the change to more hospital births, more rest for pregnant women and better nutrition, with the biggest gains in villages near a health clinic."}]},{"type":"text","art":"lamp","blocks":[{"p":"The money traveled, too. An earlier study of the same payments found that neighbors who got nothing still gained, as the local economy grew by about $2.50 for every dollar sent. The infant results come from a working paper, and other researchers will test them. Still, the drop in deaths is on par with malaria prevention and routine vaccination, according to Berkeley's Center for Effective Global Action, and the program was never designed to save lives."},{"p":"Picture the morning again. You are in the water line at 5, same as always, with two yellow jerrycans. The exam fee is paid. Your son saw a nurse on Tuesday, and the cough is gone. For once, the three dollars only has to cover today."}]}],"print":[{"h":"5:00 a.m."},{"p":"You wake up at 5, in the dark, because the line at the water kiosk is long by 6. Today you have three dollars. Everything your family needs has to fit inside it."},{"p":"The solar lamp on the shelf kept a little charge from yesterday's sun. In its weak light you find the two yellow jerrycans by the door and step outside. The air smells of wet earth and last night's cooking smoke. Somewhere down the road, a radio is already on."},{"p":"The three dollars come from the World Bank, which sets its poverty line in dollars adjusted for local prices. The line is meant to buy roughly what $3 bought in an American store in 2021. Here in western Kenya, by my math from <a href=\"https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=KE\" target=\"_blank\" rel=\"noopener\">World Bank price data<\/a>, that comes to about 160 shillings a day at 2025 prices, or about $1.24 at the bank's exchange rate. You are one of roughly <a href=\"https://unstats.un.org/sdgs/report/2026/Goal-01/\" target=\"_blank\" rel=\"noopener\">826 million people<\/a> living below that line."},{"h":"6:00 a.m."},{"p":"The kiosk charges by the jerrycan. You pay for two, and the coins leave your hand before the sun is fully up. One jerrycan rides on your head. The other pulls at your arm the whole way home, and the walk back takes longer than the walk there."},{"p":"Your daughter is awake when you return. She hands you a folded note from her teacher: the exam fee is due Friday. Pay part of it today, and tomorrow there may be no water money. Wait, and she may spend exam day sitting outside the classroom while the others write."},{"p":"The note goes into your pocket. Friday is three days away."},{"h":"7:30 a.m."},{"p":"Work, when it comes, is in town. Traders at the market pay people to carry sacks, and they pick whoever shows up early. The minibus gets you there on time, but the fare both ways eats most of what the water left you. Walk, and you keep the fare and arrive after the trucks are unloaded."},{"p":"You take the bus. That means no lunch."},{"h":"1:00 p.m."},{"p":"By midday the market smells of diesel and frying dough. A woman at a roadside stall turns mandazi in a black pan, and the smell follows you down the row. Your fingers find the coins in your pocket and count them. You don't buy one."},{"h":"6:00 p.m."},{"p":"On the way home you buy maize flour for ugali and a bunch of greens. That is dinner. Soap can wait another day. So can phone credit, though without it you will miss the call if a trader needs hands tomorrow."},{"h":"9:00 p.m."},{"p":"Your son coughs through dinner. The clinic is a bus ride away, and a visit costs the fare plus a day without pay. You decide to wait and see if it passes. You turn the lamp down to save the charge and run through tomorrow in your head: water, fare, flour, the fee."},{"h":"The other morning"},{"p":"Run the morning again with one difference. Your phone buzzes before dawn. A text says money has arrived, a large sum, all at once, and you can spend it on whatever you decide matters."},{"p":"For 10,500 households in Siaya county, in western Kenya, that text was real. Between 2014 and 2017, the nonprofit GiveDirectly sent each of them a one-time payment of $1,000 by mobile money, with no conditions attached. Researchers from UC Berkeley and the University of Oxford then tracked what followed, including data on more than 100,000 births."},{"p":"Among mothers who were pregnant when the money came, infant deaths fell 48 percent, <a href=\"https://cega.berkeley.edu/article/cash-transfers-cut-infant-mortality/\" target=\"_blank\" rel=\"noopener\">the researchers found<\/a>. Deaths before age five fell 45 percent. The team links the change to more hospital births, more rest for pregnant women and better nutrition, with the biggest gains in villages near a health clinic."},{"p":"The money traveled, too. An earlier study of the same payments found that neighbors who got nothing still gained, as the local economy grew by about $2.50 for every dollar sent. The infant results come from a working paper, and other researchers will test them. Still, the drop in deaths is on par with malaria prevention and routine vaccination, according to Berkeley's Center for Effective Global Action, and the program was never designed to save lives."},{"p":"Picture the morning again. You are in the water line at 5, same as always, with two yellow jerrycans. The exam fee is paid. Your son saw a nurse on Tuesday, and the cough is gone. For once, the three dollars only has to cover today."}],"sources":[{"html":"World Bank, World Development Indicators: PPP conversion factor, private consumption (Kenya, 2021: 42.43 shillings per international dollar), <a href=\"https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=KE\" target=\"_blank\" rel=\"noopener\">data.worldbank.org<\/a> ; consumer price index (Kenya, 2021: 212.47; 2025: 267.83), <a href=\"https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=KE\" target=\"_blank\" rel=\"noopener\">data.worldbank.org<\/a> ; official exchange rate (Kenya, 2025: 129.30 shillings per U.S. dollar), <a href=\"https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=KE\" target=\"_blank\" rel=\"noopener\">data.worldbank.org<\/a>","urls":["https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=KE","https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=KE","https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=KE"]},{"html":"United Nations Statistics Division, <em>The Sustainable Development Goals Report 2026<\/em>, Goal 1. <a href=\"https://unstats.un.org/sdgs/report/2026/Goal-01/\" target=\"_blank\" rel=\"noopener\">unstats.un.org<\/a>","urls":["https://unstats.un.org/sdgs/report/2026/Goal-01/"]},{"html":"Center for Effective Global Action, UC Berkeley, \"Cash Transfers Dramatically Cut Infant Mortality in Kenya, New Research Finds,\" August 18, 2025. <a href=\"https://cega.berkeley.edu/article/cash-transfers-cut-infant-mortality/\" target=\"_blank\" rel=\"noopener\">cega.berkeley.edu<\/a>","urls":["https://cega.berkeley.edu/article/cash-transfers-cut-infant-mortality/"]}],"notes":["Note on the shilling figure: $3.00 x 42.43 (2021 PPP factor) x (267.83 / 212.47, CPI 2025 over 2021) = about 160 shillings a day. Divided by the 2025 exchange rate of 129.30, that is about $1.24.","The scenes in this piece are a composite written in the second person. No real person is quoted or described."]}]}/*DATA:END*/;
+
+/* Contact address, assembled at runtime so it is not stored as one plain string. */
+const CONTACT_EMAIL = ["aurenixmusic2010", "gmail.com"].join("@");
+
+(function () {
+  "use strict";
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const mqReduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let reduced = mqReduce.matches;
+  const PRINT_ONLY = document.documentElement.hasAttribute("data-print");
+
+  const ART_TITLES = {
+    jug: "A yellow water jerrycan", bag: "A school backpack", coins: "Stacks of coins getting shorter",
+    lamp: "A small solar lamp with its panel", dome: "The U.S. Capitol dome", phone: "A phone showing a mobile money payment received",
+    pot: "A cooking pot on the boil", bowl: "A bowl of food", bus: "A minibus", soap: "A bar of soap with bubbles"
+  };
+  let artN = 0;
+  function art(name, cls) {
+    const id = "art-" + (++artN);
+    return '<svg class="' + cls + '" viewBox="0 0 120 120" role="img" aria-labelledby="' + id + '"><title id="' + id + '">' +
+      esc(ART_TITLES[name]) + '</title><use href="#i-' + name + '"/></svg>';
+  }
+
+  /* ---------------- build cards ---------------- */
+  const stage = $("#stage");
+  const cards = [];      // {el, section, idxInSection}
+  const sections = {};   // id -> {start, count, label, readMin}
+
+  function addCard(section, html, cls, label) {
+    const el = document.createElement("article");
+    el.className = "card " + (cls || "");
+    el.setAttribute("role", "group");
+    el.setAttribute("aria-roledescription", "card");
+    el.dataset.pos = "future";
+    el.innerHTML = '<div class="card-inner">' + html + "</div>";
+    stage.appendChild(el);
+    if (!sections[section]) sections[section] = { start: cards.length, count: 0, label };
+    cards.push({ el, section, i: sections[section].count });
+    sections[section].count++;
+    return el;
+  }
+
+  function blocksHTML(blocks) {
+    return blocks.map((b) => (b.h ? "<h3>" + esc(b.h) + "</h3>" : "<p>" + b.p + "</p>")).join("");
+  }
+
+  function swipeArrow() {
+    return '<svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><title>Swipe left</title><path d="M31 10H4M11 3L4 10l7 7"/></svg>';
+  }
+
+  function buildSample(s) {
+    const sid = s.id;
+    s.cards.forEach((c) => {
+      if (c.type === "title") {
+        addCard(sid,
+          art(c.art, "title-art") +
+          '<p class="kicker">Sample ' + s.num + " · " + esc(s.kind) + "</p>" +
+          "<h2>" + esc(s.title) + "</h2>" +
+          '<p class="dek">' + s.dek + "</p>" +
+          '<p class="meta"><span>By <b>Farhan Siddiqui</b></span><span>' + s.words + " words</span><span>" + s.readMin + " min read</span></p>" +
+          '<p class="swipe-note">' + swipeArrow() + " Swipe or press → to begin</p>",
+          "title-card", "Sample " + s.num);
+      } else if (c.type === "text") {
+        addCard(sid, '<div class="prose">' + (c.art ? art(c.art, "spot") : "") + blocksHTML(c.blocks) + "</div>");
+      } else if (c.type === "widget" && c.widget === "aid") {
+        addCard(sid, aidWidgetHTML(), "widget");
+      } else if (c.type === "widget" && c.widget === "budget") {
+        addCard(sid, budgetWidgetHTML(), "widget");
+      }
+    });
+    sections[sid].readMin = s.readMin;
+    sections[sid].label = "Sample " + s.num;
+  }
+
+  /* ---------------- Aid Shrink widget ----------------
+     2024 and 2025 U.S. totals: OECD preliminary data as reported by Al Jazeera (Apr 9, 2026).
+     All-donor totals and the 6.9% 2026 projection: UN SDG Report 2026, Goal 17 (OECD data).
+     Share of national income: U.S. aid / World Bank GNI (2024: $28.99T, 2025: $30.59T). */
+  const AID = {
+    2024: { us: 63, usLabel: "about $63 billion", gni: "0.22%", dac: 214.6, dacLabel: "$214.6 billion",
+            note: "Before the cuts: about 22 cents of every $100 the country earned went to foreign aid." },
+    2025: { us: 29, usLabel: "just under $29 billion", gni: "0.09%", dac: 174.3, dacLabel: "$174.3 billion",
+            note: "U.S. aid fell 56.9 percent, three quarters of the record drop across all major donors. Aid fell to about 9 cents per $100." },
+    2026: { us: 29, usLabel: "no U.S. projection yet", gni: "n/a", dac: 162.3, dacLabel: "about $162 billion, projected",
+            note: "No U.S. figure has been published. Across all major donors, a further 6.9 percent decline is projected.", projected: true }
+  };
+  function aidWidgetHTML() {
+    return '<p class="kicker">Interactive · Aid Shrink</p>' +
+      "<h3>Drag the years</h3>" +
+      '<p class="lead">The teal bar is U.S. foreign aid. Move the slider from 2024 to 2026 and watch what is left.</p>' +
+      '<div class="aid-read"><div class="aid-year" id="aid-year" aria-hidden="true">2024</div>' +
+      '<div class="aid-gni"><output id="aid-gni" for="aid-range">0.22%</output><span>of U.S. national income</span></div></div>' +
+      '<div class="track" aria-hidden="true"><div class="fill" id="aid-us"></div></div>' +
+      '<div class="bar-label"><span>U.S. aid</span><b id="aid-us-l">about $63 billion</b></div>' +
+      '<div class="track small" aria-hidden="true" style="margin-top:14px"><div class="fill" id="aid-dac"></div></div>' +
+      '<div class="bar-label"><span>All major donors</span><b id="aid-dac-l">$214.6 billion</b></div>' +
+      '<div class="aid-ctl"><label for="aid-range">Year</label>' +
+      '<input type="range" id="aid-range" min="2024" max="2026" step="0.01" value="2024">' +
+      '<div class="ticks" aria-hidden="true"><span>2024</span><span>2025</span><span>2026</span></div></div>' +
+      '<p class="aid-note" id="aid-note" aria-live="polite"></p>' +
+      '<p class="src">Sources: OECD preliminary data via <a href="https://www.aljazeera.com/news/2026/4/9/us-led-historic-foreign-aid-decline-in-2025-amid-trump-cuts-oecd" target="_blank" rel="noopener">Al Jazeera</a> (April 9, 2026); <a href="https://unstats.un.org/sdgs/report/2026/Goal-17/" target="_blank" rel="noopener">UN SDG Report 2026, Goal 17</a>; <a href="https://data.worldbank.org/indicator/NY.GNP.MKTP.CD?locations=US" target="_blank" rel="noopener">World Bank GNI</a>. Share of national income and the 2026 dollar figure are the author\'s calculations.</p>';
+  }
+  function initAid() {
+    const range = $("#aid-range");
+    if (!range) return;
+    const us = $("#aid-us"), dac = $("#aid-dac");
+    let shownYear = null;
+    const lerp = (a, b, t) => a + (b - a) * t;
+    function render(v, snap) {
+      const y0 = Math.floor(Math.min(v, 2025.999)), t = v - y0;
+      const A = AID[y0], B = AID[Math.min(y0 + 1, 2026)];
+      const usV = lerp(A.us, B.us, t), dacV = lerp(A.dac, B.dac, t);
+      us.style.transform = "scaleX(" + (usV / 63).toFixed(4) + ")";
+      dac.style.transform = "scaleX(" + (dacV / 214.6).toFixed(4) + ")";
+      range.style.setProperty("--p", ((v - 2024) / 2 * 100).toFixed(1) + "%");
+      const year = Math.round(v);
+      us.classList.toggle("hatched", year === 2026);
+      if (year !== shownYear || snap) {
+        shownYear = year;
+        const d = AID[year];
+        $("#aid-year").textContent = year;
+        $("#aid-gni").textContent = d.gni;
+        $("#aid-us-l").textContent = d.usLabel;
+        $("#aid-dac-l").textContent = d.dacLabel;
+        $("#aid-note").textContent = d.note;
+        range.setAttribute("aria-valuetext", year + ": U.S. aid " + d.usLabel + ", " + (d.gni === "n/a" ? "no share of income yet" : d.gni + " of national income") + ". All major donors " + d.dacLabel + ".");
+      }
+    }
+    function snapTo(y) { range.value = y; render(y, true); }
+    range.addEventListener("input", () => render(parseFloat(range.value)));
+    range.addEventListener("change", () => snapTo(Math.round(parseFloat(range.value))));
+    range.addEventListener("keydown", (e) => {
+      const y = Math.round(parseFloat(range.value));
+      let n = null;
+      if (e.key === "ArrowRight" || e.key === "ArrowUp" || e.key === "PageUp") n = Math.min(2026, y + 1);
+      if (e.key === "ArrowLeft" || e.key === "ArrowDown" || e.key === "PageDown") n = Math.max(2024, y - 1);
+      if (e.key === "Home") n = 2024;
+      if (e.key === "End") n = 2026;
+      if (n !== null) { e.preventDefault(); snapTo(n); }
+    });
+    snapTo(2024);
+  }
+
+  /* ---------------- $3 Budget widget ----------------
+     Prices are illustrative shares of a $3.00 day, not survey prices.
+     The shilling value of the line: World Bank PPP factor and CPI for Kenya (see sample-2 sources). */
+  const ITEMS = [
+    { id: "water", name: "Two jerrycans of water", price: 0.40, art: "jug" },
+    { id: "food", name: "Maize flour and greens for dinner", price: 1.10, art: "bowl" },
+    { id: "bus", name: "Bus fare, both ways", price: 0.90, art: "bus" },
+    { id: "fee", name: "Part of the exam fee", price: 0.75, art: "bag" },
+    { id: "credit", name: "Phone credit", price: 0.25, art: "phone" },
+    { id: "soap", name: "A bar of soap", price: 0.30, art: "soap" }
+  ];
+  const money = (c) => "$" + (c / 100).toFixed(2);
+  function budgetWidgetHTML() {
+    return '<p class="kicker">Interactive · $3 Budget</p>' +
+      "<h3>Spend the day</h3>" +
+      '<p class="lead">You have $3.00 until tomorrow. Tap what you buy. Tap again to put it back.</p>' +
+      '<div class="wallet"><span>Left today</span><output id="wallet" aria-live="polite">$3.00</output></div>' +
+      '<div class="meter" aria-hidden="true"><i id="meter"></i></div>' +
+      '<ul class="items">' + ITEMS.map((it) =>
+        '<li><button type="button" class="item" data-id="' + it.id + '" aria-pressed="false">' +
+        art(it.art, "") + '<span class="nm">' + esc(it.name) + '</span><span class="pr">' + money(Math.round(it.price * 100)) + "</span></button></li>").join("") +
+      "</ul>" +
+      '<div class="game-end" id="game-end" role="status" hidden></div>' +
+      '<div class="game-row"><span class="sr-only" id="game-msg" aria-live="assertive"></span>' +
+      '<button type="button" class="btn small dark" id="game-reset">Start the day over</button></div>' +
+      '<p class="src">Prices are illustrative, scaled to a $3.00 day. The $3.00 line and the 826 million figure: <a href="https://unstats.un.org/sdgs/report/2026/Goal-01/" target="_blank" rel="noopener">UN SDG Report 2026, Goal 1</a>. In Kenya the line comes to about 160 shillings a day at 2025 prices, by the author\'s calculation from World Bank <a href="https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=KE" target="_blank" rel="noopener">PPP</a> and <a href="https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=KE" target="_blank" rel="noopener">price</a> data.</p>';
+  }
+  function initBudget() {
+    const wallet = $("#wallet");
+    if (!wallet) return;
+    const bought = new Set();
+    const cents = (id) => Math.round(ITEMS.find((i) => i.id === id).price * 100);
+    const left = () => 300 - [...bought].reduce((a, id) => a + cents(id), 0);
+    const btns = $$(".item");
+    const end = $("#game-end"), msg = $("#game-msg");
+    function update() {
+      const l = left();
+      wallet.textContent = money(l);
+      $("#meter").style.transform = "scaleX(" + (l / 300).toFixed(3) + ")";
+      const open = ITEMS.filter((i) => !bought.has(i.id));
+      btns.forEach((b) => {
+        const id = b.dataset.id, has = bought.has(id);
+        b.setAttribute("aria-pressed", has ? "true" : "false");
+        b.setAttribute("aria-disabled", !has && cents(id) > l ? "true" : "false");
+      });
+      const stuck = open.length > 0 && open.every((i) => Math.round(i.price * 100) > l);
+      if (l === 0 || stuck) {
+        const missed = open.map((i) => i.name.toLowerCase());
+        end.innerHTML = "Most of the 826 million people below this line make this choice every day." +
+          (missed.length ? "<small>Left out today: " + esc(missed.join(", ")) + ".</small>" : "");
+        end.hidden = false;
+      } else {
+        end.hidden = true;
+      }
+    }
+    btns.forEach((b) => b.addEventListener("click", () => {
+      const id = b.dataset.id, it = ITEMS.find((i) => i.id === id);
+      if (bought.has(id)) { bought.delete(id); msg.textContent = "Put back: " + it.name + ". " + money(left()) + " left."; }
+      else if (cents(id) <= left()) { bought.add(id); msg.textContent = "Bought: " + it.name + ". " + money(left()) + " left."; }
+      else {
+        msg.textContent = "Not enough left for " + it.name.toLowerCase() + ".";
+        if (!reduced) { b.classList.remove("shake"); void b.offsetWidth; b.classList.add("shake"); }
+        return;
+      }
+      update();
+    }));
+    $("#game-reset").addEventListener("click", () => { bought.clear(); msg.textContent = "New day. $3.00 left."; update(); });
+    update();
+  }
+
+  /* ---------------- end card ---------------- */
+  function sourcesHTML(s) {
+    return "<ol class=\"sources\">" + s.sources.map((src) => "<li>" + src.html + "</li>").join("") + "</ol>" +
+      s.notes.map((n) => '<p class="method">' + n + "</p>").join("");
+  }
+  function buildEnd() {
+    const [a, b] = DATA.samples;
+    addCard("end",
+      '<div class="end"><p class="kicker">About these samples</p>' +
+      "<h2>What each sample shows</h2>" +
+      '<div class="shows"><div><b>1 · Reporting</b><p>A news explainer: a reported case up top, then the numbers, then fixes and one clear ask. Every figure links to a source.</p></div>' +
+      "<div><b>2 · Narrative</b><p>Second person and close to the senses. The reader lives the trade-offs, and the piece lands on a randomized study of cash sent by mobile money.</p></div></div>" +
+      "<h3>Download PDFs</h3>" +
+      '<div class="dl" role="group" aria-label="Download PDFs">' +
+      '<a class="btn small" href="sample-1.pdf" download>Sample 1 (PDF)</a>' +
+      '<a class="btn small" href="sample-2.pdf" download>Sample 2 (PDF)</a></div>' +
+      "<h3>Contact</h3>" +
+      '<p class="contact">Farhan Siddiqui · <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + "</a></p>" +
+      "<h3>Sources · Sample 1</h3>" + sourcesHTML(a) +
+      "<h3>Sources · Sample 2</h3>" + sourcesHTML(b) +
+      '<p style="margin-top:26px"><button type="button" class="btn small dark" id="back-start">Back to the start</button></p></div>',
+      "end-card", "Sources");
+    sections.end.label = "Sources";
+  }
+
+  /* ---------------- print view (footnoted articles) ---------------- */
+  function buildPrint() {
+    const host = $("#print-view");
+    host.innerHTML = DATA.samples.map((s) => {
+      const num = {};
+      s.sources.forEach((src, i) => src.urls.forEach((u) => { num[u] = i + 1; }));
+      const foot = (html) => html.replace(/<a href="([^"]+)"[^>]*>(.*?)<\/a>/g, (m, href, txt) =>
+        txt + (num[href] ? "<sup>" + num[href] + "</sup>" : ""));
+      const body = s.print.map((b) => (b.h ? "<h3>" + esc(b.h) + "</h3>" : "<p>" + foot(b.p) + "</p>")).join("");
+      return '<article class="print-article" data-sample="' + s.num + '">' +
+        '<p class="p-kicker">Writing sample ' + s.num + " · " + esc(s.kind) + "</p>" +
+        "<h1>" + esc(s.title) + "</h1>" +
+        '<p class="p-dek">' + s.dek + "</p>" +
+        '<p class="p-by">By Farhan Siddiqui · ' + s.words + " words · Prepared for The Borgen Project Writer/Journalist Internship</p>" +
+        body +
+        '<section class="p-notes"><h2>Sources</h2><ol>' +
+        s.sources.map((src) => "<li>" + src.html + "</li>").join("") + "</ol>" +
+        s.notes.map((n) => "<p>" + n + "</p>").join("") + "</section></article>";
+    }).join("");
+  }
+
+  /* ---------------- deck navigation ---------------- */
+  let idx = 0, screen = "intro";
+  const dotsEl = $("#dots"), live = $("#live");
+  let currentSection = null;
+
+  function renderDots(sec) {
+    const S = sections[sec];
+    dotsEl.innerHTML = "";
+    for (let i = 0; i < S.count; i++) {
+      const d = document.createElement("button");
+      d.type = "button"; d.className = "dot";
+      d.setAttribute("aria-label", S.label + ", card " + (i + 1) + " of " + S.count);
+      d.addEventListener("click", () => go(S.start + i));
+      dotsEl.appendChild(d);
+    }
+  }
+  function layout() {
+    cards.forEach((c, i) => {
+      const d = i - idx;
+      c.el.dataset.pos = d < 0 ? "past" : d > 0 ? "future" : "now";
+      c.el.classList.toggle("far", Math.abs(d) > 1);
+      const on = d === 0;
+      c.el.inert = !on;
+      c.el.setAttribute("aria-hidden", on ? "false" : "true");
+      c.el.style.transform = ""; c.el.style.opacity = "";
+    });
+    const c = cards[idx], S = sections[c.section];
+    if (currentSection !== c.section) { currentSection = c.section; renderDots(c.section); }
+    $$(".dot", dotsEl).forEach((d, i) => d.setAttribute("aria-current", i === c.i ? "true" : "false"));
+    $$(".tabs button").forEach((b) => b.setAttribute("aria-current", b.dataset.jump === c.section ? "true" : "false"));
+    $("#pos").textContent = S.label + " · " + (c.i + 1) + " / " + S.count;
+    $("#readtime").textContent = S.readMin ? S.readMin + " min read" : "";
+    $("#prev").disabled = idx === 0;
+    $("#next").disabled = idx === cards.length - 1;
+    c.el.setAttribute("aria-label", S.label + ", card " + (c.i + 1) + " of " + S.count);
+  }
+  function go(n) {
+    n = Math.max(0, Math.min(cards.length - 1, n));
+    if (n === idx) { layout(); return; }
+    idx = n;
+    layout();
+    const c = cards[idx], S = sections[c.section];
+    live.textContent = S.label + ", card " + (c.i + 1) + " of " + S.count;
+    const inner = c.el.querySelector(".card-inner"); if (inner) inner.scrollTop = 0;
+    $("#kb-hint").classList.add("gone");
+  }
+  const next = () => go(idx + 1), prev = () => go(idx - 1);
+  function cue(c) { const el = c.querySelector(".card-inner"); c.classList.toggle("more", el.scrollHeight - el.scrollTop - el.clientHeight > 8); }
+  function bindCues() {
+    cards.forEach((c) => c.el.querySelector(".card-inner").addEventListener("scroll", () => cue(c.el), { passive: true }));
+    const all = () => cards.forEach((c) => cue(c.el));
+    window.addEventListener("resize", all); if (document.fonts) document.fonts.ready.then(all); all();
+  }
+
+  function openReader(at) {
+    if (screen !== "reader") {
+      screen = "reader";
+      document.body.classList.add("reading");
+      $("#intro").inert = true; $("#reader").inert = false;
+      scene && scene.pause();
+    }
+    if (typeof at === "number") go(at); else layout();
+    setTimeout(() => $("#next").focus({ preventScroll: true }), 60);
+  }
+  function openIntro() {
+    screen = "intro";
+    document.body.classList.remove("reading");
+    $("#reader").inert = true; $("#intro").inert = false;
+    scene && scene.resume();
+    setTimeout(() => $("#start").focus({ preventScroll: true }), 60);
+  }
+
+  /* swipe on the deck: horizontal drags only, vertical scroll stays native */
+  function bindSwipe() {
+    let sx = 0, sy = 0, st = 0, lx = 0, pid = null, decided = false, dragging = false, w = 1;
+    const cur = () => cards[idx].el;
+    stage.addEventListener("pointerdown", (e) => {
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+      if (e.target.closest("input, button, a, textarea, select")) return;
+      sx = lx = e.clientX; sy = e.clientY; st = performance.now(); pid = e.pointerId; decided = false; dragging = false;
+      w = stage.clientWidth || 1;
+    });
+    stage.addEventListener("pointermove", (e) => {
+      if (e.pointerId !== pid) return;
+      lx = e.clientX;
+      const dx = e.clientX - sx, dy = e.clientY - sy;
+      if (!decided) {
+        if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return;
+        decided = true;
+        dragging = Math.abs(dx) > Math.abs(dy) * 1.15;
+        if (!dragging) { pid = null; return; }
+        try { stage.setPointerCapture(pid); } catch (_) {}
+        stage.classList.add("dragging");
+      }
+      if (!dragging) return;
+      let d = dx;
+      if ((idx === 0 && d > 0) || (idx === cards.length - 1 && d < 0)) d *= 0.3;
+      const p = Math.min(1, Math.abs(d) / w);
+      if (reduced) {
+        cur().style.opacity = String(1 - p * 0.7);
+      } else {
+        cur().style.transform = "translate3d(" + d + "px,0,0) rotateY(" + (-d / w * 22).toFixed(2) + "deg)";
+        const nb = cards[idx + (d < 0 ? 1 : -1)];
+        if (nb) {
+          nb.el.classList.remove("far");
+          const off = (1 - p) * 58 * (d < 0 ? 1 : -1);
+          nb.el.style.transform = "translate3d(" + off + "%,0," + (-120 * (1 - p)) + "px) rotateY(" + (-(1 - p) * 32 * (d < 0 ? 1 : -1)) + "deg)";
+          nb.el.style.opacity = String(p);
+        }
+      }
+    });
+    function end(e) {
+      if (e.pointerId !== pid) return;
+      pid = null;
+      if (!dragging) return;
+      dragging = false;
+      const dx = lx - sx, v = dx / Math.max(1, performance.now() - st);
+      stage.classList.remove("dragging");
+      if (dx < -60 || v < -0.45) next();
+      else if (dx > 60 || v > 0.45) prev();
+      else layout();
+    }
+    stage.addEventListener("pointerup", end);
+    stage.addEventListener("pointercancel", end);
+  }
+
+  /* swipe on the intro (outside the 3D canvas) */
+  function bindIntroSwipe() {
+    const intro = $("#intro");
+    let sx = 0, sy = 0, lx = 0, ly = 0, pid = null;
+    intro.addEventListener("pointerdown", (e) => {
+      if (e.target.closest("canvas, button, a")) return;
+      sx = lx = e.clientX; sy = ly = e.clientY; pid = e.pointerId;
+    });
+    intro.addEventListener("pointermove", (e) => { if (e.pointerId === pid) { lx = e.clientX; ly = e.clientY; } });
+    intro.addEventListener("pointerup", (e) => {
+      if (e.pointerId !== pid) return;
+      pid = null;
+      const dx = lx - sx, dy = ly - sy;
+      if (dx < -50 && Math.abs(dx) > Math.abs(dy)) openReader(0);
+    });
+  }
+
+  function bindKeys() {
+    document.addEventListener("keydown", (e) => {
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      const t = e.target;
+      if (t && t.matches && t.matches("input, textarea, select, [contenteditable]")) return;
+      if (screen === "intro") {
+        if (t === $("#scene")) return;
+        if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); openReader(idx); }
+        return;
+      }
+      if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); next(); }
+      else if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); prev(); }
+      else if (e.key === "Escape") { e.preventDefault(); openIntro(); }
+    });
+  }
+
+  /* ---------------- 3D intro scene ---------------- */
+  let scene = null;
+  function initScene() {
+    const canvas = $("#scene");
+    const fail = () => { canvas.hidden = true; $("#scene-fallback").hidden = false; $(".drag-tip").hidden = true; return null; };
+    if (!window.THREE) return fail();
+    const T = window.THREE;
+    let renderer;
+    try {
+      renderer = new T.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "low-power" });
+    } catch (err) { return fail(); }
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+    renderer.outputEncoding = T.sRGBEncoding;
+    renderer.toneMapping = T.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.05;
+
+    const world = new T.Scene();
+    const camera = new T.PerspectiveCamera(32, 1, 0.1, 100);
+
+    /* studio environment: dark room with three soft boxes, baked to a reflection map */
+    const pmrem = new T.PMREMGenerator(renderer);
+    const env = new T.Scene();
+    env.add(new T.Mesh(new T.SphereGeometry(30, 24, 16), new T.MeshBasicMaterial({ color: 0x1b2a40, side: T.BackSide })));
+    const box = (w, h, col, k, x, y, z) => {
+      const m = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ color: new T.Color(col).multiplyScalar(k), side: T.DoubleSide }));
+      m.position.set(x, y, z); m.lookAt(0, 0, 0); env.add(m);
+    };
+    box(14, 4, 0xffffff, 4.0, 0, 12, 6);
+    box(4, 12, 0xffd9a8, 2.6, -14, 1, 4);
+    box(4, 12, 0xbfe9e6, 2.0, 14, 2, -3);
+    box(20, 2, 0xffffff, 1.2, 0, -10, 8);
+    world.environment = pmrem.fromScene(env, 0.035).texture;
+
+    const key = new T.DirectionalLight(0xfff0d8, 1.1); key.position.set(-4, 6, 6); world.add(key);
+    const rim = new T.DirectionalLight(0x9fe0dc, 0.9); rim.position.set(5, 2, -4); world.add(rim);
+    world.add(new T.HemisphereLight(0xf6f1e7, 0x0f1b2d, 0.35));
+
+    /* brushed metal: fine horizontal streaks used as color and roughness */
+    function brushed(lin) {
+      const c = document.createElement("canvas"); c.width = c.height = 256;
+      const g = c.getContext("2d");
+      g.fillStyle = "#c9ccd0"; g.fillRect(0, 0, 256, 256);
+      for (let i = 0; i < 1800; i++) {
+        const y = Math.random() * 256, x = Math.random() * 256, l = 30 + Math.random() * 220, v = (150 + Math.random() * 100) | 0;
+        g.fillStyle = "rgba(" + v + "," + v + "," + (v + 4) + "," + (0.12 + Math.random() * 0.3).toFixed(2) + ")";
+        g.fillRect(x, y, l, 1); g.fillRect(x - 256, y, l, 1);
+      }
+      const t = new T.CanvasTexture(c);
+      t.wrapS = t.wrapT = T.RepeatWrapping; t.repeat.set(1.4, 1.4);
+      if (!lin) t.encoding = T.sRGBEncoding;
+      return t;
+    }
+    const steel = new T.MeshStandardMaterial({ color: 0xffffff, map: brushed(false), roughnessMap: brushed(true), metalness: 1, roughness: 0.42, envMapIntensity: 1.25 });
+
+    /* monogram: F as a polygon, S as a thick offset curve, both extruded with a bevel */
+    const F = new T.Shape();
+    [[0, 0], [0.46, 0], [0.46, 0.84], [1.12, 0.84], [1.12, 1.22], [0.46, 1.22], [0.46, 1.6], [1.28, 1.6], [1.28, 2], [0, 2]]
+      .forEach((p, i) => (i ? F.lineTo(p[0], p[1]) : F.moveTo(p[0], p[1])));
+    F.closePath();
+    function sShape(t) {
+      const Ry = (2 + t) / 4, rc = Ry - t / 2, rcx = rc * 1.18, yT = 2 - Ry, yB = Ry, N = 56, cl = [];
+      const rad = (d) => d * Math.PI / 180;
+      for (let i = 0; i <= N; i++) { const a = rad(28 + 242 * i / N); cl.push([rcx * Math.cos(a), yT + rc * Math.sin(a)]); }
+      for (let i = 1; i <= N; i++) { const a = rad(90 - 242 * i / N); cl.push([rcx * Math.cos(a), yB + rc * Math.sin(a)]); }
+      const L = [], R = [];
+      cl.forEach((p, i) => {
+        const a = cl[Math.max(0, i - 1)], b = cl[Math.min(cl.length - 1, i + 1)];
+        let tx = b[0] - a[0], ty = b[1] - a[1]; const len = Math.hypot(tx, ty) || 1; tx /= len; ty /= len;
+        L.push(new T.Vector2(p[0] - ty * t / 2, p[1] + tx * t / 2));
+        R.push(new T.Vector2(p[0] + ty * t / 2, p[1] - tx * t / 2));
+      });
+      return new T.Shape(L.concat(R.reverse()));
+    }
+    const ext = { depth: 0.42, bevelEnabled: true, bevelThickness: 0.07, bevelSize: 0.045, bevelSegments: 4, curveSegments: 10, steps: 1 };
+    const gF = new T.ExtrudeGeometry(F, ext); gF.translate(-1.415, -1, -0.21);
+    const gS = new T.ExtrudeGeometry(sShape(0.36), ext); gS.translate(2.164 - 1.415, -1, -0.21);
+    const mono = new T.Group();
+    mono.add(new T.Mesh(gF, steel), new T.Mesh(gS, steel));
+
+    /* low-poly globe: faces coloured by rough continent blobs, land raised a little */
+    const LAND = [[8, 20, 24], [22, 12, 16], [-12, 26, 15], [28, 30, 10], [50, 12, 12], [58, 32, 12], [62, 62, 16], [52, 92, 22], [40, 106, 18],
+      [30, 80, 12], [20, 78, 10], [15, 102, 8], [36, 138, 6], [0, 113, 8], [24, 45, 9], [48, -100, 20], [60, -112, 16], [64, -150, 10],
+      [35, -90, 12], [20, -100, 8], [72, -42, 10], [-8, -60, 16], [-25, -60, 12], [-40, -68, 7], [-25, 134, 13]]
+      .map(([la, lo, r]) => { const a = la * Math.PI / 180, o = lo * Math.PI / 180; return { v: new T.Vector3(Math.cos(a) * Math.sin(o), Math.sin(a), Math.cos(a) * Math.cos(o)), c: Math.cos(r * Math.PI / 180) }; });
+    const geo = new T.IcosahedronGeometry(1.15, 2);
+    const pos = geo.attributes.position, cols = new Float32Array(pos.count * 3);
+    const hash = (x, y, z) => { const s = Math.sin(x * 127.1 + y * 311.7 + z * 74.7) * 43758.5453; return s - Math.floor(s); };
+    const cOcean = [new T.Color(0x2e8c88), new T.Color(0x27797a), new T.Color(0x33978f)].map((c) => c.convertSRGBToLinear());
+    const cLand = [new T.Color(0xf6f1e7), new T.Color(0xeadfc8), new T.Color(0xf2a541)].map((c) => c.convertSRGBToLinear());
+    const vA = new T.Vector3(), vB = new T.Vector3(), vC = new T.Vector3(), cen = new T.Vector3();
+    for (let f = 0; f < pos.count; f += 3) {
+      vA.fromBufferAttribute(pos, f); vB.fromBufferAttribute(pos, f + 1); vC.fromBufferAttribute(pos, f + 2);
+      cen.copy(vA).add(vB).add(vC).normalize();
+      const land = LAND.some((b) => cen.dot(b.v) > b.c);
+      const h = hash(cen.x, cen.y, cen.z);
+      const col = land ? (h > 0.86 ? cLand[2] : h > 0.45 ? cLand[1] : cLand[0]) : cOcean[(h * 3) | 0];
+      for (let k = 0; k < 3; k++) {
+        cols[(f + k) * 3] = col.r; cols[(f + k) * 3 + 1] = col.g; cols[(f + k) * 3 + 2] = col.b;
+        const v = [vA, vB, vC][k], j = 1 + (hash(v.x, v.y, v.z) - 0.5) * 0.05;
+        pos.setXYZ(f + k, v.x * j, v.y * j, v.z * j);
+      }
+    }
+    geo.setAttribute("color", new T.BufferAttribute(cols, 3));
+    geo.computeVertexNormals();
+    const globe = new T.Group();
+    globe.add(new T.Mesh(geo, new T.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: 0.78, metalness: 0.05, envMapIntensity: 0.6 })));
+    const ring = new T.Mesh(new T.TorusGeometry(1.62, 0.018, 8, 120), new T.MeshStandardMaterial({ color: 0xf2a541, roughness: 0.4, metalness: 0.2 }));
+    ring.rotation.x = Math.PI / 2.3;
+    const globeTilt = new T.Group(); globeTilt.rotation.z = -0.41; globeTilt.add(globe, ring);
+
+    /* soft contact shadows */
+    const sc = document.createElement("canvas"); sc.width = sc.height = 128;
+    const sg = sc.getContext("2d"), grd = sg.createRadialGradient(64, 64, 0, 64, 64, 64);
+    grd.addColorStop(0, "rgba(0,0,0,.55)"); grd.addColorStop(1, "rgba(0,0,0,0)"); sg.fillStyle = grd; sg.fillRect(0, 0, 128, 128);
+    const shadowMat = new T.MeshBasicMaterial({ map: new T.CanvasTexture(sc), transparent: true, depthWrite: false });
+    function holder(node, sw) {
+      const g = new T.Group(); g.add(node);
+      const s = new T.Mesh(new T.PlaneGeometry(sw, sw * 0.55), shadowMat); s.rotation.x = -Math.PI / 2; s.position.y = -1.55; g.add(s);
+      world.add(g); return g;
+    }
+    const hMono = holder(mono, 3.4), hGlobe = holder(globeTilt, 3.0);
+
+    const objs = [
+      { node: mono, holder: hMono, vel: 0, auto: 0.38, tilt: 0 },
+      { node: globe, holder: hGlobe, vel: 0, auto: 0.22, tilt: 0 }
+    ];
+    mono.rotation.y = -0.35;
+
+    let portrait = false;
+    function resize() {
+      const w = canvas.clientWidth, h = canvas.clientHeight;
+      if (!w || !h) return;
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      portrait = camera.aspect < 1.15;
+      let halfW, halfH;
+      if (portrait) {
+        hMono.position.set(-0.95, 0.95, 0); hMono.scale.setScalar(0.82);
+        hGlobe.position.set(1.0, -1.0, 0); hGlobe.scale.setScalar(0.82);
+        halfW = 2.6; halfH = 2.6;
+      } else {
+        hMono.position.set(-1.8, 0, 0); hMono.scale.setScalar(1);
+        hGlobe.position.set(1.95, 0, 0); hGlobe.scale.setScalar(1);
+        halfW = 3.75; halfH = 2.0;
+      }
+      const tf = Math.tan(camera.fov * Math.PI / 360);
+      const dist = Math.max(halfH / tf, halfW / (tf * camera.aspect));
+      camera.position.set(0, dist * 0.12, dist);
+      camera.lookAt(0, -0.05, 0);
+      camera.updateProjectionMatrix();
+      dirty = true;
+    }
+
+    /* drag to spin, with inertia */
+    let active = null, lx = 0, ly = 0, lt = 0, dirty = true;
+    const proj = new T.Vector3();
+    function pick(clientX, clientY) {
+      const r = canvas.getBoundingClientRect();
+      let best = objs[0], bd = Infinity;
+      objs.forEach((o) => {
+        proj.setFromMatrixPosition(o.holder.matrixWorld).project(camera);
+        const x = (proj.x + 1) / 2 * r.width + r.left, y = (1 - proj.y) / 2 * r.height + r.top;
+        const d = Math.hypot(x - clientX, y - clientY);
+        if (d < bd) { bd = d; best = o; }
+      });
+      return best;
+    }
+    canvas.addEventListener("pointerdown", (e) => {
+      active = pick(e.clientX, e.clientY); active.vel = 0;
+      lx = e.clientX; ly = e.clientY; lt = performance.now();
+      try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
+    });
+    canvas.addEventListener("pointermove", (e) => {
+      if (!active) return;
+      const now = performance.now(), dt = Math.max(1, now - lt) / 1000;
+      const dx = e.clientX - lx, dy = e.clientY - ly;
+      const k = 6 / Math.max(240, canvas.clientWidth);
+      active.node.rotation.y += dx * k;
+      active.tilt = Math.max(-0.5, Math.min(0.5, active.tilt + dy * k * 0.6));
+      active.vel = active.vel * 0.6 + (dx * k / dt) * 0.4;
+      lx = e.clientX; ly = e.clientY; lt = now; dirty = true;
+    });
+    const release = () => {
+      if (!active) return;
+      if (reduced || performance.now() - lt > 90) active.vel = 0;
+      active = null;
+    };
+    canvas.addEventListener("pointerup", release);
+    canvas.addEventListener("pointercancel", release);
+    canvas.addEventListener("keydown", (e) => {
+      const dir = e.key === "ArrowLeft" ? -1 : e.key === "ArrowRight" ? 1 : 0;
+      if (!dir) return;
+      e.preventDefault();
+      objs.forEach((o) => { if (reduced) o.node.rotation.y += dir * 0.35; else o.vel += dir * 2.4; });
+      dirty = true;
+    });
+
+    let running = true, raf = 0, last = performance.now();
+    function frame(now) {
+      raf = 0;
+      if (!running) return;
+      const dt = Math.min(0.05, (now - last) / 1000); last = now;
+      let moving = false;
+      objs.forEach((o) => {
+        if (o !== active) {
+          const spin = (reduced ? 0 : o.auto) + o.vel;
+          if (Math.abs(spin) > 1e-4) { o.node.rotation.y += spin * dt; moving = true; }
+          o.vel *= Math.exp(-1.6 * dt);
+          if (Math.abs(o.vel) < 0.002) o.vel = 0;
+          o.tilt *= Math.exp(-3 * dt);
+        }
+        const tx = o.tilt + (o === objs[0] ? -0.08 : 0);
+        if (Math.abs(o.node.rotation.x - tx) > 1e-4) { o.node.rotation.x += (tx - o.node.rotation.x) * Math.min(1, dt * 10); moving = true; }
+      });
+      if (moving || dirty) { renderer.render(world, camera); dirty = false; }
+      raf = requestAnimationFrame(frame);
+    }
+    const ro = new ResizeObserver(resize); ro.observe(canvas);
+    resize();
+    raf = requestAnimationFrame(frame);
+    document.addEventListener("visibilitychange", () => { if (document.hidden) api.pause(); else if (screen === "intro") api.resume(); });
+    const api = {
+      pause() { running = false; if (raf) cancelAnimationFrame(raf); raf = 0; },
+      resume() { if (running) return; running = true; last = performance.now(); dirty = true; raf = requestAnimationFrame(frame); },
+      motionChanged() { dirty = true; objs.forEach((o) => { if (reduced) o.vel = 0; }); }
+    };
+    return api;
+  }
+
+  /* ---------------- boot ---------------- */
+  if (!DATA) return;
+  buildPrint();
+  if (PRINT_ONLY) return;
+  DATA.samples.forEach(buildSample);
+  buildEnd();
+  initAid();
+  initBudget();
+  bindSwipe();
+  bindIntroSwipe();
+  bindKeys();
+  bindCues();
+  layout();
+
+  $("#start").addEventListener("click", () => openReader(idx));
+  $("#home").addEventListener("click", openIntro);
+  $("#prev").addEventListener("click", prev);
+  $("#next").addEventListener("click", next);
+  $("#back-start").addEventListener("click", () => { go(0); openIntro(); });
+  $$(".tabs button").forEach((b) => b.addEventListener("click", () => go(sections[b.dataset.jump].start)));
+  $$(".card a[target]").forEach((a) => a.setAttribute("rel", "noopener"));
+
+  scene = initScene();
+  const onMotion = () => { reduced = mqReduce.matches; scene && scene.motionChanged(); };
+  if (mqReduce.addEventListener) mqReduce.addEventListener("change", onMotion); else if (mqReduce.addListener) mqReduce.addListener(onMotion);
+})();
+</script>
+</body>
+</html>
