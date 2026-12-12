@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music production study plan</title>
+<meta name="claude:search" content="A 104-week self-study plan to become an electronic pop, melodic EDM and synthwave producer at about an hour a day, from FL Studio basics, music theory and hook writing through sound design, mixing, vocals, mastering and release to fusing the genres into one original song. Each week lists what it covers, specific YouTube lessons to watch, reference songs and a hands-on task, with checkboxes, a phase timeline and a song blueprint. Works like a course syllabus and progress tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ededea);--mute:light-dark(#5d5d58,#a9a9a3);--con:light-dark(#d8d8d4,#33332f);--con2:light-dark(#efefec,#242422);--line:light-dark(#c4c4bf,#3d3d39);--hi:#ff3d6e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;font-weight:800;margin:0 0 10px;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.08;font-weight:800;margin:0 0 8px;letter-spacing:-.01em}
+h3{font-size:19px;line-height:1.25;margin:0;font-weight:700}
+p{margin:0 0 12px;max-width:70ch}
+.top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 48px;align-items:end}
+.lede{font-size:18px;color:var(--mute);max-width:58ch}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
+.figs div{background:var(--bg);padding:12px 14px}
+.figs b{display:block;font-size:clamp(26px,3vw,34px);line-height:1.05;font-weight:800}
+.figs span{font-size:14px;color:var(--mute)}
+.tl{margin-top:34px;border:2px solid var(--ink);padding:16px 16px 12px;background:var(--con2)}
+.axis{display:grid;grid-template-columns:13em minmax(0,1fr);gap:12px;font-size:13px;color:var(--mute);margin-bottom:6px}
+.ticks{position:relative;height:18px}
+.ticks span{position:absolute;top:0;transform:translateX(-1px);border-left:1px solid var(--mute);padding-left:4px;white-space:nowrap}
+.row{display:grid;grid-template-columns:13em minmax(0,1fr);gap:12px;align-items:center;padding:5px 0}
+.row a.lab{font-size:14px;font-weight:600;text-decoration:none;line-height:1.2}
+.row a.lab small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.track{position:relative;height:26px}
+.bar{position:absolute;top:0;bottom:0;display:flex;gap:1px;background:var(--bg);outline:1px solid var(--ink)}
+.bar i{flex:1;background:var(--con);cursor:pointer}
+.bar i.d{background:var(--ink)}
+.bar i.c{background:var(--hi);outline:2px solid var(--ink);z-index:1}
+.legend{font-size:13px;color:var(--mute);margin:10px 0 0}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:22px}
+.ctl label{font-size:14px;color:var(--mute);display:flex;gap:8px;align-items:center}
+input[type=date],input[type=search]{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:2px solid var(--ink);padding:8px 10px;min-height:44px;border-radius:0}
+input[type=search]{width:min(320px,100%)}
+button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:8px 16px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;border-radius:0}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.prog{flex:1 1 220px;display:flex;gap:10px;align-items:center;font-size:14px}
+.prog .m{flex:1;height:10px;background:var(--con);position:relative}
+.prog .m b{position:absolute;inset:0 auto 0 0;background:var(--ink)}
+nav{display:flex;gap:6px 18px;white-space:nowrap;font-size:15px;border-block:2px solid var(--ink);padding-block:10px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line);margin-top:20px}
+.how div{background:var(--bg);padding:16px}
+.how b{display:block;font-size:17px;margin-bottom:4px}
+.how p{font-size:15px;color:var(--mute);margin:0}
+.ph{border-top:2px solid var(--ink)}
+.ph.alt{background:var(--con2)}
+.phead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px 48px;margin-bottom:22px}
+.kick{font-size:14px;color:var(--mute);margin-bottom:6px}
+.deliv{font-size:18px;font-weight:600;line-height:1.4;margin-bottom:10px}
+.links{list-style:none;padding:0;margin:8px 0 0;font-size:15px;display:grid;gap:4px}
+.links a{font-weight:600}
+.blk{margin:26px 0 10px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.blk h3{font-size:21px}
+.blk span{color:var(--mute);font-size:14px}
+.weeks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.wk{background:var(--bg);border:2px solid var(--con);padding:14px 16px 12px;display:flex;flex-direction:column;gap:8px}
+.wk.done{border-color:var(--ink)}
+.wk.cur{border-color:var(--ink);box-shadow:inset 6px 0 0 var(--hi)}
+.wh{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.wh h4{margin:0;font-size:18px;line-height:1.25}
+.wh h4 .n{display:block;font-size:13px;font-weight:700;color:var(--mute)}
+.wh .sub{font-size:13px;color:var(--mute);font-weight:400;display:block;margin-top:2px}
+.chk{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;cursor:pointer;min-height:44px;padding-left:4px;flex:none}
+.chk input{width:22px;height:22px;accent-color:var(--ink);margin:0}
+.cov{font-size:14px;color:var(--mute);margin:0;line-height:1.45}
+.cov b{color:var(--ink)}
+.vids{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.vids li{font-size:15px;line-height:1.35}
+.vids li a{font-weight:600}
+.vids .src{display:block;font-size:13px;color:var(--mute)}
+.sm{list-style:none;margin:0;padding:0;font-size:14px;display:grid;gap:2px}
+.sm li::before{content:"Free: ";color:var(--mute)}
+.lis{font-size:14px;margin:0}
+.lis span{color:var(--mute)}
+.do{border-top:1px solid var(--con);padding-top:8px;margin:0;padding-left:0;list-style:none;font-size:15px;display:grid;gap:4px}
+.do li::before{content:"Do: ";font-weight:700}
+.empty{font-size:15px;color:var(--mute);margin:0}
+.lanes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line);margin:22px 0 30px}
+.lanes div{background:var(--bg);padding:14px}
+.lanes b{display:block;font-size:16px;margin-bottom:4px}
+.lanes p{font-size:15px;color:var(--mute);margin:0}
+.lanes div.you{background:var(--hi);color:#111}
+.lanes div.you p{color:#111}
+.arr{border:2px solid var(--ink);background:var(--bg);padding:14px 16px}
+.sec{display:grid;grid-template-columns:10em minmax(0,1fr) minmax(0,1.5fr);gap:4px 16px;align-items:center;padding:6px 0;border-bottom:1px solid var(--con)}
+.sec:last-child{border-bottom:0}
+.sec b{font-size:15px;line-height:1.2}
+.sec b small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.sec .tr{position:relative;height:30px;background:var(--con2)}
+.sec .tr i{position:absolute;bottom:0;background:var(--ink)}
+.sec .tr i.pk{background:var(--hi)}
+.sec span{font-size:15px;color:var(--mute);line-height:1.35}
+.sec span em{font-style:normal;color:var(--ink);font-weight:600}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 40px;margin:28px 0 0;padding:0;list-style:none}
+.rules li{border-top:2px solid var(--ink);padding-top:8px;font-size:16px}
+.rules li b{display:block;font-size:17px}
+.honest{margin-top:26px;font-size:16px;font-weight:600}
+.cl{display:grid;gap:0;border-top:2px solid var(--ink)}
+.cl div{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) minmax(0,1.3fr);gap:6px 18px;padding:10px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.cl b{font-size:16px}
+.cl span{color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chips a{font-size:13px;text-decoration:none;border:1px solid var(--ink);padding:2px 7px;font-variant-numeric:tabular-nums}
+.chips a.d{background:var(--ink);color:var(--bg)}
+.res{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
+.res h3{font-size:17px;margin-bottom:8px}
+.res ul.plain{list-style:none;padding:0;margin:8px 0 0;font-size:15px;display:grid;gap:6px}
+footer{font-size:14px;color:var(--mute)}
+.hide{display:none!important}
+@media(max-width:1000px){.lanes{grid-template-columns:repeat(2,minmax(0,1fr))}.res{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.top,.phead{grid-template-columns:minmax(0,1fr)}.weeks{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:repeat(2,minmax(0,1fr))}.sec{grid-template-columns:9em minmax(0,1fr)}.sec span{grid-column:1/-1}.rules{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.row,.axis{grid-template-columns:minmax(0,1fr);gap:4px}.axis>span{display:none}.cl div{grid-template-columns:minmax(0,1fr)}.res,.lanes,.how{grid-template-columns:minmax(0,1fr)}.figs b{font-size:24px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>Music production study plan</h1>
+    <p class="lede">From your first beat in FL Studio to your own song that fuses electronic pop, melodic EDM and synthwave. About an hour a day, every topic in order: theory, hooks, sound design, drums, arrangement, mixing, vocals, mastering, release, then the fusion.</p>
+   </div>
+   <div class="figs">
+    <div><b>104 weeks</b><span>at about 1 hour a day</span></div>
+    <div><b>≈ 2 years</b><span>≈ 1 year at 2 hours a day</span></div>
+    <div><b id="nv">289 lessons</b><span>free YouTube lessons and courses</span></div>
+    <div><b id="fin">—</b><span>finish date from your start date</span></div>
+   </div>
+  </div>
+  <div class="tl" aria-label="Timeline of all 104 weeks by phase">
+   <div class="axis"><span></span><div class="ticks" id="ticks"></div></div>
+   <div id="rows"><p class="empty">Loading the plan…</p></div>
+   <p class="legend">Each small block is one week. Black = done, pink = this week. Tap a block to jump to that week.</p>
+  </div>
+  <div class="ctl">
+   <label for="start">Start date <input type="date" id="start"></label>
+   <div class="prog"><span id="pct">0 of 104 weeks done</span><span class="m"><b id="pbar" style="width:0"></b></span></div>
+   <button id="go">Go to this week</button>
+  </div>
+ </div>
+</header>
+
+<div class="band" style="padding-block:0">
+ <div class="wrap">
+  <nav class="scroll" id="nav"><a href="#how">How each week works</a></nav>
+  <div class="how" id="how">
+   <div><b>Weekdays: learn, then make</b><p>About 20 minutes of the week’s lessons, then 40 minutes in FL Studio trying what you just saw. Watch at 1.25× if you like.</p></div>
+   <div><b>Weekend: do</b><p>The “Do” task, about 2 hours. This is where the skill sticks. Finished beats perfect.</p></div>
+   <div><b>Every day: 10 minutes</b><p>5 minutes of ear training, a few chords on the keys, and one hummed hook into your phone’s voice memos.</p></div>
+   <div><b>Falling behind is normal</b><p>The weeks are a guide, not a deadline. Skip a week if you can already do its task in an hour. Tick weeks off; the timeline follows you.</p></div>
+  </div>
+  <div class="ctl" style="margin-top:18px">
+   <label for="q">Search the plan <input type="search" id="q" placeholder="e.g. 808, vocal chops, supersaw"></label>
+   <label for="hd"><input type="checkbox" id="hd" style="width:22px;height:22px;accent-color:currentColor"> Hide finished weeks</label>
+  </div>
+ </div>
+</div>
+
+<main id="main"></main>
+
+<section class="band ph" id="blueprint">
+ <div class="wrap">
+  <div class="phead">
+   <div><div class="kick">Used in weeks 88–104</div><h2>The banger blueprint: four lanes, one song</h2></div>
+   <div><p class="deliv">One hook, heard in the first 10 seconds, that comes back as a vocal, a lead and a chop — inside a song that loops back to its own start.</p><p>Take one thing from each lane, then add what only you have. Below is a starting arrangement at about 105 BPM, 80 bars, ≈ 3:03. Follow it for fusion track 1, then break one rule on purpose.</p></div>
+  </div>
+  <div class="lanes">
+   <div><b>Alan Walker</b><p>Melody and emotion: a minor-key hook simple enough to sing, played by a layered, voice-like lead, with piano intros and cinematic size.</p></div>
+   <div><b>The Chainsmokers</b><p>The song: personal, conversational lyrics, a vocal you believe, and a drop that turns the chorus into big chords and chops. Their heavy side brings hard drums.</p></div>
+   <div><b>VXLLAIN and Navjaxx</b><p>The mood and the edit moment: dreamy-dark synthwave, a short looping lead drowned in reverb, punchy phonk-leaning drums, sped-up and slowed versions.</p></div>
+   <div><b>Classic synthwave</b><p>The palette: Juno-style pads, arpeggiated bass, FM keys, gated snares and tape warmth. Nostalgia you can hear.</p></div>
+   <div class="you"><b>You</b><p>What nobody else has: your story in the lyric, your own signature sounds, and one surprise in every song.</p></div>
+  </div>
+  <div class="arr" aria-label="Song arrangement: each row is one section, placed where it falls in the song; bar height shows energy">
+   <div class="sec"><b>Intro<small>4 bars · 0:00</small></b><div class="tr"><i style="left:0%;width:5%;height:40%"></i></div><span><em>Hook tease.</em> Filtered synthwave arp plus a chopped preview of the vocal hook.</span></div>
+   <div class="sec"><b>Verse 1<small>8 bars · 0:09</small></b><div class="tr"><i style="left:5%;width:10%;height:40%"></i></div><span><em>Intimate.</em> Close vocal, Juno pad, 8th-note bass, soft gated snare.</span></div>
+   <div class="sec"><b>Pre-chorus<small>4 bars · 0:27</small></b><div class="tr"><i style="left:15%;width:5%;height:60%"></i></div><span><em>Lift.</em> Rising chords and melody, riser, drums thin out.</span></div>
+   <div class="sec"><b>Chorus<small>8 bars · 0:37</small></b><div class="tr"><i style="left:20%;width:10%;height:80%"></i></div><span><em>The title line.</em> Full chords and the vocal hook, sung.</span></div>
+   <div class="sec"><b>Drop 1<small>8 bars · 0:55</small></b><div class="tr"><i class="pk" style="left:30%;width:10%;height:100%"></i></div><span><em>Same hook, instrumental.</em> Walker-style lead plus vocal chops over sidechained supersaws and heavy drums, arp underneath.</span></div>
+   <div class="sec"><b>Verse 2<small>8 bars · 1:13</small></b><div class="tr"><i style="left:40%;width:10%;height:60%"></i></div><span><em>The switch.</em> Half-time, phonk-leaning drums, distorted 808, cowbell counter-melody.</span></div>
+   <div class="sec"><b>Pre-chorus 2<small>4 bars · 1:31</small></b><div class="tr"><i style="left:50%;width:5%;height:60%"></i></div><span><em>Lift again,</em> shorter, so the chorus comes sooner.</span></div>
+   <div class="sec"><b>Chorus 2<small>8 bars · 1:41</small></b><div class="tr"><i style="left:55%;width:10%;height:80%"></i></div><span><em>Bigger.</em> Add harmonies and a counter-melody.</span></div>
+   <div class="sec"><b>Drop 2<small>8 bars · 1:59</small></b><div class="tr"><i class="pk" style="left:65%;width:10%;height:100%"></i></div><span><em>Same hook, new twist:</em> a new drum pattern or an FM bell doubling the lead.</span></div>
+   <div class="sec"><b>Bridge<small>8 bars · 2:17</small></b><div class="tr"><i style="left:75%;width:10%;height:20%"></i></div><span><em>The heart moment.</em> Strip to piano or FM keys and voice. One beat of silence before the end.</span></div>
+   <div class="sec"><b>Final drop<small>8 bars · 2:35</small></b><div class="tr"><i class="pk" style="left:85%;width:10%;height:100%"></i></div><span><em>Everything at once.</em> Optional key lift. The vocal hook and lead together.</span></div>
+   <div class="sec"><b>Outro<small>4 bars · 2:54</small></b><div class="tr"><i style="left:95%;width:5%;height:40%"></i></div><span><em>Loop back.</em> The intro arp again, so the end runs straight into the start on replay.</span></div>
+  </div>
+  <ul class="rules">
+   <li><b>Hook in the first 10 seconds</b>Even as a tease. Listeners decide fast.</li>
+   <li><b>One hook, three costumes</b>The same melody as the vocal, the lead and the chop. Hearing it three ways makes it stick.</li>
+   <li><b>Hummable after one play</b>About 4–8 notes, mostly steps, one leap, lots of repetition.</li>
+   <li><b>One surprise per song</b>A borrowed chord, a rhythm switch, a beat of silence or a genre turn. This is what stops it sounding generic.</li>
+   <li><b>A line only you could write</b>One real, specific image in the lyric. Specific feels personal; personal touches the heart.</li>
+   <li><b>No stock hooks</b>Never an unchanged preset or a sample-pack loop as the main hook.</li>
+   <li><b>Short and loopable</b>Under about 3:10, with an outro that flows back into the intro. That is how replays happen.</li>
+   <li><b>Test before you release</b>Play it once to 10 people. If most can’t hum it the next day, rewrite the hook, not the mix.</li>
+  </ul>
+  <p class="honest">No plan can promise a billion views. This one makes you able to write songs that have a real shot, and to release enough of them that one can break.</p>
+ </div>
+</section>
+
+<section class="band ph alt" id="checklist">
+ <div class="wrap">
+  <h2>Every topic has its own weeks</h2>
+  <p class="lede">Nothing is left to chance. Each topic links to the weeks that teach it.</p>
+  <div class="cl" id="cl"></div>
+ </div>
+</section>
+
+<section class="band ph" id="resources">
+ <div class="wrap">
+  <h2>Your free toolkit and gear</h2>
+  <p class="lede">Everything below is free except FL Studio and the gear. Install the free tools in week 1.</p>
+  <div class="res" id="res"></div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p>The plan uses FL Studio, which Alan Walker and much of the phonk and edit-synthwave scene use; every concept also works in Ableton Live or Logic. Every watch link opens one specific YouTube lesson picked for that topic, and every Listen link opens the song’s official upload. If a video has been taken down, look up its title on YouTube. Remakes of other artists’ songs are for private study only. Progress and start date are saved in this browser only.</p>
+ </div>
+</footer>
+
+<script src="plan.js"></script>
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const yt = id => 'https://www.youtube.com/watch?v=' + encodeURIComponent(id);
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+                set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const ymd = d => d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+const parse = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
+const fmt = (d, y) => d.toLocaleDateString(undefined, y ? {month:'short', day:'numeric', year:'numeric'} : {month:'short', day:'numeric'});
+
+let P = null;
+let done = new Set(store.get('mpp-done', []));
+let start = store.get('mpp-start', null);
+if (!start) { const t = new Date(); t.setDate(t.getDate() - ((t.getDay() + 6) % 7)); start = ymd(t); }
+const startEl = document.getElementById('start');
+startEl.value = start;
+
+const weekDate = n => { const d = parse(start); d.setDate(d.getDate() + (n-1)*7); return d; };
+const current = () => { for (const w of P.weeks) if (!done.has(w.w)) return w.w; return null; };
+const span = w => { const d0 = weekDate(w.w), d1 = new Date(d0); d1.setDate(d1.getDate() + 6); return `${fmt(d0)} – ${fmt(d1, true)} · part ${w.k} of ${w.n}`; };
+
+function drawTimeline() {
+  const N = P.weeks.length, cur = current();
+  const yrs = [];
+  for (let y = 0; y*52 < N; y++) yrs.push(`<span style="left:${(y*52)/N*100}%">${weekDate(y*52+1).getFullYear()} · week ${y*52+1}</span>`);
+  document.getElementById('ticks').innerHTML = yrs.join('');
+  document.getElementById('rows').innerHTML = P.phases.map((ph, i) => {
+    const ws = P.weeks.filter(w => w.p === i), a = ws[0].w, b = ws[ws.length-1].w;
+    const cells = ws.map(w => `<i data-w="${w.w}" class="${done.has(w.w) ? 'd' : ''}${w.w === cur ? ' c' : ''}" title="Week ${w.w}: ${esc(w.t)}"></i>`).join('');
+    return `<div class="row"><a class="lab" href="#phase-${ph.key}">${esc(ph.short)}<small>Weeks ${a}–${b}</small></a>
+      <div class="track"><div class="bar" style="left:${(a-1)/N*100}%;width:${(b-a+1)/N*100}%">${cells}</div></div></div>`;
+  }).join('');
+}
+
+function weekCard(w) {
+  const vids = w.v.map(x => `<li><a href="${yt(x.id)}">${esc(x.t)}</a><span class="src">YouTube video</span></li>`).join('');
+  const rd = w.r.length ? `<ul class="sm">${w.r.map(l => `<li><a href="${esc(l.u)}">${esc(l.t)}</a></li>`).join('')}</ul>` : '';
+  const ls = w.s.length ? `<p class="lis"><span>Listen: </span>${w.s.map(s => `<a href="${yt(s.id)}">${esc(s.t)}</a>`).join(', ')}</p>` : '';
+  const tasks = w.tasks.map(t => `<li>${esc(t)}</li>`).join('');
+  const isDone = done.has(w.w), isCur = w.w === current();
+  return `<article class="wk${isDone ? ' done' : ''}${isCur ? ' cur' : ''}" id="week-${w.w}" data-w="${w.w}">
+    <div class="wh"><h4><span class="n">Week ${w.w}</span>${esc(w.t)}<span class="sub">${span(w)}</span></h4>
+    <label class="chk"><input type="checkbox" data-w="${w.w}" ${isDone ? 'checked' : ''} aria-label="Week ${w.w} done"> Done</label></div>
+    <p class="cov"><b>Covers:</b> ${w.l.map(esc).join(' · ')}</p>
+    <ul class="vids">${vids}</ul>${rd}${ls}
+    <ul class="do">${tasks}</ul>
+  </article>`;
+}
+
+function renderMain() {
+  document.getElementById('main').innerHTML = P.phases.map((ph, i) => {
+    const ws = P.weeks.filter(w => w.p === i);
+    const blocks = ph.blocks.map(b => {
+      const bw = ws.filter(w => w.w >= b.start && w.w <= b.end);
+      return `<div class="blk"><h3>${esc(b.title)}</h3><span>${b.start === b.end ? 'Week ' + b.start : 'Weeks ' + b.start + '–' + b.end}</span></div>
+        <div class="weeks">${bw.map(weekCard).join('')}</div>`;
+    }).join('');
+    return `<section class="band ph${i % 2 ? ' alt' : ''}" id="phase-${ph.key}"><div class="wrap">
+      <div class="phead"><div><div class="kick">${esc(ph.course)} · weeks ${ws[0].w}–${ws[ws.length-1].w} (${ws.length} weeks)</div><h2>${esc(ph.title)}</h2></div>
+      <div><p class="deliv">Deliverable: ${esc(ph.deliverable)}</p><p>${esc(ph.intro)}</p></div></div>
+      ${blocks}</div></section>`;
+  }).join('');
+}
+
+function renderChecklist() {
+  document.getElementById('cl').innerHTML = P.checklist.map(c =>
+    `<div><b>${esc(c.t)}</b><span>${esc(c.s)}</span><div class="chips">${c.w.map(n => `<a href="#week-${n}" class="${done.has(n) ? 'd' : ''}">Week ${n}</a>`).join('')}</div></div>`).join('');
+}
+
+function renderResources() {
+  document.getElementById('res').innerHTML = P.resources.map(r =>
+    `<div><h3>${esc(r.t)}</h3><ul class="links">${r.items.map(l => `<li><a href="${esc(l.u)}">${esc(l.t)}</a></li>`).join('')}</ul></div>`).join('') +
+    `<div><h3>Gear, in the order to buy it</h3><ul class="plain">${P.gear.map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>`;
+}
+
+function refresh() {
+  const n = P.weeks.filter(w => done.has(w.w)).length, N = P.weeks.length;
+  document.getElementById('pct').textContent = `${n} of ${N} weeks done`;
+  document.getElementById('pbar').style.width = (n/N*100) + '%';
+  const end = weekDate(N); end.setDate(end.getDate() + 6);
+  document.getElementById('fin').textContent = fmt(end, true);
+  const cur = current();
+  for (const el of document.querySelectorAll('.wk')) {
+    const w = +el.dataset.w;
+    el.classList.toggle('done', done.has(w));
+    el.classList.toggle('cur', w === cur);
+  }
+  drawTimeline();
+  renderChecklist();
+  filter();
+}
+
+function filter() {
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const hd = document.getElementById('hd').checked;
+  for (const el of document.querySelectorAll('.wk')) {
+    const hit = !q || el.textContent.toLowerCase().includes(q);
+    el.classList.toggle('hide', !hit || (hd && done.has(+el.dataset.w)));
+  }
+}
+
+function dates() {
+  for (const w of P.weeks) {
+    const el = document.querySelector(`#week-${w.w} .sub`);
+    if (el) el.textContent = span(w);
+  }
+}
+
+function boot(plan) {
+  P = plan;
+  document.getElementById('nv').textContent = P.stats.videos + ' lessons';
+  document.getElementById('nav').innerHTML = '<a href="#how">How each week works</a>' +
+    P.phases.map(ph => `<a href="#phase-${esc(ph.key)}">${esc(ph.short)}</a>`).join('') +
+    '<a href="#blueprint">Banger blueprint</a><a href="#checklist">Topic coverage</a><a href="#resources">Toolkit</a>';
+  renderMain();
+  renderResources();
+  refresh();
+  if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+}
+
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.matches('.chk input')) {
+    const w = +t.dataset.w;
+    t.checked ? done.add(w) : done.delete(w);
+    store.set('mpp-done', [...done]);
+    refresh();
+  }
+});
+document.getElementById('rows').addEventListener('click', e => {
+  const c = e.target.closest('i[data-w]');
+  if (c) { const el = document.getElementById('week-' + c.dataset.w); if (el) { el.classList.remove('hide'); el.scrollIntoView(); } }
+});
+startEl.addEventListener('change', () => { if (startEl.value) { start = startEl.value; store.set('mpp-start', start); dates(); refresh(); } });
+document.getElementById('go').addEventListener('click', () => { const c = current(); const el = c && document.getElementById('week-' + c); if (el) { el.classList.remove('hide'); el.scrollIntoView(); } });
+document.getElementById('q').addEventListener('input', filter);
+document.getElementById('hd').addEventListener('change', filter);
+
+if (window.PLAN) boot(window.PLAN);
+else fetch('plan.json').then(r => r.json()).then(boot).catch(() => {
+  document.getElementById('rows').innerHTML = '<p class="empty">The plan could not load. Reload the page to try again.</p>';
+});
+}
+</script>
+</body>
+</html>
