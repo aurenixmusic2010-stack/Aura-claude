@@ -1,0 +1,6 @@
+X8jsijhllIA | But what are Hamming codes? The origin of error correction | 20:05 | 3Blue1Brown
+b3NxrZOu_CE | Hamming codes part 2: The one-line implementation | 16:50 | 3Blue1Brown
+ecog9kGYVfA | 3Blue1Brown angrily lashes out at you for being bad at math (POV) | 44 | aiyopasta
+1A_NcXxdoCc | Hamming Code | Error Detection | 12:20 | Neso Academy
+h0jloehRKas | What is error correction? Hamming codes in hardware | 36:46 | Ben Eater
+wTJI_WuZSwE | The impossible chessboard puzzle | 18:42 | 3Blue1Brown

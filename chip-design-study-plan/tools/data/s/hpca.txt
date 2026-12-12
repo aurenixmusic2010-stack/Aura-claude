@@ -1,0 +1,5 @@
+PLAwxTw4SYaPmqpjgrmf4-DGlaeV0om4iP | High Performance Computer Architecture: Part 1 | Udacity | NA
+PLAwxTw4SYaPnhRXZ6wuHnnclMLfg_yjHs | High Performance Computer Architecture: Part 3 | Udacity | NA
+PLAwxTw4SYaPkNw98-MFodLzKgi6bYGjZs | High Performance Computer Architecture: Part 2 | Udacity | NA
+PLxoiCo5tGquA2b3qyC0FZZm4XczR_NCbW | High Performance Computer Architecture: Part 1 | Gate2Tech | NA
+PLAwxTw4SYaPn79fsplIuZG34KwbkYSedj | High Performance Computer Architecture: Part 4 | Udacity | NA

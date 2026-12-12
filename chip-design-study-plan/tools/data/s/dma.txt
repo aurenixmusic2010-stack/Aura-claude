@@ -1,0 +1,6 @@
+trO6gWz5l2k | Direct Memory Access | 1:04 | NA
+s8RGHggL7ws | DMA Controller: How Peripheral Devices Transfer Data to RAM | 8:20 | NA
+M16l_ymlfcs | Introduction to Direct Memory Access (DMA) | 20:33 | NA
+VpKbuujft0Q | DMA Explained: Direct Memory Access Without CPU 🚀 Computer Architecture | 4:24 | NA
+LqsDmPFKmXU | What is DMA?   Direct Memory Access Explained!! (SIMPLIFIED) | 10:17 | NA
+gTloFC8-nh8 | Direct Memory Access (DMA): Working, IO Transfer Modes, and Timing Explained | 15:05 | NA

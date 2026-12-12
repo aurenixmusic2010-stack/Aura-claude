@@ -1,0 +1,6 @@
+86FAWCzIe_4 | CUDA Programming Course – High-Performance Computing with GPUs | 11:55:11 | freeCodeCamp.org
+SqQUQHdYWyc | CUDA Programming for NVIDIA H100s – Comprehensive Course | 24:38:25 | freeCodeCamp.org and Prateek Shukla
+pPStdjuYzSI | Nvidia CUDA in 100 Seconds | 3:13 | Fireship
+00K8Lw1hZYc | CUDA and GPU Programming with Elliot Arledge [Podcast #155] | 1:19:46 | freeCodeCamp.org
+Sdjn9FOkhnA | Accelerating Applications with Parallel Algorithms | CUDA C++ Class Part 1 | 2:05:27 | NVIDIA Developer
+xewKxorikwE | Give Me 30 min, I'll Make CUDA Click Forever | 28:31 | Zachary Huang

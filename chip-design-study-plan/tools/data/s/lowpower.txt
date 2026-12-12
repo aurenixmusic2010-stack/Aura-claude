@@ -1,0 +1,6 @@
+aZEBt1a-yUE | Low Power VLSI Design: Definition, Need, Design techniques-clock gating, Power Gating, Multi voltage | 9:02 | Learn with Dr. Shobha Nikam
+cp_5zqad0xs | Integrated clock gating cells | Video 11 | 7:30 | Nanditha Rao
+X5arXnfDTEk | Clock Gating | Integrated Clock Gating cell | 12:20 | Jairam Gouda
+wIDsx4yRKIk | What is Clock Gating and How to Reduce Clock Power | 1:19 | Cadence Design Systems
+2-TesjrDjjA | Integrated Clock Gating Cell | ICG Cell in VLSI | Clock Gating Cell | Low Power Techniques in VLSI | 9:35 | Team VLSI
+aoYoGw8KsX8 | Tutorial on low power | clock gating | power gating | level shifter | vlsifab | 15:25 | VLSI FaB (PLAY WITH VLSI)

@@ -1,0 +1,6 @@
+g6zRUs9LIJQ | APB Protocol Explained | APB Interface | APB Protocol Basics | AMBA APB Topology #vlsi #protocol | 23:26 | Code2Chip
+LPTPe65o_Kk | VLSI FOR ALL - AMBA Bus Architecture,  AHB, APB and AXI Protocol. | 41:54 | VLSI FOR ALL
+4lyhnqUr4Hs | APB Protocol Full Tutorial 2026 | APB Theory + RTL Design + UVM Testbench (Step-by-Step) #vlsi #uvm | 45:59 | Code2Chip
+zA88cXfbvOg | APB Protocol Read Write Transactions | with & without wait states | AMBA #APB PART1 | 19:14 | Explore VLSI
+MIjXS7ap0Hk | Introduction to APB Protocol | APB Interface Signals Explained | All about VLSI || | 17:10 | ALL ABOUT VLSI
+xEKX5VRQrM4 | AMBA Protocols APB, AHB, AXI, ACE, CHI | Overview, Applications, Limitations | 11:35 | Explore VLSI

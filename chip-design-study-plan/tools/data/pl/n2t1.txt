@@ -1,0 +1,49 @@
+01 | LqirVc5SlW0 | [Part 1] Unit 0.0 - Introduction | 1:43 | MakkuZjAileron
+02 | RG4IXfTMGSM | [Part 1] Unit 0.1 - The Road Ahead | 10:39 | MakkuZjAileron
+03 | t7XYsKogTME | [Part 1] Unit 0.2 - From Nand to Hack | 8:00 | MakkuZjAileron
+04 | ge2jPjocaxU | [Part 1] Unit 0.3 - From Hack to Tetris | 3:04 | MakkuZjAileron
+05 | xUFpmKa7f7Y | [Part 1] Unit 0.4 - Project 0 Overview | 3:18 | MakkuZjAileron
+06 | Noi-lpSSEcE | [Part 1] Unit 1.1 - Boolean Logic | 12:27 | MakkuZjAileron
+07 | B69XKPdwDMI | [Part 1] Unit 1.2 - Boolean Functions | 9:50 | MakkuZjAileron
+08 | TSGrkNj_OqQ | [Part 1] Unit 1.3 - Logic Gates | 10:06 | MakkuZjAileron
+09 | rg0FIjUf2OE | [Part 1] Unit 1.4 - Hardware Description Language | 18:29 | MakkuZjAileron
+10 | q0mQ-A1WXmM | [Part 1] Unit 1.5 - Hardware Simulation | 33:53 | MakkuZjAileron
+11 | 7I9bGG9_BEU | [Part 1] Unit 1.6 - Multi Bit Buses | 8:54 | MakkuZjAileron
+12 | OZlvyGaRmQQ | [Part 1] Unit 1.7 - Project 1 Overview | 24:39 | MakkuZjAileron
+13 | aTU8ViDlQN0 | [Part 1] Unit 1.8 - Perspectives | 9:45 | MakkuZjAileron
+14 | kmYQYTqBmEU | [Part 1] Unit 2.1 - Binary Numbers | 7:47 | MakkuZjAileron
+15 | SZhokNJETWY | [Part 1] Unit 2.2 - Binary Addition | 12:13 | MakkuZjAileron
+16 | m80TRjRTn9s | [Part 1] Unit 2.3 - Negative Numbers | 11:10 | MakkuZjAileron
+17 | PEs855FNCOw | [Part 1] Unit 2.4 - Arithmetic Logic Unit | 16:47 | MakkuZjAileron
+18 | xtcJMxlEFek | [Part 1] Unit 2.5 - Project 2 Overview | 7:47 | MakkuZjAileron
+19 | OBCWuMM7ZHc | [Part 1] Unit 2.6 - Perspectives | 10:35 | MakkuZjAileron
+20 | CDjQlw8bRU8 | [Part 1] Unit 3.1 - Sequential Logic | 9:46 | MakkuZjAileron
+21 | lFf5RjTPwC8 | [Part 1] Unit 3.2 - Flip Flops | 15:43 | MakkuZjAileron
+22 | YmBIJ-4Mzv4 | [Part 1] Unit 3.3 - Memory Units | 25:41 | MakkuZjAileron
+23 | AEh0F2CXWHs | [Part 1] Unit 3.4 - Counters | 10:17 | MakkuZjAileron
+24 | u2O_9sZInU4 | [Part 1] Unit 3.5 - Project 3 Overview | 10:54 | MakkuZjAileron
+25 | WfLidRS4v7M | [Part 1] Unit 3.6 - Perspectives | 11:40 | MakkuZjAileron
+26 | UzezuWXRRCw | [Part 1] Unit 4.1 - Machine Languages: Overview | 12:00 | MakkuZjAileron
+27 | lETzuvVlZsA | [Part 1] Unit 4.2 - Machine Languages: Elements | 16:58 | MakkuZjAileron
+28 | UNwWc3GZcA4 | [Part 1] Unit 4.3 - The Hack Computer and Machine Language | 15:48 | MakkuZjAileron
+29 | Iw97932rzqU | [Part 1] Unit 4.4 - Hack Language Specification | 10:18 | MakkuZjAileron
+30 | gTOFd80QfBU | [Part 1] Unit 4.5 - Input/Output | 26:32 | MakkuZjAileron
+31 | fIxCy5XPuIc | [Part 1] Unit 4.6 - Hack Programming Part 1 | 24:49 | MakkuZjAileron
+32 | 2pvN0Rtcv0g | [Part 1] Unit 4.7 - Hack Programming Part 2 | 21:16 | MakkuZjAileron
+33 | j3pBYtFP2y8 | [Part 1] Unit 4.8 - Hack Programming Part 3 | 32:16 | MakkuZjAileron
+34 | -n3eqsVZN3E | [Part 1] Unit 4.9 - Project 4 Overview | 19:04 | MakkuZjAileron
+35 | xIeaQSYAFqg | [Part 1] Unit 4.10 - Perspectives | 7:38 | MakkuZjAileron
+36 | S_QLGkKVSRc | [Part 1] Unit 5.1 - Von Neumann Architecture | 9:08 | MakkuZjAileron
+37 | 5dsLdVGi6hc | [Part 1] Unit 5.2 - The Fetch-Execute Cycle | 8:19 | MakkuZjAileron
+38 | OXK_vzk7cUU | [Part 1] Unit 5.3 - Central Processing Unit | 27:27 | MakkuZjAileron
+39 | 1_TEVI0YpI0 | [Part 1] Unit 5.4 - The Hack Computer | 28:00 | MakkuZjAileron
+40 | wMxgU7RmETA | [Part 1] Unit 5.5 - Project 5 Overview | 12:47 | MakkuZjAileron
+41 | CgdemLAIoKU | [Part 1] Unit 5.6 - Perspectives | 9:01 | MakkuZjAileron
+42 | 9Sq94l9fYqw | [Part 1] Unit 6.1 - Assembly Languages and Assemblers | 15:29 | MakkuZjAileron
+43 | bGxkS4f5i9s | [Part 1] Unit 6.2 - The Hack Assembly Language | 9:05 | MakkuZjAileron
+44 | bR8U3VanGhk | [Part 1] Unit 6.3 - The Assembly Process: Handling Instructions | 11:29 | MakkuZjAileron
+45 | 45aSOhfYnO4 | [Part 1] Unit 6.4 - The Assembly Process: Handling Symbols | 20:14 | MakkuZjAileron
+46 | zESrb0-u8oo | [Part 1] Unit 6.5 - Developing a Hack Assembler | 13:57 | MakkuZjAileron
+47 | 0y8JPx0ZakY | [Part 1] Unit 6.6A - Project 6 Overview: Programming Option | 32:12 | MakkuZjAileron
+48 | 7gDDvRpFOlI | [Part 1] Unit 6.6B - Project 6 Overview: Without Programming | 9:27 | MakkuZjAileron
+49 | iGmTcY5gQxc | [Part 1] Unit 6.7 - Perspectives | 11:13 | MakkuZjAileron

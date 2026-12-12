@@ -1,0 +1,20 @@
+01 | imH4CFmVGWE | Introduction to UVM - The Universal Verification Methodology for SystemVerilog | 10:00 | NA
+02 | qLr8ayWM_Ww | First Steps with UVM Part 1 | 24:01 | NA
+03 | FkclDiK4Oco | First Steps with UVM Part 2 | 16:03 | NA
+04 | aXhHW000IeI | First Steps with UVM Part 3 | 24:52 | NA
+05 | NlUii8N-VXc | Introducing Easier UVM | 13:31 | NA
+06 | QnDgrLa3ng8 | Easier UVM - The Big Picture | 20:39 | NA
+07 | GD-wB0YCqtw | Key Concepts of the Easier UVM Code Generator | 21:33 | NA
+08 | I217bueCHik | Running Easier UVM in EDA Playground | 20:23 | NA
+09 | cqttMQkyj1g | Easier UVM - Components and Phases | 24:28 | NA
+10 | htjV2wURAfw | Easier UVM - Configuration | 30:11 | NA
+11 | a_2uqhgJV3U | TLM Connections in UVM | 25:36 | NA
+12 | PpxCIHDfStw | Easier UVM  - Transaction Classes | 25:22 | NA
+13 | CN04CkXyBCk | Easier UVM  - Sequences | 26:46 | NA
+14 | p5HMDvue2DE | Easier UVM - Tests | 29:52 | NA
+15 | EpSEwgymhzs | Easier UVM -  Reporting | 32:55 | NA
+16 | 8F5nLB5zL-0 | Easier UVM - Register Layer | 27:54 | NA
+17 | etmxjI2GTYA | Easier UVM - Parameterized Interfaces | 21:11 | NA
+18 | jJ7-bTi2Eyk | Easier UVM - Scoreboards | 17:12 | NA
+19 | tqCDeOwUUlc | The Finer Points of UVM Sequences (Recorded Webinar) | 1:03:34 | NA
+20 | YRJgQbbCZ7k | UVM Run-Time Phasing (Recorded Webinar) | 59:36 | NA

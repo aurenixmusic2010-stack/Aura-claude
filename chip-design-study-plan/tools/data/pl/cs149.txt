@@ -1,0 +1,19 @@
+01 | V1tINV2-9p4 | Stanford CS149 I Parallel Computing I 2023 I Lecture 1 - Why Parallelism? Why Efficiency? | 1:12:22 | NA
+02 | CKmNpAO5rS4 | Stanford CS149 I Parallel Computing I 2023 I Lecture 2 - A Modern Multi-Core Processor | 1:16:14 | NA
+03 | F4bVSyz_jxo | Stanford CS149 I 2023 I Lecture 3 - Multi-core Arch Part II + ISPC Programming Abstractions | 1:16:19 | NA
+04 | 0-ztm8SKq70 | Stanford CS149 I Parallel Computing I 2023 I Lecture 4 - Parallel Programming Basics | 1:17:14 | NA
+05 | mmO2Ri_dJkk | Stanford CS149 I 2023 I Lecture 5 - Performance Optimization I: Work Distribution and Scheduling | 1:17:39 | NA
+06 | Mhdny2JNhmc | Stanford CS149 I Lecture 6 - Performance Optimization II: Locality, Communication, and Contention | 1:17:25 | NA
+07 | qQTDF0CBoxE | Stanford CS149 I Parallel Computing I 2023 I Lecture 7 - GPU architecture and CUDA Programming | 1:18:47 | NA
+08 | Ba3TqxSgnTk | Stanford CS149 I Parallel Computing I 2023 I Lecture 8 - Data-Parallel Thinking | 1:17:49 | NA
+09 | jaMWmLq422U | Stanford CS149 I 2023 I Lecture 9 - Distributed Data-Parallel Computing Using Spark | 1:17:54 | NA
+10 | qbKtU0X6-WU | Stanford CS149 I Parallel Computing I 2023 I Lecture 10 - Efficiently Evaluating DNNs on GPUs | 1:20:27 | NA
+11 | lrCfG2CPDEw | Stanford CS149 I Parallel Computing I 2023 I Lecture 11 - Cache Coherence | 1:20:37 | NA
+12 | nFXWmo9MFiY | Stanford CS149 I Parallel Computing I 2023 I Lecture 12 - Memory Consistency | 1:19:16 | NA
+13 | GA1ObImqaMo | Stanford CS149 I 2023 I Lecture 13 - Fine-Grained Synchronization and Lock-Free Programming | 1:15:48 | NA
+14 | nHPKVtLz5Ko | Stanford CS149 I Parallel Computing I 2023 I Lecture 14 - Midterm Review | 1:13:13 | NA
+15 | sRuyBNxCkGQ | Stanford CS149 I Parallel Computing I 2023 I Lecture 15 - Domain Specific Programming Languages | 1:18:53 | NA
+16 | rFFf3WIJ7BA | Stanford CS149 I Parallel Computing I 2023 I Lecture 16 - Transactional Memory 1 | 1:20:21 | NA
+17 | Tbk1vnYLQqI | Stanford CS149 I Parallel Computing I 2023 I Lecture 17 - Transactional Memory 2 | 1:18:34 | NA
+18 | 2tAb3EgyjNw | Stanford CS149 I Parallel Computing I 2023 I Lecture 18 - Hardware Specialization | 1:11:48 | NA
+19 | J7v_ubArrno | Stanford CS149 I Parallel Computing I 2023 I Lecture 19 - Accessing Memory + Course Wrap Up | 1:08:19 | NA

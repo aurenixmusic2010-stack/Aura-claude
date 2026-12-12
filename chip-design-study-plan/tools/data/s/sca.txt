@@ -1,0 +1,6 @@
+OlX-p4AGhWs | Introduction to Side-Channel Power Analysis (SCA, DPA) | 1:08:57 | Colin O'Flynn
+3RK5J6MgjgA | Side Channel Power Analysis Demo: 120 Seconds (CHES2013) | 2:21 | Colin O'Flynn
+UzDx5yx3Qc4 | CHES2013 Tutorial - Low Cost Side Channel Analysis (ChipWhisperer) | 2:27:27 | Colin O'Flynn
+2iDLfuEBcs8 | ECED4406 - 0x501   Power Analysis Attacks | 4:39 | Colin O'Flynn
+5Hn2D5lrzVo | ECED4406 - 0x504   Attacking AES with Power Analysis | 11:11 | Colin O'Flynn
+FktI4qSjzaE | Breaking AES with ChipWhisperer - Piece of scake (Side Channel Analysis 100) | 14:09 | LiveOverflow

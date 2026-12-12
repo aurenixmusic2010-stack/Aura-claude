@@ -1,0 +1,176 @@
+001 | VJ6tuX5bBf4 | [CS61C FA20] Weekly Lecture 01.LIVE - Great Ideas in Computer Architecture, Intro | 53:20 | CS 61C Departmental
+002 | mGgOK9ShS6g | [CS61C FA20] Lecture 02.1 - Number Representation: Intro, Bits can be anything | 4:45 | CS 61C Departmental
+003 | 5rmB4SvfDPo | [CS61C FA20] Lecture 02.2 - Number Representation: Conversions | 21:24 | CS 61C Departmental
+004 | I6USbMvf7vg | [CS61C FA20] Lecture 02.3 - Number Representation: Overflow, Sign and Magnitude, One's Complement | 12:17 | CS 61C Departmental
+005 | opFCs4m7pW8 | [CS61C FA20] Lecture 02.4 - Number Representation: Two's Complement | 6:43 | CS 61C Departmental
+006 | p5QYzRGWGKo | [CS61C FA20] Lecture 03.1 - C Intro: Basics: Intro and Background | 11:49 | CS 61C Departmental
+007 | cFN0bX8mlmg | [CS61C FA20] Lecture 03.2 - C Intro: Basics: Compile v. Interpret | 13:10 | CS 61C Departmental
+008 | A6ELzsvVEnE | [CS61C FA20] Lecture 03.3 - C Intro: C v. Java and C Syntax | 11:19 | CS 61C Departmental
+009 | euf_2BqbdIw | [CS61C FA20] Lecture 03.4 - C Intro: Basics: C Syntax | 13:31 | CS 61C Departmental
+010 | tS3MOTQraL4 | [CS61C FA20] Lecture 04.1 - C Intro: Pointers, Arrays, Strings: Pointers and Bugs | 14:14 | CS 61C Departmental
+011 | LvewxVYZ2vg | [CS61C FA20] Lecture 04.2 - C Intro: Pointers, Arrays, Strings: Using Pointers Effectively | 9:09 | CS 61C Departmental
+012 | hJNoW4hlZDg | [CS61C FA20] Lecture 04.3 - C Intro: Pointers, Arrays, Strings: Arrays | 12:57 | CS 61C Departmental
+013 | PlIYbp0fgY4 | [CS61C FA20] Lecture 04.4 - C Intro: Pointers, Arrays, Strings: Function Pointer Example | 2:16 | CS 61C Departmental
+014 | J6mhHw7UTPM | [CS61C FA20] Lecture 05.1 - C Memory Management: Dynamic Memory Allocation | 15:16 | CS 61C Departmental
+015 | 5VnDaHBi8dM | Binky Pointer Fun Video C (High Quality 640x560) | 3:12 | Napalm
+016 | sJaSIlZzBPk | [CS61C FA20] Lecture 05.2 - C Memory Management: Linked List Example | 4:14 | CS 61C Departmental
+017 | Keducx5bp-g | [CS61C FA20] Lecture 05.3 - C Memory Management: Memory Locations | 13:05 | CS 61C Departmental
+018 | Sq5tSeWfnGY | [CS61C FA20] Lecture 05.4 - C Memory Management: Memory Management | 8:41 | CS 61C Departmental
+019 | f7KHu6KvO_g | [CS61C FA20] Lecture 05.5 - C Memory Management: When Memory Goes Bad | 9:44 | CS 61C Departmental
+020 | osjc-T_MJ8E | [CS61C FA20] Weekly Lecture 03.LIVE - Floating Point & RISC-V | 51:39 | CS 61C Departmental
+021 | -nB32FCrlTA | [CS61C FA20] Lecture 06.1 - Floating Point: Basics & Fixed Point | 7:32 | CS 61C Departmental
+022 | GzOMIRj1yO0 | [CS61C FA20] Lecture 06.2 - Floating Point: Floating Point | 15:29 | CS 61C Departmental
+023 | Gs0ARZzY-gM | [CS61C FA20] Lecture 06.3 - Floating Point: Special Numbers | 26:58 | CS 61C Departmental
+024 | 7MRtSYK1IOI | [CS61C FA20] Lecture 06.4 - Floating Point: Examples, Discussion | 5:26 | CS 61C Departmental
+025 | VkLcogCQAho | [CS61C FA20] Lecture 06.5 - Floating Point: Floating Point Discussion | 12:44 | CS 61C Departmental
+026 | DkGTIhH_s7g | [CS61C FA20] Lecture 06.6 - Floating Point: Other Floating Point Representations | 9:50 | CS 61C Departmental
+027 | w7efr8-MRPQ | [CS61C FA20] Lecture 07.1 - RISC-V Intro: RISC-V Assembly Language | 13:37 | CS 61C Departmental
+028 | mIDxHr5_sxo | [CS61C FA20] Lecture 07.2 - RISC-V Intro: Elements of Architecture: Registers | 12:21 | CS 61C Departmental
+029 | -Vv4UaG9o9k | [CS61C FA20] Lecture 07.3 - RISC-V Intro: RISC-V add/sub Instructions | 7:02 | CS 61C Departmental
+030 | vGIEgP2ZZP8 | [CS61C FA20] Lecture 07.4 - RISC-V Intro: RISC-V Immediates | 4:56 | CS 61C Departmental
+031 | H3SVz0coKb4 | [CS61C FA20] Weekly Lecture 04.LIVE - RISC-V | 52:55 | CS 61C Departmental
+032 | wXGhuhLKkqg | [CS61C FA20] Lecture 08.1 - RISC-V lw, sw, Decisions I: Storing in Memory | 16:29 | CS 61C Departmental
+033 | Vo2WL9acC5M | [CS61C FA20] Lecture 08.2 - RISC-V lw, sw, Decisions I: Data Transfer Instructions | 24:03 | CS 61C Departmental
+034 | OWxcAqFNkpo | [CS61C FA20] Lecture 08.3 - RISC-V lw, sw, Decisions I: Decision Making | 14:02 | CS 61C Departmental
+035 | WQQlcC3btmM | [CS61C FA20] Lecture 09.1 - RISC-V Decisions II: Logical Instructions | 7:22 | CS 61C Departmental
+036 | X6SbnHmeN6w | [CS61C FA20] Lecture 09.2 - RISC-V Decisions II: A Bit About Machine Program | 7:36 | CS 61C Departmental
+037 | XZAHwb7Smj0 | [CS61C FA20] Lecture 09.3 - RISC-V Decisions II: RISC-V Function Calls | 11:30 | CS 61C Departmental
+038 | THhKfRlQTyU | [CS61C FA20] Lecture 10.1 - RISC-V Procedures: Function Call Example | 13:11 | CS 61C Departmental
+039 | TLskZ9Ic-T8 | [CS61C FA20] Lecture 10.2 - RISC-V Procedures: Register Conventions | 10:51 | CS 61C Departmental
+040 | XPlSOQKV8mM | [CS61C FA20] Lecture 10.3 - RISC-V Procedures: Memory Allocation | 12:15 | CS 61C Departmental
+041 | E2QbJ3pOnts | [CS61C FA20] Lecture 10.4 - RISC-V Procedures: Summary | 3:57 | CS 61C Departmental
+042 | 1jplJRDB0TI | [CS61C FA20] Weekly Lecture 05.LIVE - RISC-V & CALL | 54:10 | CS 61C Departmental
+043 | DsDnNqL4gCo | [CS61C FA20] Lecture 11.1 - RISC-V Instruction Formats I: Intro | 18:10 | CS 61C Departmental
+044 | MpFv2_nuXv4 | [CS61C FA20] Lecture 11.2 - RISC-V Instruction Formats I: R-Format Layout | 13:34 | CS 61C Departmental
+045 | EtLGVuSFwkU | [CS61C FA20] Lecture 11.3 - RISC-V Instruction Formats I: I-Format Layout | 10:06 | CS 61C Departmental
+046 | QqHS2cElToU | [CS61C FA20] Lecture 11.4 - RISC-V Instruction Formats I: Loads | 6:05 | CS 61C Departmental
+047 | JmxA8jF-LME | [CS61C FA20] Lecture 11.5 - RISC-V Instruction Formats I: S-Format | 4:42 | CS 61C Departmental
+048 | cH5MqwqX_Kg | [CS61C FA20] Lecture 12.1 - RISC-V Instruction Formats II: B-Format | 22:52 | CS 61C Departmental
+049 | e6WlS-QsNZc | [CS61C FA20] Lecture 12.2 - RISC-V Instruction Formats II: Upper Immediates | 13:42 | CS 61C Departmental
+050 | hkVUmw460Kw | [CS61C FA20] Lecture 12.3 - RISC-V Instruction Formats II: J-Format | 9:29 | CS 61C Departmental
+051 | Ntp8UOhJleU | [CS61C FA20] Lecture 12.4 - RISC-V Instruction Formats II: Summary | 4:03 | CS 61C Departmental
+052 | DFEe0uRAm7o | [CS61C FA20] Lecture 13.1 - Compilation, Assembly, Linking, Loading: Interpretation vs Translation | 9:16 | CS 61C Departmental
+053 | QrRbiNPz-Kw | [CS61C FA20] Lecture 13.2 - Compilation, Assembly, Linking, Loading: Compiler | 5:04 | CS 61C Departmental
+054 | 87YbZ9x8QEY | [CS61C FA20] Lecture 13.3 - Compilation, Assembly, Linking, Loading: Assembler | 16:47 | CS 61C Departmental
+055 | 2lVYrK7spaw | [CS61C FA20] Lecture 13.4 - Compilation, Assembly, Linking, Loading: Linker | 12:47 | CS 61C Departmental
+056 | E9zh8pobPNw | [CS61C FA20] Lecture 13.5 - Compilation, Assembly, Linking, Loading: Loader | 4:30 | CS 61C Departmental
+057 | ZG8CSM0CaM4 | [CS61C FA20] Lecture 13.6 - Compilation, Assembly, Linking, Loading: Example | 13:08 | CS 61C Departmental
+058 | 7vz0rQdIcu4 | [CS61C FA20] Weekly Lecture 06.LIVE - SDS & CL | 55:23 | CS 61C Departmental
+059 | fbtUreUJxR4 | [CS61C FA20] Lecture 14.1 - Intro to Synchronous Digital Systems: Switches | 10:43 | CS 61C Departmental
+060 | 7-zqW5WM4os | [CS61C FA20] Lecture 14.2 - Intro to Synchronous Digital Systems: Transistors | 13:14 | CS 61C Departmental
+061 | EQYtPrBWvrU | [CS61C FA20] Lecture 14.3 - Intro to Synchronous Digital Systems: Signals and Waveforms | 13:05 | CS 61C Departmental
+062 | NJp8PSGsV9U | [CS61C FA20] Lecture 15.1 - State, State Machines: Accumulator | 5:03 | CS 61C Departmental
+063 | OPj9eUw5O_M | [CS61C FA20] Lecture 15.2 - State, State Machines: Register Details Flip-flops | 8:19 | CS 61C Departmental
+064 | Q8jlosmglo0 | [CS61C FA20] Lecture 15.3 - State, State Machines: Accumulator revisited | 13:40 | CS 61C Departmental
+065 | fxjbBygDzBo | [CS61C FA20] Lecture 15.4 - State, State Machines: Pipelining for Performance | 5:43 | CS 61C Departmental
+066 | zVilpcMgdf0 | [CS61C FA20] Lecture 15.5 - State, State Machines: Finite State Machines | 12:13 | CS 61C Departmental
+067 | KOXgVikIYi4 | [CS61C FA20] Lecture 16.1 - Combinational Logic: Truth Tables | 9:32 | CS 61C Departmental
+068 | vX8BhDk3qhc | [CS61C FA20] Lecture 16.2 - Combinational Logic: Logic Gates | 10:32 | CS 61C Departmental
+069 | W_WJXNfXBJU | [CS61C FA20] Lecture 16.3 - Combinational Logic: Boolean Algebra | 6:05 | CS 61C Departmental
+070 | 8ORLlBY2E7Q | [CS61C FA20] Lecture 16.4 - Combinational Logic: Laws of Boolean Algebra | 11:41 | CS 61C Departmental
+071 | aZ6o8dDwgmM | [CS61C FA20] Lecture 16.5 - Combinational Logic: Canonical Forms | 6:26 | CS 61C Departmental
+072 | 45a_2P65Gmk | [CS61C FA20] Weekly Lecture 07.LIVE - RISC-V Datapath | 53:11 | CS 61C Departmental
+073 | iaJVhHQN0ys | [CS61C FA20] Lecture 17.1 - Combinational Logic Blocks: Data Multiplexors | 11:48 | CS 61C Departmental
+074 | oVc3yo3cZj8 | [CS61C FA20] Lecture 17.2 - Combinational Logic Blocks: ALU | 4:54 | CS 61C Departmental
+075 | NkgFywLV65U | [CS61C FA20] Lecture 17.3 - Combinational Logic Blocks: Adder/Subtractor | 20:37 | CS 61C Departmental
+076 | QFPvVUKTCFk | [CS61C FA20] Lecture 17.4 - Combinational Logic Blocks: Subtractor Design | 6:32 | CS 61C Departmental
+077 | YAMqWaTZy8k | [CS61C FA20] Lecture 18.1 - Single-Cycle CPU Datapath I: RISC-V Processor Design | 7:22 | CS 61C Departmental
+078 | 8Dv725H2-Os | [CS61C FA20] Lecture 18.2 - Single-Cycle CPU Datapath I: Building a RISC-V Processor | 22:45 | CS 61C Departmental
+079 | f1cZGi4mZqo | [CS61C FA20] Lecture 18.3 - Single-Cycle CPU Datapath I: R-Type Add Datapath | 11:49 | CS 61C Departmental
+080 | fVjZzX46SU4 | [CS61C FA20] Lecture 18.4 - Single-Cycle CPU Datapath I: Sub Datapath | 3:15 | CS 61C Departmental
+081 | vtZ6UAboFRk | [CS61C FA20] Lecture 18.5 - Single-Cycle CPU Datapath I: Datapath with Immediates | 8:26 | CS 61C Departmental
+082 | TnDpXz75SGA | [CS61C FA20] Lecture 19.1 - Single-Cycle CPU Datapath II: Supporting Loads | 8:09 | CS 61C Departmental
+083 | Sra2m_9mgCU | [CS61C FA20] Lecture 19.2 - Single-Cycle CPU Datapath II: Datapath for Stores | 10:25 | CS 61C Departmental
+084 | XTgyEsFRvWg | [CS61C FA20] Lecture 19.3 - Single-Cycle CPU Datapath II: Implementing Branches | 14:17 | CS 61C Departmental
+085 | l5ML8v9R8w8 | [CS61C FA20] Lecture 19.4 - Single-Cycle CPU Datapath II: Adding JALR to Datapath | 6:49 | CS 61C Departmental
+086 | op--CudioaA | [CS61C FA20] Lecture 19.5 - Single-Cycle CPU Datapath II: Adding JAL | 4:53 | CS 61C Departmental
+087 | 8q8l0tXs_Lc | [CS61C FA20] Lecture 19.6 - Single-Cycle CPU Datapath II: Adding U-Types | 4:15 | CS 61C Departmental
+088 | 1WTP44UAtp4 | [CS61C FA20] Lecture 19.7 - Single-Cycle CPU Datapath II: Summary | 2:43 | CS 61C Departmental
+089 | FuVD6CBdV98 | [CS61C FA20] Weekly Lecture 08.LIVE - RISC-V Datapath | 58:28 | CS 61C Departmental
+090 | WgV4h7NTp5U | [CS61C FA20] Lecture 20.1 - Single-Cycle CPU Control: Control and Status Registers | 10:43 | CS 61C Departmental
+091 | wM85LGWD54U | [CS61C FA20] Lecture 20.2 - Single-Cycle CPU Control: Datapath Control | 12:50 | CS 61C Departmental
+092 | eLT0FOLdtn8 | [CS61C FA20] Lecture 20.3 - Single-Cycle CPU Control: Instruction Timing | 22:16 | CS 61C Departmental
+093 | VZHbfvhIEq8 | [CS61C FA20] Lecture 20.4 - Single-Cycle CPU Control: Control Logic Design | 14:44 | CS 61C Departmental
+094 | qgGy_Ra9hr0 | [CS61C FA20] Lecture 20.5 - Single-Cycle CPU Control: Summary | 2:38 | CS 61C Departmental
+095 | dTmErM78vD4 | [CS61C FA20] Lecture 21.1 - Pipelining I: Pipelining | 11:52 | CS 61C Departmental
+096 | 4vLGgSuP27E | [CS61C FA20] Lecture 21.2 - Pipelining I: Processor Performance Iron Law | 11:11 | CS 61C Departmental
+097 | N9pySCtYFHI | [CS61C FA20] Lecture 21.3 - Pipelining I: Energy Efficiency | 17:43 | CS 61C Departmental
+098 | y52uRSQGYms | [CS61C FA20] Lecture 21.4 - Pipelining I: Introduction to Pipelining | 10:46 | CS 61C Departmental
+099 | or7jzHOc0ks | [CS61C FA20] Lecture 22.1 - Pipelining II: Pipelining RISC-V | 14:16 | CS 61C Departmental
+100 | 71Mb1OjKwbs | [CS61C FA20] Lecture 22.2 - Pipelining II: Pipeline Hazards | 11:31 | CS 61C Departmental
+101 | n5czmvbyX1w | [CS61C FA20] Lecture 22.3 - Pipelining II: Pipelining Datapath | 9:09 | CS 61C Departmental
+102 | iOKJ-oW1urY | [CS61C FA20] Lecture 22.4 - Pipelining II: Data Hazards | 15:04 | CS 61C Departmental
+103 | G73OR2uF_Gs | [CS61C FA20] Weekly Lecture 09.LIVE - Cache | 1:20:48 | CS 61C Departmental
+104 | VWCAqieFkHI | [CS61C FA20] Lecture 23.1 - Pipelining III: Load Data Hazard | 15:58 | CS 61C Departmental
+105 | CnDgqw-bsyQ | [CS61C FA20] Lecture 23.2 - Pipelining III: Control Hazards | 11:19 | CS 61C Departmental
+106 | M95RT-gqah8 | [CS61C FA20] Lecture 23.3 - Pipelining III: Superscalar | 14:49 | CS 61C Departmental
+107 | IObh0p5Qe_A | [CS61C FA20] Lecture 24.1 - Caches I: Binary Prefix | 9:59 | CS 61C Departmental
+108 | Daj8eXa1mA0 | [CS61C FA20] Lecture 24.2 - Caches I: Library Analogy | 4:50 | CS 61C Departmental
+109 | 7Lk5UacJeYA | [CS61C FA20] Lecture 24.3 - Caches I: Memory Hierarchy | 16:19 | CS 61C Departmental
+110 | xrCp6DKazuk | [CS61C FA20] Lecture 24.4 - Caches I: Locality, Design, Management | 12:00 | CS 61C Departmental
+111 | wF3Ekt-ZHdg | [CS61C FA20] Lecture 25.1 - Caches II: Direct Mapped Caches | 28:15 | CS 61C Departmental
+112 | rgLEf_mIW8Y | [CS61C FA20] Lecture 25.2 - Caches II: Direct Mapped Example | 15:42 | CS 61C Departmental
+113 | lGp8FK1NW_k | [CS61C FA20] Lecture 25.3 - Caches II: Cache Terminology | 10:43 | CS 61C Departmental
+114 | onXu1hSr6Hs | [CS61C FA20] Weekly Lecture 10.LIVE - Cache | 1:01:49 | CS 61C Departmental
+115 | -OtUM6j6_xE | [CS61C FA20] Lecture 26.1 - Caches III: Direct Mapped Example | 15:03 | CS 61C Departmental
+116 | DiH8xtQeCJA | [CS61C FA20] Lecture 26.2 - Caches III: Writes, Block Sizes, Misses | 24:48 | CS 61C Departmental
+117 | -7TxNYUeFng | [CS61C FA20] Lecture 26.3 - Caches III: Fully Associative Caches | 9:50 | CS 61C Departmental
+118 | -7TxNYUeFng | [CS61C FA20] Lecture 26.3 - Caches III: Fully Associative Caches | 9:50 | CS 61C Departmental
+119 | B4XiuH0kdEk | [CS61C FA20] Lecture 27.1 - Caches IV: Set-Associative Caches | 9:29 | CS 61C Departmental
+120 | a-ejTer1Ijg | [CS61C FA20] Lecture 27.2 - Caches IV: Block Replacement with Example | 15:42 | CS 61C Departmental
+121 | pCZUG0TzwjE | [CS61C FA20] Lecture 27.3 - Caches IV: Average Memory Access Time (AMAT) | 14:32 | CS 61C Departmental
+122 | isEHXkkPtE4 | [CS61C FA20] Lecture 27.4 - Caches IV: Actual CPUs | 8:44 | CS 61C Departmental
+123 | wyIVDnsG8g0 | [CS61C FA20] Lecture 28.1 - OS & Virtual Memory Intro: Intro | 11:27 | CS 61C Departmental
+124 | 1mZ-ztcwbZk | [CS61C FA20] Lecture 28.2 - OS & Virtual Memory Intro: Operating System Basics | 20:46 | CS 61C Departmental
+125 | NeGAhZzmCVg | [CS61C FA20] Lecture 28.3 - OS & Virtual Memory Intro: Operating System Functions | 25:22 | CS 61C Departmental
+126 | 2kqe8O55EYQ | [CS61C FA20] Weekly Lecture 11.LIVE - OS, VM, & I/O | 57:06 | CS 61C Departmental
+127 | GxVWKgQsNBU | [CS61C FA20] Lecture 29.1 - Virtual Memory I: Virtual Memory Concepts | 15:45 | CS 61C Departmental
+128 | MJwBmN8L2Lo | [CS61C FA20] Lecture 29.2 - Virtual Memory I: Physical Memory and Storage | 16:19 | CS 61C Departmental
+129 | jpMigarDfh4 | [CS61C FA20] Lecture 29.3 - Virtual Memory I: Memory Manager | 6:59 | CS 61C Departmental
+130 | 0VQu0e8A8e4 | [CS61C FA20] Lecture 29.4 - Virtual Memory I: Paged Memory | 13:19 | CS 61C Departmental
+131 | Rc73MpGzZuM | [CS61C FA20] Lecture 29.5 - Virtual Memory I: Page Faults | 12:56 | CS 61C Departmental
+132 | GProRp1gjj0 | [CS61C FA20] Lecture 30.1 - Virtual Memory II: Hierarchical Page Tables | 12:58 | CS 61C Departmental
+133 | FAonDF1VgUQ | [CS61C FA20] Lecture 30.2 - Virtual Memory II: Translation Lookaside Buffers (TLB) | 14:10 | CS 61C Departmental
+134 | eVIsejli9hU | [CS61C FA20] Lecture 30.3 - Virtual Memory II: TLBs in Datapath | 10:52 | CS 61C Departmental
+135 | TO_oTALe3KM | [CS61C FA20] Lecture 30.4 - Virtual Memory II: VM Performance | 11:22 | CS 61C Departmental
+136 | RwF5xnx5Bxo | [CS61C FA20] Lecture 31.1 - I/O: I/O Devices | 9:13 | CS 61C Departmental
+137 | YAGUDlm4Vpw | [CS61C FA20] Lecture 31.2 - I/O: I/O Polling | 9:03 | CS 61C Departmental
+138 | 742FE56AIoA | [CS61C FA20] Lecture 31.3 - I/O: I/O Interrupts | 6:10 | CS 61C Departmental
+139 | AyohCIDXjhg | [CS61C FA20] Lecture 31.4 - I/O: DMA | 8:54 | CS 61C Departmental
+140 | f15aji-T0Iw | [CS61C FA20] Lecture 31.5 - I/O: Networking | 9:25 | CS 61C Departmental
+141 | Qqsr9sHb-BY | [CS61C FA20] Weekly Lecture 12.LIVE - SIMD | 51:15 | CS 61C Departmental
+142 | e9wOiuF6R7U | [CS61C FA20] Lecture 32.1 - Flynn Taxonomy, SIMD Instructions: Parallelism | 8:16 | CS 61C Departmental
+143 | _z_0l6FmnbU | [CS61C FA20] Lecture 32.2 - Flynn Taxonomy, SIMD Instructions: Matrix Multiplication | 7:38 | CS 61C Departmental
+144 | sbXviUwXRxA | [CS61C FA20] Lecture 32.3 - Flynn Taxonomy, SIMD Instructions: Flynn's Taxonomy | 9:50 | CS 61C Departmental
+145 | pSkO2Fi9Q0o | [CS61C FA20] Lecture 32.4 - Flynn Taxonomy, SIMD Instructions: SIMD Architectures | 13:06 | CS 61C Departmental
+146 | MHIrM4VFzBk | [CS61C FA20] Lecture 32.5 - Flynn Taxonomy, SIMD Instructions: SIMD Array Processing | 8:14 | CS 61C Departmental
+147 | V-uBL49SFK0 | [CS61C FA20] Lecture 32.6 - Flynn Taxonomy, SIMD Instructions: Matrix Multiply Example | 9:17 | CS 61C Departmental
+148 | iPRzpX4MKj8 | [CS61C FA20] Lecture 33.1 - Thread-Level Parallelism I: Parallel Computer Architectures | 11:46 | CS 61C Departmental
+149 | Fern5BEcdlg | [CS61C FA20] Lecture 33.2 - Thread-Level Parallelism I: Multicore | 15:42 | CS 61C Departmental
+150 | 86m2GDIlcxA | [CS61C FA20] Lecture 33.3 - Thread-Level Parallelism I: Threads | 18:00 | CS 61C Departmental
+151 | _ZL8Z81yI5w | [CS61C FA20] Lecture 33.4 - Thread-Level Parallelism I: Multithreading | 12:20 | CS 61C Departmental
+152 | WSz_ihyJNeA | [CS61C FA20] Weekly Lecture 13.LIVE - TLP | 1:02:08 | CS 61C Departmental
+153 | vyTwKNWKpLw | [CS61C FA20] Lecture 34.1 - Thread-Level Parallelism II: Parallel Programming Languages | 5:05 | CS 61C Departmental
+154 | --GhW3gvalE | [CS61C FA20] Lecture 34.2 - Thread-Level Parallelism II: OpenMP | 11:54 | CS 61C Departmental
+155 | bqdaOK9mHeU | [CS61C FA20] Lecture 34.3 - Thread-Level Parallelism II: Computing Pi | 14:48 | CS 61C Departmental
+156 | Eumrdr9Oqys | [CS61C FA20] Lecture 34.4 - Thread-Level Parallelism II: Synchronization | 7:19 | CS 61C Departmental
+157 | tJ9dqPYGb4E | [CS61C FA20] Lecture 35.1 - Thread-Level Parallelism III: Hardware Synchronization | 21:52 | CS 61C Departmental
+158 | zSONGMSsMgM | [CS61C FA20] Lecture 35.2 - Thread-Level Parallelism III: Shared Memory and Caches | 6:50 | CS 61C Departmental
+159 | tf3rSHDsevM | [CS61C FA20] Lecture 35.3 - Thread-Level Parallelism III: Cache Coherency | 18:54 | CS 61C Departmental
+160 | QS9b7UDSXr4 | [CS61C FA20] Lecture 36.1 - MapReduce, Spark: Amdahl's Law | 9:16 | CS 61C Departmental
+161 | Z2K9ftXtrBU | [CS61C FA20] Lecture 36.2 - MapReduce, Spark: Request-Level and Data-Level Parallelism | 8:53 | CS 61C Departmental
+162 | reRH2593ONc | [CS61C FA20] Lecture 36.3 - MapReduce, Spark: MapReduce | 23:17 | CS 61C Departmental
+163 | FGIyKRHb8yk | [CS61C FA20] Lecture 36.4 - MapReduce, Spark: Spark | 11:30 | CS 61C Departmental
+164 | UfCgesmUQVg | [CS61C FA20] Weekly Lecture 14.LIVE - WSC | 56:43 | CS 61C Departmental
+165 | y6hecE4q5j8 | [CS61C FA20] Lecture 37.1 - Data Centers, Cloud Computing (WSC): Eras of Computing Hardware | 5:42 | CS 61C Departmental
+166 | E6BjeWvwVVo | [CS61C FA20] Lecture 37.2 - Data Centers, Cloud Computing (WSC): Warehouse Scale Computers | 26:05 | CS 61C Departmental
+167 | ahMEJs3pa3Q | [CS61C FA20] Lecture 37.3 - Data Centers, Cloud Computing (WSC): Power Usage Effectiveness (PUE) | 18:21 | CS 61C Departmental
+168 | 9fpmRj5qXrk | [CS61C FA20] Weekly Lecture 15.LIVE - Dependability | 1:03:09 | CS 61C Departmental
+169 | WF98cOaPRbE | [CS61C FA20] Lecture 38.1 - Dependability- Parity, ECC, RAID: Intro | 7:27 | CS 61C Departmental
+170 | XE3C-F_VrTc | [CS61C FA20] Lecture 38.2 - Dependability- Parity, ECC, RAID: Dependability Metrics | 15:41 | CS 61C Departmental
+171 | ZNyAHSSaFTo | [CS61C FA20] Lecture 38.3 - Dependability- Parity, ECC, RAID: Error Detection | 14:39 | CS 61C Departmental
+172 | G6ZJGTjp5j0 | [CS61C FA20] Lecture 38.4 - Dependability- Parity, ECC, RAID: Error Detection and Correction | 7:01 | CS 61C Departmental
+173 | _vRmS2Zarxg | [CS61C FA20] Lecture 38.5 - Dependability- Parity, ECC, RAID: ECC Example | 9:40 | CS 61C Departmental
+174 | 6Ui12_GUikU | [CS61C FA20] Lecture 38.6 - Dependability- Parity, ECC, RAID: Redundancy with RAID | 14:38 | CS 61C Departmental
+175 | xdcW52tEPfE | [CS61C FA20] Lecture 39.LIVE - GPU Guest Lecture with James Percy  | 50:51 | CS 61C Departmental
+176 | yr9vLemZ0D8 | [CS61C FA20] Lecture 40.LIVE - Summary | 50:14 | CS 61C Departmental

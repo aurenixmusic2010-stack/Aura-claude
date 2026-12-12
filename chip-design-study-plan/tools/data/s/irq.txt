@@ -1,0 +1,6 @@
+DlEa8kd7n3Q | Hardware interrupts | 27:36 | Ben Eater
+oOYA-jsWTmc | Interrupt handling | 25:38 | Ben Eater
+w1SB9Ry8_Jg | Keyboard interface hardware | 28:27 | Ben Eater
+a6EWIh2D1NQ | Hacking a weird TV censoring device | 20:59 | Ben Eater
+dL0GO9SeBh0 | Keyboard interface software | 20:04 | Ben Eater
+mpIFag8zSWo | How input buffering works | 20:25 | Ben Eater

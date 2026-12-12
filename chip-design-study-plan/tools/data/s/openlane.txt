@@ -1,0 +1,6 @@
+sl_H78-g_28 | 2. Complete AND Gate RTL-to-GDSII Flow using OpenLane | Sky130 ASIC Design Tutorial | 11:04 | Gobal Krishnan V
+QnJzoJjC7RQ | VLSI SoC EDA openLANE with Skywater 130 PDK | 3:33 | Gary Huang
+_AXknRBk4QI | OpenLane using Codespaces : RTL-to-GDSII flow. - Part-1 | 53:13 | VerilogHDL
+Dc8Xp-T8P24 | OpenLane: From RTL to Silicon with the Ultimate Open-Source Chip-Design Flow | 4:37 | Ahmad Hayat
+IVrsdSxaIzM | OpenLane Tutorial | 44:38 | William's Tech Tips
+nBz9oFpbTv4 | How to install OPENLANE (RTL to GDS II) open source free VLSI tool | 25:34 | PRACTICAL VLSI

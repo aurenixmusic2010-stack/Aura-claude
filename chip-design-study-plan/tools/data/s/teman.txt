@@ -1,0 +1,6 @@
+PLZU5hLL_713x0_AV_rVbay0pWmED7992G | Digital VLSI Design (RTL to GDS) | Adi Teman | NA
+PLZU5hLL_713wQgIjRekOueTMJAyaoze3F | Digital VLSI Design - עברית | Adi Teman | NA
+PLZU5hLL_713yF0Lkwjj9O3ttVIuhPV-me | Digital Integrated Circuits (2020-21) | Adi Teman | NA
+PLZU5hLL_713zf_i38C7uLu5pUz5wTjKul | RTL2GDS Demos | Adi Teman | NA
+PLZU5hLL_713xp5sDexQMVdOM86l_wP5w8 | Full Chip DRC/LVS | Adi Teman | NA
+PLZU5hLL_713ygweO3b_9KiZUJuEI7I5yK | SoC 101 - or "Everything you wanted to know about a computer but were afraid to ask" | Adi Teman | NA

@@ -1,0 +1,6 @@
+PLuYB6t6povcLgoHWLJgk-VeMQ0Rscjw03 | Universal Verification Methodology basics | ASIC Lab | NA
+PLWPf2kTT1_Z20pIAfQJ2gyNXLCLM1kUPB | Siemens | UVM Basics | Verification Academy | ᴀꜱʜᴇᴇꜱʜ ᴍɪꜱʜʀᴀ | NA
+PLBIILfL2t1lnvzw7vF0arlvu36Wj4--D7 | Easier UVM Video Tutorial | Doulos Training | NA
+PLqPfWwayuBvPb3keSEbSqTmkdowC-OL6M | UVM FULL COURSE B2 | ALL ABOUT VLSI | NA
+PLRVX-sNCMS64 | UVM Tutorial Full Course | SystemVerilog UVM for Beginners to Advanced | The Verification Engineer | NA
+PLMlIDhv1FUAVk7MBlS2jBBhzo-VZnJapu | GrowDV's UVM Full course | VerifSudha | NA

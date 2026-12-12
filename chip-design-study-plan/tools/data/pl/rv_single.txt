@@ -1,0 +1,10 @@
+01 | BVvDHhG0RoA | Lecture 1: ALU Designing I in Verilog | 47:49 | NA
+02 | s7uy9htD7Fw | Lecture 2: ALU Designing II in Verilog | 30:52 | NA
+03 | Tu8EQcCA1fM | Lecture 3: RISC-V Assembly to Machine Code I | 39:12 | NA
+04 | piKJqsG1_QI | Lecture 4: RISC-V Assembly to Machine Code II | 36:38 | NA
+05 | -EyYpfeF2aA | Lecture 5: RISC-V Control Unit | 47:59 | NA
+06 | hZdYaqByXVk | Lecture 6: Designing RISC-V Microarchitecture I | 50:05 | NA
+07 | 8nkauwpqXBw | Lecture 7: Designing RISC-V Microarchitecture II | 1:18:22 | NA
+08 | ne_PDhOuQyI | Lecture 8: Designing RISC-V Microarchitecture III | 24:16 | NA
+09 | IhYJW3R2xQU | Lecture 9: Designing RISC-V Microarchitecture IV | 15:44 | NA
+10 | utd2ckFF1E8 | Lecture 10: Initializing Memory through Hex file. | 5:16 | NA

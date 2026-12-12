@@ -1,0 +1,6 @@
+Tn5wCOhzfvs | Formal Verification Adoption Made Easy - DVWorld Club | 12:32 | YosysHQ
+9e7F1XhjhKw | Very Basic Introduction to Formal Verification | 47:11 | Robert Baruch
+l1k0JMdpkjw | A SymbiYosys Formal Verification Node for CHIA | 11:16 | UC Berkeley Architecture Research
+ZAW6E5K4BcM | Formal verification in SimCrux: SymbiYosys & EQY results you can read (Verilog, SystemVerilog, RTL) | 9:34 | Ferrite EDACrux
+3pQQKdO8rGM | FIFO Formal Verification Demystified: A Complete Code Breakdown | 18:52 | Formal Intelligence
+s7lcGLq6RSk | SPLASH '21: Formal Verification of High-Level Synthesis | 5:01 | Yann Herklotz

@@ -1,0 +1,6 @@
+ysCU6wi_Uvc | SystemVerilog Tutorial in 5 Minutes - 17 Assertion and Property | 4:53 | Open Logic
+9SxAZWWVeJc | Learn SystemVerilog Assertions (SVA) from Scratch — Complete Course | 3:19:33 | vlsideepdive
+QEW4DFs-hj4 | Formal Verification 3: SystemVerilog Assertions | 52:16 | VLSI From Zero
+8REmnZzZ3vY | System Verilog Assertions (SVA): From Fundamentals to Advanced RTL Verification | Question 36-45 | 16:35 | Nation Innovation
+GsZO6WUCzJY | Introduction to SystemVerilog Assertions (SVA) | Learn Assertions from Scratch | 18:55 | ALL ABOUT VLSI
+8GIPJCUGox4 | SystemVerilog Assertions (SVA) & Functional Coverage — Part 1 | Deep Dive | 17:25 | vlsideepdive

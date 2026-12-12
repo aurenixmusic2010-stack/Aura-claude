@@ -1,0 +1,42 @@
+01 | NCrlyaXMAn8 | Introduction | 28:01 | Hardware Modeling Using Verilog
+02 | NdWTDZ7dg-8 | Design Representation | 31:08 | Hardware Modeling Using Verilog
+03 | 9uw25PU5B3k | Getting Started with Verilog | 37:40 | Hardware Modeling Using Verilog
+04 | hENRfpN80SM | VLSI Design Styles (Part 1) | 22:56 | Hardware Modeling Using Verilog
+05 | 6r4ja44Bq1k | VLSI Design Styles (Part 2) | 28:43 | Hardware Modeling Using Verilog
+06 | s3Dk4CEfNg4 | VERILOG LANGUAGE FEATURES (PART 1) | 31:28 | Hardware Modeling Using Verilog
+07 | MbWXdein3fc | VERILOG LANGUAGE FEATURES (PART 2) | 33:33 | Hardware Modeling Using Verilog
+08 | GO93GwUWtkE | VERILOG LANGUAGE FEATURES (PART 3) | 27:32 | Hardware Modeling Using Verilog
+09 | 6XAdgJ3-M-Q | VERILOG OPERATORS | 38:16 | Hardware Modeling Using Verilog
+10 | uLqIHN-0Kao | VERILOG MODELING EXAMPLES | 30:42 | Hardware Modeling Using Verilog
+11 | cCV_RfR0i_4 | VERILOG MODELING EXAMPLES (Contd) | 36:05 | Hardware Modeling Using Verilog
+12 | VVSY6BjOlV8 | VERILOG DESCRIPTION STYLES | 29:41 | Hardware Modeling Using Verilog
+13 | Wj-ZmfLe3Ak | PROCEDURAL ASSIGNMENT | 30:12 | Hardware Modeling Using Verilog
+14 | ttdKhJ9Q1UY | PROCEDURAL ASSIGNMENT (Contd.) | 31:44 | Hardware Modeling Using Verilog
+15 | J2voLwjX01M | PROCEDURAL ASSIGNMENT (EXAMPLES) | 37:36 | Hardware Modeling Using Verilog
+16 | QUwRRafjVvc | BLOCKING / NON-BLOCKING ASSIGNMENTS (PART 1) | 32:50 | Hardware Modeling Using Verilog
+17 | JMxEZIIsNnM | BLOCKING / NON-BLOCKING ASSIGNMENTS (PART 2) | 27:47 | Hardware Modeling Using Verilog
+18 | hsASVmlqvsg | BLOCKING / NON-BLOCKING ASSIGNMENTS (PART 3) | 28:59 | Hardware Modeling Using Verilog
+19 | kHDPW_VdPZw | BLOCKING / NON-BLOCKING ASSIGNMENTS (PART 4) | 25:04 | Hardware Modeling Using Verilog
+20 | P9Qr1zr_I3o | USER DEFINED PRIMITIVES | 31:43 | Hardware Modeling Using Verilog
+21 | KiXMBH1TSkY | VERILOG TEST BENCH | 28:36 | Hardware Modeling Using Verilog
+22 | F65QSRMFh1o | WRITING VERILOG TEST BENCHES | 33:57 | Hardware Modeling Using Verilog
+23 | Ln7dAZtRnFY | MODELING FINITE STATE MACHINES | 29:52 | Hardware Modeling Using Verilog
+24 | mEm4I5wNm1A | MODELING FINITE STATE MACHINES (Contd.) | 35:17 | Hardware Modeling Using Verilog
+25 | cIDoJtYdDVA | DATAPATH AND CONTROLLER DESIGN (PART 1) | 31:55 | Hardware Modeling Using Verilog
+26 | CAycGYAefVI | DATAPATH AND CONTROLLER DESIGN (PART 2) | 26:46 | Hardware Modeling Using Verilog
+27 | tn55atPlYac | DATAPATH AND CONTROLLER DESIGN (PART 3) | 30:09 | Hardware Modeling Using Verilog
+28 | RBySzoe6i9M | SYNTHESIZABLE VERILOG | 31:25 | Hardware Modeling Using Verilog
+29 | Sle92fymyJE | SOME RECOMMENDED PRACTICES | 33:23 | Hardware Modeling Using Verilog
+30 | yN_1LAKmR0g | MODELING MEMORY | 29:53 | Hardware Modeling Using Verilog
+31 | LhqoIKDao50 | MODELING REGISTER BANKS | 26:47 | Hardware Modeling Using Verilog
+32 | bvLykz59lig | BASIC PIPELINING CONCEPTS | 30:27 | Hardware Modeling Using Verilog
+33 | f0mM0EKw3rk | PIPELINE MODELING (PART 1) | 27:34 | Hardware Modeling Using Verilog
+34 | puW9nRCMPvo | PIPELINE MODELING (PART 2) | 31:01 | Hardware Modeling Using Verilog
+35 | _kDyXCkyCzA | SWITCH LEVEL MODELING (PART 1) | 25:04 | Hardware Modeling Using Verilog
+36 | AzrGjQdWTrI | SWITCH LEVEL MODDELING (PART 2) | 25:56 | Hardware Modeling Using Verilog
+37 | CiTkP_HWi-8 | PIPELINE IMPLEMENTATION OF A PROCESSOR (PART 1) | 26:50 | Hardware Modeling Using Verilog
+38 | erBW3qRXWKY | PIPELINE IMPLEMENTATION OF A PROCESSOR (PART 2) | 28:56 | Hardware Modeling Using Verilog
+39 | aDonbRsdO9s | PIPELINE IMPLEMENTATION OF A PROCESSOR (PART 3) | 31:26 | Hardware Modeling Using Verilog
+40 | NaO-xw6Mlw0 | VERILOG MODELING OF THE PROCESSOR (PART 1) | 30:03 | Hardware Modeling Using Verilog
+41 | StqlEDMZdJs | VERILOG MODELING OF THE PROCESSOR (PART 1) | 35:07 | Hardware Modeling Using Verilog
+42 | ig_6i-bU_0U | mod08lec42 | 10:17 | Hardware Modeling Using Verilog

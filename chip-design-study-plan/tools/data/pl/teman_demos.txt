@@ -1,0 +1,24 @@
+01 | GsjvA9CX33Q | RTL2GDS Demo preface: Project Workspace Overview | 23:39 | Adi Teman
+02 | r6p5mCPh4yc | RTL2GDS Demo Part 1: Logic Simulation with Xcelium | 18:53 | Adi Teman
+03 | HoiBsXhU0ro | RTL2GDS Demo Part 2.1: Synthesis with Genus | 34:45 | Adi Teman
+04 | igx73KGziPc | RTL2GDS Demo Part 2.2: Synthesis with Genus | 31:43 | Adi Teman
+05 | Iz1pTSgo8HY | RTL2GDS Demo Part 3.1: Gate-level Simulation and Power Estimation | 25:02 | Adi Teman
+06 | Su-YhDa_tdo | RTL2GDS Demo Part 3.2: Gate-level Simulation | 21:36 | Adi Teman
+07 | 4n9KQw1Ksgc | RTL2GDS Demo Part 4.1: Place and Route - Getting Started | 17:00 | Adi Teman
+08 | wW9ar0BIvnE | RTL2GDS Demo Part 4.2: Place and Route - Init Design | 11:21 | Adi Teman
+09 | _A6OluEx7u8 | RTL2GDS Demo Part 4.3: Place and Route - Global Nets | 10:47 | Adi Teman
+10 | KdMumR81rFs | RTL2GDS Demo Part 4.4: Place and Route - Specify Floorplan | 16:50 | Adi Teman
+11 | yV2T1GsKjBg | RTL2GDS Demo Part 4.5: Place and Route - Rings and Physical Cells | 20:22 | Adi Teman
+12 | JAUaTeFd7ts | RTL2GDS Demo Part 4.6: Place and Route - Power Grid | 9:05 | Adi Teman
+13 | qFknaiVWkvM | RTL2GDS Demo Part 4.7: Place and Route - Placement | 17:11 | Adi Teman
+14 | 8_syH8kP_1I | RTL2GDS Demo Part 4.8: Place and Route - CTS | 16:44 | Adi Teman
+15 | 0tTigpRzg_g | RTL2GDS Demo Part 4.9: Place and Route - Signoff | 6:59 | Adi Teman
+16 | 4yiowQ3wlfw | RTL2GDS Demo Part 5.1: SoC Demo - SoC Overview | 31:20 | Adi Teman
+17 | PVB4bQ9KmsM | RTL2GDS Demo Part 5.2: SoC Demo - Running Compilation | 12:46 | Adi Teman
+18 | kim_jyCQV94 | RTL2GDS Demo Part 5.3: SoC Demo - SoC Synthesis | 23:43 | Adi Teman
+19 | AVPEOuBbzJo | RTL2GDS Demo Part 5.4: SoC Demo - Moving on to Innovus | 28:38 | Adi Teman
+20 | itJdBmtgqgA | RTL2GDS Demo Part 5.5: SoC Demo - Full Chip Floorplan | 45:36 | Adi Teman
+21 | k0Xs1YA2-aU | RTL2GDS Demo Part 5.6: SoC Demo - SoC Placement | 22:59 | Adi Teman
+22 | bD04HLDlDy0 | RTL2GDS Demo Part 5.7: SoC Demo - CTS | 28:48 | Adi Teman
+23 | G5pmcizbJc4 | RTL2GDS Demo Part 5.8: SoC Demo - Routing and Timing Reports | 29:04 | Adi Teman
+24 | SNCpKRF7jwQ | RTL2GDS Demo Part 5.9: SoC Demo - Post-Route and SignOff | 43:24 | Adi Teman

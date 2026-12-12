@@ -1,0 +1,6 @@
+V1dffu8QOlU | Understanding High Availability and Fault Tolerance | 7:41 | Digital Cloud Training
+UFLL1U1Utss | Quick Bit: Redundancy and Fault Tolerance | 2:45 | UTeach Computer Science
+yXvrTq-7poM | Fault Tolerance and Redundancy - Software Architecture | 3:28 | The Software Mentor
+i0HVrIoYE2Y | Fault Tolerance in Distributed Systems-Part1 | 8:28 | Norman Dias
+QO7-ZTqeHmo | Fault Tolerance | 3:23 | Tech Upskill
+naMXPC8MmVo | 3.1 Fault tolerance | 6:44 | OU Education

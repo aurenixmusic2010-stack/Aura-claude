@@ -1,0 +1,6 @@
+nrzT044qNIc | 4 2 4 MESI and MOESI Protocols | 10:08 | Prof. Dr. Ben H. Juurlink
+r_ZE1XVT8Ao | Cache Coherence Problem & Cache Coherency Protocols | 11:58 | Neso Academy
+RB884RdRgzs | Cache coherence MOESI Protocol | Video 29d | 10:29 | Nanditha Rao
+-p9tfMMu1PE | MESI Cache Coherence Protocol | Vasileios Trigonakis | 9:34 | Wandida, EPFL
+U67d_0gHBtk | MESI Protocol Explained Software Execution | 7:06 | Software Explained
+AAplcLi-2_Q | Maintaining Cache Coherence with MESI | 22:32 | Jacob Schrum

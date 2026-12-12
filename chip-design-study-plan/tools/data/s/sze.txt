@@ -1,0 +1,6 @@
+HTu7RokJsxc | How to Evaluate Efficient Deep Neural Network Approaches | 39:57 | MIT EEMS Group - PI: Vivienne Sze
+brhOo-_7NS4 | Design for Highly Flexible and Energy-Efficient Deep Neural Network Accelerators [Yu-Hsin Chen] | 1:09:09 | MIT EEMS Group - PI: Vivienne Sze
+WbLQqPw_n88 | Efficient Computing for Deep Learning, Robotics, and AI (Vivienne Sze) | MIT Deep Learning Series | 1:18:48 | Lex Fridman
+xRA-ze8QJcY | ICCD 2020 Keynote Prof. Vivienne Sze, MIT.  How to Evaluate Efficient Deep Neural Network Approaches | 42:43 | ICCD 2020 Conference
+geLeDFFl8UQ | Efficient Processing of Deep Neural Network: from Algorithms to Hardware Architectures #NeurIPS2019 | 2:09:07 | DSAI by Dr. Osbert Tay
+U_Gch7jfBHE | MIT's Vivienne Sze Explores How to Efficiently Map DNNs onto Processor Architectures (Preview) | 3:06 | Edge AI and Vision Alliance

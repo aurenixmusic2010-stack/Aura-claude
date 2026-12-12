@@ -1,0 +1,6 @@
+Zylli84PUJg | What is Triconex Triple Modular Redundancy? | Schneider Electric | 4:02 | Schneider Electric
+z56qGQOUADg | TMR (Triple Modular Redundancy) #rtosPlaylist | 4:33 | Anchal Soni lectures 
+qtKu6vDGpTM | ECE506g3 Marley FT TMR Presentation | 16:31 | Kurt Marley
+5MEp-zPtYFM | 2.7  Triple Modular Redundancy TMR Triple Modular | 16:21 | Mohamad Farid Bin Sies
+kuxG1SXmBfk | Testing and Fault Tolerance in Digital Logic: Beginner's Guide | 3:18 | CodeLucky
+wQI26gS-NME | Fault Tolerance for Memory and Storage - Georgia Tech - HPCA: Part 5 | 3:17 | Udacity

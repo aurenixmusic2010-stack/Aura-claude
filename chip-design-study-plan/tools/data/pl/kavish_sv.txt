@@ -1,0 +1,7 @@
+1 | y_hEbgWWuQs | SystemVerilog for Verification - Session 1 (SV & Verification Overview) | 5:48 | NA
+2 | eRx8OCVbq_4 | SystemVerilog for Verification Session 2 - Basic Data Types (Part 1) | 30:39 | NA
+3 | nvrpvXT2B3c | SystemVerilog for Verification Session 3 -  Basic Data Types (Part 2) | 24:01 | NA
+4 | Bts4c-sPOiE | SystemVerilog for Verification Session 4 - Basic Data Types (Part 3) | 40:46 | NA
+5 | omkaX-0hoYA | SystemVerilog for Verification Session 5 - Basic Data Types (Part 4) | 21:02 | NA
+6 | QzvigOkqn30 | SystemVerilog for Verification - Class & OOPs (Part 1) | 20:48 | NA
+7 | G08IvlLxtAY | SystemVerilog for Verification - Class & OOPs (Part 2) | 50:06 | NA

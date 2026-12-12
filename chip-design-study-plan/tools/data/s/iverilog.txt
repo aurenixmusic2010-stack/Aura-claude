@@ -1,0 +1,6 @@
+3Xm6fgKAO94 | Verilog HDL - Installing and Testing Icarus Verilog + GTKWave | 9:49 | Derek Johnston
+x6VZ_iFBLN4 | Verilog Setup for PC and Laptop | VS Code + Icarus Verilog + GTKwave Installation 🔥 | | 9:14 | Silicon Simplified
+5Kync4z5VOw | Icarus verilog + GTKWave  installing and running | Free software for verilog HDL | 6:31 | Karthik Vippala
+vN1wzM0NO4c | Introduction to Verilog HDL using Free Software Icarus, GTKWave, and VS Code | 42:03 | boyfriendnibluefairy
+kiI2uKr1uYQ | Icarus Verilog and GTKWave Installation process | 3:58 | Raghu_Akila
+SzYluleCDEM | Linux Ubuntu Icarus Verilog and gtkwave tutorial. Simulation and waveforms.  Design practices. | 23:46 | EliteTian Recht

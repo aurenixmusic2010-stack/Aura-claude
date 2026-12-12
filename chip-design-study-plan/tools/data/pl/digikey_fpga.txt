@@ -1,0 +1,12 @@
+01 | lLg1AgA2Xoo | Introduction to FPGA Part 1 - What is an FPGA? | Digi-Key Electronics | 15:21 | NA
+02 | gtkQ84Euyww | Introduction to FPGA Part 2 - Getting Started with Yosys, IceStorm, and Apio | Digi-Key Electronics | 18:51 | NA
+03 | A4VfBoP4Hdk | Introduction to FPGA Part 3 - Getting Started with Verilog | Digi-Key Electronics | 20:44 | NA
+04 | LwQsyeuf9Sk | Introduction to FPGA Part 4 - Clocks and Procedural Assignments | Digi-Key Electronics | 18:09 | NA
+05 | pK6XN7sFosI | Introduction to FPGA Part 5 - Finite State Machines | Digi-Key Electronics | 24:24 | NA
+06 | 0BKyiY8R5NU | Introduction to FPGA Part 6 - Verilog Modules and Parameters | Digi-Key Electronics | 16:35 | NA
+07 | ykBi2H2NGyA | Introduction to FPGA Part 7 - Verilog Testbenches and Simulation | Digi-Key Electronics | 27:03 | NA
+08 | CJVMFjonx_s | Introduction to FPGA Part 8 - Memory and Block RAM | Digi-Key Electronics | 27:33 | NA
+09 | gmaSjyUij9E | Introduction to FPGA Part 9 - Phase-Locked Loop (PLL) and Glitches | Digi-Key Electronics | 23:29 | NA
+10 | dXU1py-Od1g | Introduction to FPGA Part 10 - Metastability and Clock Domain Crossing | Digi-Key Electronics | 13:26 | NA
+11 | gJno9TloDj8 | Introduction to FPGA Part 11 - RISC-V Softcore Processor | Digi-Key Electronics | 23:06 | NA
+12 | DtAwbKqLA5Y | Introduction to FPGA Part 12 - RISC-V Custom Peripheral | Digi-Key Electronics | 23:46 | NA

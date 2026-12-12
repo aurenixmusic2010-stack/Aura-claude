@@ -1,0 +1,6 @@
+aV0bTDKXBP8 | Google's TPU clusters explained | Lex Fridman Podcast | 6:54 | Lex Clips
+MucuOtJtqnM | How Google Makes Custom Cloud Chips That Power Apple AI And Gemini | 13:13 | CNBC
+tMYC0ykA82A | TPUs Are BETTER. But Why No One Uses Them? | 3:12 | Hefty LLM
+osurjQmKrys | TPU V4 and Trends in Accelerator Hardware - Mike Hutton | 45:46 | Spatial ML Seminar Series
+03lKDcxcIlA | How TPUs Really Work: Systolic Arrays, Cores & XLA Explained | Module 3.1 | 6:39 | KryptoMindz Technologies
+QB8vldjK5Ws | More Compute Won’t Make AI Faster. Google Just Showed Why (TPU 8) | 12:21 | Cloud Codes

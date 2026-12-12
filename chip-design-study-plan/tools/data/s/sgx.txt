@@ -1,0 +1,6 @@
+oES6hRhLJRM | Introduction to SGX (Software Guard Extensions) and SGX Virtualization - Jun Nakajima, Intel | 17:43 | The Xen Project
+MREwcSo0uz4 | Trusted Execution Environments: A Technical Overview of Intel SGX, Arm TrustZone, and RISC-V PMP | 29:48 | The Linux Foundation
+LryAddtzx5o | #35 SGX | Part 1 | Information Security 5 Secure Systems Engineering | 24:30 | NPTEL-NOC IITM
+nkC_nKmkoTg | CSCI 4996-5996|NMSU|SP'26|W4D2|Intel SGX Explained-6 | 1:05:12 | NUM Lectures
+1CfKT80TFfc | Secure Enclaves Explained: Protecting Data in Use | 6:53 | GalahTech
+0ZVFy4Qsryc | SGX Secure Enclaves in Practice: Security and Crypto Review | 48:11 | Black Hat

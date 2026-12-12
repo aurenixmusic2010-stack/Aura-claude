@@ -1,0 +1,10 @@
+01 | 9_l6vWEZ5uE | Lecture 1: Overview of Pipelining | 13:11 | NA
+02 | R8pUMkAa3GA | Lecture 2: Design & Implementation of Fetch Cycle | 43:44 | NA
+03 | ql06tzanbDg | Lecture 3: Design & Implementation of Decode Cycle | 29:56 | NA
+04 | OFUEyZLPjI0 | Lecture 4: Design & Implementation of Execute Cycle | 27:02 | NA
+05 | 9RIe8u_sUtc | Lecture 5: Design & Implementation of Memory Cycle | 18:38 | NA
+06 | Kd4eQoTTLjM | Lecture 6: Design & Implementation of Writeback Cycle | 8:22 | NA
+07 | cq_rfDTSR7g | Lecture 7: Designing & Implementation of RISC-V Pipeline Architecture | 47:24 | NA
+08 | RxABRJBLE9M | Lecture 8: Overview of Hazards in RISC-V Pipeline Architecture | 20:59 | NA
+09 | 79sveBM0OsU | Lecture 9: Designing & Implementation of Hazard Unit | 14:40 | NA
+10 | GICmKgT1TUE | Lecture 10: Designing & Implementation of RISC-V Pipeline Top Architecture II | 22:34 | NA

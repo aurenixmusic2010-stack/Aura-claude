@@ -1,0 +1,6 @@
+PLF4DeZAfqGSar69xWgw5TpFuszBd1FSJJ | SystemVerilog for verification Tutorial | Kavish Shah | NA
+PLYdInKVfi0KZ1HMVNNcxvvWhYJMmLAq_g | SystemVerilog Classes | Cadence Design Systems | NA
+PLRX7Xm8POVgcMVthJnHtk9Hwtz6Q8ONSt | System Verilog by Explore VLSI - VLSI Design Verification | Explore VLSI | NA
+PL40xmtPvboRs6Ng_1Q_V-1MdJH50A6Ulz | SystemVerilog in 5 Minutes Series | Open Logic | NA
+PLNDjWPt-PLhM | Learn System Verilog from Scratch | Full Course for VLSI & Verification Engineers | Logic Verify | NA
+PLqPfWwayuBvMwUjNHfyaX6CTK2KbeL2ga | SYSTEM VERILOG FULL COURSE BATCH 2 | ALL ABOUT VLSI | NA

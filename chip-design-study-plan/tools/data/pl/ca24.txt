@@ -1,0 +1,39 @@
+01 | ziMRjDlLEwo | Computer Architecture - Lecture 1: Introduction and Basics (Fall 2024) | 2:43:49 | NA
+02 | mEt-hhLHBG4 | Computer Architecture - Lecture 2: Memory Systems and Course Logistics (Fall 2024) | 2:34:02 | NA
+03 | M8xBlSGpzVc | Computer Architecture - Lecture 3: Memory-Centric Computing (Fall 2024) | 2:45:25 | NA
+04 | 1FzXPkBTMW4 | Computer Architecture - Lecture 4: Memory Centric Computing II and Memory Robustness (Fall 2024) | 2:50:54 | NA
+05 | jzzeaZi0muE | Computer Architecture - Lecture 5: Memory Robustness II (Fall 2024) | 2:46:53 | NA
+06 | _mbfYG_pLqU | Computer Architecture - Lecture 6: Cutting-Edge Research on Memory Systems (Fall 2024) | 2:45:41 | NA
+07 | 7k2w7EZdS7E | Computer Architecture - Lecture 7: RowHammer Retrospective & Data Retention in Memory (Fall 2024) | 2:42:46 | NA
+08 | HAatWu4pZAc | Computer Architecture - Lecture 8: Data Retention in Memory II & Memory Latency (Fall 2024) | 2:46:44 | NA
+09 | ywsJm7nh6lI | Computer Architecture - Lecture 9: Memory Latency II  (Fall 2024) | 2:44:40 | NA
+10 | vETvhqU_VMY | Computer Architecture - Lecture 10: Memory Controllers (Fall 2024) | 2:30:54 | NA
+11 | 4Fzn_nbxGnE | Computer Architecture - Lecture 11: Memory Controllers: Service Quality and Performance (Fall 2024) | 2:47:01 | NA
+12 | HeBucbIi4kw | Computer Architecture - Lecture 12: Memory-Centric Computing III (Fall 2024) | 3:04:42 | NA
+13 | LLDqUpXM4KE | Computer Architecture - Lecture 13: Memory Controllers and Emerging Memory Technologies (Fall 2024) | 2:36:01 | NA
+14 | X4bXNW42ez0 | Computer Architecture - Lecture 14: Genome Analysis (Fall 2024) | 2:29:36 | NA
+15 | BSVz4vbxucY | Computer Architecture - Lecture 15: Flash Memory and Solid-State Drives (Fall 2024) | 2:47:41 | NA
+16 | c6ZlPFPZMBE | Computer Architecture - Lecture 16: Flash Memory and Solid-State Drives II (Fall 2024) | 2:46:50 | NA
+17 | oh8JhsCKxXk | Computer Architecture - Lecture 17: Prefetching and Prefetcher Design (Fall 2024) | 2:41:16 | NA
+18 | Dhxe4JKFMfY | Computer Architecture - Lecture 18: Prefetching & Prefetcher Design II and Simulation (Fall 2024) | 2:41:46 | NA
+19 | pPh5T3ZR6_k | Computer Architecture - Lecture 19: Parallelism, Heterogeneity and Bottleneck Acceleration | 2:43:53 | NA
+20 | W103KdeX8kg | Computer Architecture - Lecture 20: Bottleneck Acceleration II & Multiprocessors (Fall 2024) | 2:43:46 | NA
+21 | IjHmVoTcJs4 | Computer Architecture - Lecture 21: Memory Ordering and Cache Coherence (Fall 2024) | 2:42:18 | NA
+22 | fTHwFe0yjTg | Computer Architecture - Lecture 22: Interconnects (Fall 2024) | 2:47:04 | NA
+23 | 16LoY0nPGLk | Computer Architecture - Lecture 23: On-Chip Networks (Fall 2024) | 2:42:01 | NA
+24 | c6FldbyQvoQ | Computer Architecture - Lecture 24: Simulation (Fall 2024) | 2:48:33 | NA
+25 | wfRC74MKMHw | Computer Architecture - D1: Discussion Session I (Fall 2024) | 3:30:28 | NA
+26 | dx1xkbb5QDc | Computer Architecture - Lecture 25: Cutting-Edge Research in Computer Architecture I (Fall 2024) | 2:49:30 | NA
+27 | tFEGUzEnRwI | Computer Architecture - Lecture 26: Cutting-Edge Research in Computer Architecture II (Fall 2024) | 3:13:44 | NA
+28 | 1mAN3iD8iac | Computer Architecture - Lecture 27: Cutting-Edge Research in Computer Architecture III (Fall 2024) | 2:48:53 | NA
+29 | sZyupx9u3bs | Computer Architecture - D2: Discussion Session II (Fall 2024) | 2:40:21 | NA
+30 | vAAJKZG8vB4 | Computer Architecture - D3: Discussion Session III (Fall 2024) | 1:38:53 | NA
+31 | 5TtXOOfWGdY | Computer Architecture - D4: Discussion Session IV (Fall 2024) | 3:33:45 | NA
+32 | aFeJv9tQ3-4 | Computer Architecture - D5: Discussion Session V (Fall 2024) | 2:20:21 | NA
+33 | RPkzCoehKrU | Computer Architecture - Lecture 28: VLIW Architectures (Fall 2024) | 52:55 | NA
+34 | waqM1JM9GU0 | Computer Architecture - Lecture 29: Systolic Array Architectures (Fall 2024) | 42:43 | NA
+35 | 8B-Pqa2_LP0 | Computer Architecture - Lecture 30: SIMD and GPU Architectures (Fall 2024) | 3:14:47 | NA
+36 | MmeRl5RZQSQ | Computer Architecture - Lecture 31: GPU Programming (Fall 2024) | 2:32:37 | NA
+37 | m0pQ075Brn4 | Computer Architecture - Lecture 32: Virtual Memory (Fall 2024) | 2:13:02 | NA
+38 | slzGz5qTwM4 | Computer Architecture - Lecture 33: Cache Design and Management (Fall 2024) | 2:26:20 | NA
+39 | w_1fa_cPQ8g | Computer Architecture - Lecture 34: Speculation (Fall 2024) | 3:25:49 | NA

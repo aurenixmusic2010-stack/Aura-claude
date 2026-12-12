@@ -1,0 +1,6 @@
+-p9tfMMu1PE | MESI Cache Coherence Protocol | Vasileios Trigonakis | 9:34 | Wandida, EPFL
+U67d_0gHBtk | MESI Protocol Explained Software Execution | 7:06 | Software Explained
+r_ZE1XVT8Ao | Cache Coherence Problem & Cache Coherency Protocols | 11:58 | Neso Academy
+gAUVAel-2Fg | MSI Coherence - Georgia Tech - HPCA: Part 5 | 8:44 | Udacity
+ISaYWm8T8n4 | 21.2.5 Cache Coherence | 9:31 | MIT OpenCourseWare
+nrzT044qNIc | 4 2 4 MESI and MOESI Protocols | 10:08 | Prof. Dr. Ben H. Juurlink

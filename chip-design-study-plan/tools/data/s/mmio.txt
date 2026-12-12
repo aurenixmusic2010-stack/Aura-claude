@@ -1,0 +1,6 @@
+bY6NQb10AaI | Memory Mapped IO vs Port Mapped IO (Animation) | 6:22 | BitLemon
+iDzdyRCdqnA | Memory Mapped IO vs IO Mapped IO in 8085 Microprocessor: Key Differences Explained | 9:14 | Engineering Funda
+tadUeiNe5-g | How CPUs Interact with So Many Different Devices | 23:28 | Core Dumped
+u5kBwDZjfr4 | Memory Mapped IO | IO Mapped IO | Memory mapped | IO mapped  | 9:37 | Embedded System Creations
+n7jeqMjxlfc | Port Mapped IO vs Memory Mapped IO | 2:14 | EmbeddedShiksha
+JIwutDnu3vM | Memory Mapped IO vs IO Mapped IO in 8086 Microprocessor: A Comparative Guide | 8:28 | Engineering Funda

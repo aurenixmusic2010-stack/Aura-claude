@@ -1,0 +1,6 @@
+80dX3rs0v74 | 02: Y-Diagramm, Dark Silicon and Dennard Scaling, Programmiersprache C | 1:27:19 | KIT Lehre und Wissen
+XLwz0vw1JC8 | What Actually Happens When a Processor Hits Its Thermal Limit | 3:50 | Future Systems Explained
+hVG3OdCTeYc | L36x-Thermal Aspects of Computing | 40:44 | Asif Khan
+vuvckBQ1bME | How To Make A CPU | 1:40 | RobertElderSoftware
+wRqw3HtZKKQ | Thermal Safe Power (TSP): Efficient Power Budgeting for Heterogeneous Manicure...0117 Chinese | 4:36 | IEEEComputerSociety
+oZ2K7OGD_jQ | HC22-S2: SoCs | 1:53:55 | hotchipsvideos

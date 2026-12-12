@@ -1,0 +1,6 @@
+PL5AmAh9QoSK7Fwk9vOJu-3VqBng_HjGFc | RISC-V Single Cycle Core in Verilog | RISC-V: From Transistors to AI | NA
+PLqwDtnvV0VNxNxENGOs8MmWjzvH1ICSPD | RISC-V Single Cycle in Verilog using ModelSim | SemiEdge | NA
+PLqPfWwayuBvN1JkJFR9G1nQGXsNdi5aZ- | RISC V FULL COURSE | ALL ABOUT VLSI | NA
+PL0-xus8sJBCSOD1WDsne0j958cmttsQil | RISCV CPU Design in System Verilog | Chip Design with Rashid | NA
+PL5AmAh9QoSK4fNTAQf2g-1s6FvQ8edoWd | RISC-V Pipeline Core in Verilog | RISC-V: From Transistors to AI | NA
+PL6kkmRk9W2twvvziFK43TkRrFB3blmA6X | Processor Design | Chaitanya Tejaswi | NA

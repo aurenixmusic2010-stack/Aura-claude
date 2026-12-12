@@ -1,0 +1,8 @@
+1 | U18k9TDP5uw | SystemVerilog Classes 1: Basics | 8:46 | NA
+2 | f2y9ioY7dDQ | SystemVerilog Classes 2: Static Members | 5:26 | NA
+3 | uXNpcXVTELQ | SystemVerilog Classes 3: Aggregate Classes | 5:28 | NA
+4 | h_nXBnHTR4Q | SystemVerilog Classes 4: Inheritance | 7:16 | NA
+5 | KWCOxI0mL80 | SystemVerilog Classes 5: Polymorphism | 8:21 | NA
+6 | FeyF___rXb4 | SystemVerilog Classes 6: Virtual Methods and Classes | 7:14 | NA
+7 | Sth7Jays94g | SystemVerilog Classes 7: Class Randomization | 7:39 | NA
+8 | fBApIYoyx7E | SystemVerilog Classes 8: Constraints | 8:56 | NA

@@ -1,0 +1,6 @@
+bs0xswK0eZk | Meltdown & Spectre vulnerabilities - Simply Explained | 6:40 | Simply Explained
+mgAN4w7LH2o | Spectre and Meltdown attacks explained understandably | 16:19 | Ymir Vigfusson
+q3-xCvzBjGs | Spectre attack explained like you're five | 3:42 | Jad Joubran
+zOvBHxMjNls | Spectre Attacks Exploiting Speculative Execution | 21:11 | IEEE Symposium on Security and Privacy
+e9LWyKTsBJI | Meltdown and Spectre Explained: How CPUs Leaked Your Secrets | 4:04 | TechCraftZone
+tJRIOfavSOA | Analyzing the Performance Effects of Meltdown + Spectre on Apache Spark (Chris Stevens) | 33:04 | Databricks

@@ -1,0 +1,43 @@
+01 | _E2PS9jxkrA | SoC 101 - Lecture 1a: Introduction and Motivation | 3:11 | NA
+02 | Fs76s10vaus | SoC 101 - Lecture 1b: MPU, MCU, and SoC | 12:55 | NA
+03 | 4ZLFl9os45I | SoC 101 - Lecture 1c: What is an Embedded System? | 15:58 | NA
+04 | aQFh1bBjWWM | SoC 101 - Lecture 1d: Components of Embedded Systems | 11:38 | NA
+05 | Ztju3z84K5I | SoC 101 - Lecture 2a: The Microprocessor | 27:20 | NA
+06 | OsPY_gbwUDQ | SoC 101 - Lecture 2b: The Instruction Set Architecture (ISA) | 21:02 | NA
+07 | gHJsJsIoBW8 | SoC 101 - Lecture 2c: Calling a Procedure | 7:23 | NA
+08 | 4GpwBCiPa4s | SoC 101 - Lecture 2d: Running a Program (CALL) | 9:12 | NA
+09 | TjRKAUBYIPM | SoC 101 - Lecture 2e: Measuring Performance | 13:53 | NA
+10 | ipf79bGUHd8 | SoC 101 - Lecture 3a: From C to Assembly | 11:13 | NA
+11 | VCDjsR23srU | SoC 101 - Lecture 3b: Basic CPU Operations | 17:28 | NA
+12 | pcBPcaxIpF8 | SoC 101 - Lecture 3c: Variables and Memory Access | 25:50 | NA
+13 | UWLCkNDfs38 | SoC 101 - Lecture 3d: Control Flow | 8:59 | NA
+14 | ligsoJnZUG8 | SoC 101 - Lecture 3e: Procedure Calls | 20:40 | NA
+15 | 9jjJWkXYH1I | SoC 101 - Lecture 3f: RISC-V Features and Extensions | 30:06 | NA
+16 | 0puUqvmROB0 | SoC 101 - Lecture 3g: The Build Process (CALL) | 20:01 | NA
+17 | fNs4I78YLng | SoC 101 - Lecture 4a: On-Chip Interconnect | 8:20 | NA
+18 | 24MRbfxmyvw | SoC 101 - Lecture 4b: Connecting with Peripherals | 18:54 | NA
+19 | EZrl33ZeOKI | SoC 101 - Lecture 4c: Simple Bus Operation | 15:06 | NA
+20 | Njvk_YuqIiE | SoC 101 - Lecture 4d: Higher Performance Buses | 21:28 | NA
+21 | dKc0DwbAXjI | SoC 101 - Lecture 5a: Communicating with Peripherals (or "How to build a router") | 16:23 | NA
+22 | GHFrt55Q7Ls | SoC 101 - Lecture 5b: Offloading the CPU | 9:32 | NA
+23 | 8c-YmCHkG0Y | SoC 101 - Lecture 5c: Dealing with Faster Interfaces | 10:06 | NA
+24 | ltM8HL_DSnI | SoC 101 - Lecture 5d: More Offloading | 12:23 | NA
+25 | CBTmPL7CPb0 | SoC 101 - Lecture 5e: Memory | 11:11 | NA
+26 | 8n-O6Z8LIVk | SoC 101 - Lecture 5f: Finishing our Design | 9:22 | NA
+27 | prUi92IAcYk | SoC 101 - Lecture 6a: The Memory Hierarchy | 15:16 | NA
+28 | XxWOLlCLxYU | SoC 101 - Lecture 6b: Cache Organization | 20:54 | NA
+29 | VJNimZEIvhw | SoC 101 - Lecture 6c: Tradeoffs in Cache Design | 24:47 | NA
+30 | O6jWTqIcTwA | SoC 101 - Lecture 6d: Virtual Memory | 23:48 | NA
+31 | YSVNZIO885g | SoC 101 - Lecture 6e: Practical Paging | 11:34 | NA
+32 | keuMzKPMKg8 | SoC 101 - Lecture 6f: The Translation Lookaside Buffer (TLB) | 20:37 | NA
+33 | StIIdWi9ce0 | SoC 101 - Lecture 7a: Operating Systems | 18:24 | NA
+34 | -_53ReXJDWI | SoC 101 - Lecture 7b: The Kernel | 11:21 | NA
+35 | hP_s07YZK8s | SoC 101 - Lecture 7c: Interrupt Handling | 14:35 | NA
+36 | 44k_CdIougs | SoC 101 - Lecture 7d: Scheduling (Processes and Threads) | 20:56 | NA
+37 | r5pEHkfNGco | SoC 101 - Lecture 7e: Synchronization and Protection | 35:21 | NA
+38 | J656zMtJ6e4 | SoC 101 - Lecture 7f: Real-Time Operating Systems (RTOS) | 17:02 | NA
+39 | GwlwBrEQnCI | SoC 101 - Lecture 8a: Ramp Up and Debug (Post-Silicon) | 4:58 | NA
+40 | GAQy1yfh5Uo | SoC 101 - Lecture 8b: The Boot Sequence | 13:33 | NA
+41 | UjeG9GUFIzw | SoC 101 - Lecture 8c: Bonding Debug | 7:24 | NA
+42 | aM4Iley-6Wc | SoC 101 - Lecture 8d: Overcoming Hold Violations | 11:08 | NA
+43 | 2X4RYBfm-KE | SoC 101 - Lecture 8e: Circuit Editing FIB | 9:36 | NA

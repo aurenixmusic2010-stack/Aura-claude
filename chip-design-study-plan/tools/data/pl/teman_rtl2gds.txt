@@ -1,0 +1,73 @@
+01 | GIPhBfenqMc | DVD - Lecture 1a: Introduction | 10:03 | NA
+02 | 4SsMrvnZN_c | DVD - Lecture 1b:  Building a Chip | 13:51 | NA
+03 | cL7Ag6Mvjr8 | DVD - Lecture 1c: Design Automation | 5:43 | NA
+04 | uBGgaTDBv4E | DVD - Lecture 1d: The Chip Design Flow | 18:01 | NA
+05 | reZ-KjiDNlw | DVD - Kahoot for Lecture 1: Introduction | 16:37 | NA
+06 | VjMxf2o8my0 | DVD - Lecture 2a: Verilog | 6:10 | NA
+07 | hgzuxRc7n6M | DVD - Lecture 2b: Verilog Syntax | 29:29 | NA
+08 | nI8tFPhe0uk | DVD - Lecture 2c: Simple Verilog Examples | 14:41 | NA
+09 | cufH5IEM98g | DVD - Lecture 2d: Verilog FSM Implementation | 21:07 | NA
+10 | b9BowTQX3Es | DVD - Lecture 2e: Coding Style for RTL - part 1 | 10:57 | NA
+11 | BIqLk23hE90 | How to write Synthesizeable RTL | 34:52 | NA
+12 | AEVnPWM1ipg | DVD - Kahoot for Lecture 2: Verilog HDL | 29:46 | NA
+13 | 9qBno2XhZnM | DVD - Lecture 3a: Logic Synthesis - Part 1 | 13:10 | NA
+14 | eNz6v2ir3Sk | DVD - Lecture 3b: HDL Compilation | 2:45 | NA
+15 | akD4lC0deMk | DVD - Lecture 3c: Library Definition | 31:52 | NA
+16 | vVqPg8CddUQ | DVD - Lecture 3d: LEF | 12:04 | NA
+17 | -NgWsQJCGls | DVD - Lecture 3e: Liberty (.lib) | 14:21 | NA
+18 | dLwycksjziE | DVD - Lecture 3f: Contents of Standard Cell Libraries | 4:00 | NA
+19 | U16oYwMw0iM | DVD - Kahoot for Lecture 3: Logic Synthesis Part 1 | 18:35 | NA
+20 | yJ5CaAk7Nq8 | DVD - Lecture 4a: Logic Synthesis - Part 2 | 17:35 | NA
+21 | m9X0kIh9LuE | DVD - Lecture 4b: BDDs and Boolean Minimization | 15:30 | NA
+22 | cLHpMexIeCM | DVD - Lecture 4c: Constraint Definition | 2:09 | NA
+23 | y5HPuV1ax3U | DVD - Lecture 4d: Technology Mapping | 21:29 | NA
+24 | 3jGsUCQUQHg | DVD - Lecture 4e: Verilog for Synthesis - revisited | 16:33 | NA
+25 | XhQqD9cKDkI | DVD - Lecture 4f: Timing Optimization | 8:51 | NA
+26 | _lu87Q-xFbw | DVD - Kahoot for Lecture 4: Logic Synthesis Part 2 | 24:14 | NA
+27 | KuBKnGT337o | DVD - Lecture 5a: Timing Analysis | 11:00 | NA
+28 | XRab0mCGBdw | DVD - Lecture 5b: Timing Constraints | 14:39 | NA
+29 | c3aQmRZYePY | DVD - Lecture 5c: Static Timing Analysis (STA) | 18:18 | NA
+30 | VUy9mKShteM | DVD - Lecture 5d: STA Example | 12:50 | NA
+31 | ig9s0fGMr1k | DVD - Lecture 5e: Design Constraints (SDC) | 9:20 | NA
+32 | v4ad5e9wQ44 | DVD - Lecture 5f: SDC Continued | 22:59 | NA
+33 | iuKyVUEv4kQ | DVD - Lecture 5g: Timing Reports | 18:51 | NA
+34 | zy5crzoN2ro | DVD - Lecture 5h: Multi-Mode Multi-Corner (MMMC) | 15:50 | NA
+35 | 0ybBjLuRgjw | DVD - Kahoot for Lecture 5: Timing Analysis | 41:26 | NA
+36 | fbShoB08GlY | DVD - Lecture 6a: Moving to the Physical Domain | 6:58 | NA
+37 | 5R4eEOT9rRk | DVD - Lecture 6b: Multiple Voltage Domains | 7:17 | NA
+38 | 1DuKHpgX4iA | DVD - Lecture 6c: Floorplanning | 22:27 | NA
+39 | y7JtZd-3uOA | DVD - Lecture 6d: Hierarchical Design | 10:00 | NA
+40 | FI3Qvpj8_eY | DVD - Lecture 6e: Power Planning | 19:50 | NA
+41 | TKLzhgwinZE | DVD - Kahoot for Lecture 6: Moving to the Physical Domain | 24:44 | NA
+42 | s6ZvwAAzQMI | DVD - Lecture 7a: Standard Cell Placement | 7:00 | NA
+43 | jqAZ2wCUG_k | DVD - Lecture 7b: Random Placement | 14:35 | NA
+44 | X4q5gwMGjoU | DVD - Lecture 7c: Analytic Placement | 14:51 | NA
+45 | oAZGvrfHTrE | DVD - Lecture 7d: Analytic Placement Example | 14:36 | NA
+46 | 1Y-rQCs3ZNE | DVD - Lecture 7e: Placement in Practice | 12:28 | NA
+47 | C-CDnyRCdRY | DVD - Kahoot for Lecture 7: Placement | 29:16 | NA
+48 | vd9mrab7vyU | DVD - Lecture 8a: Clock Tree Synthesis (CTS) | 19:19 | NA
+49 | 3MhUh4XOUb0 | DVD - Lecture 8b: Clock Distribution | 17:00 | NA
+50 | D6dfxc4LKM4 | DVD - Lecture 8c: Clock Concurrent Optimization (CCOpt) | 9:41 | NA
+51 | hXkPDaP-Abo | DVD - Lecture 8d: Clock Tree Synthesis in EDA Tools | 10:56 | NA
+52 | OyVSTJSH_Zk | DVD - Lecture 8e: Clock Routing and Clock Tree Analysis | 12:24 | NA
+53 | Zg6XfwfSl8o | DVD - Lecture 8f: Clock Generation | 4:48 | NA
+54 | qKja2L6fDpM | DVD - Lecture 8g: Clock Domain Crossing (CDC) | 8:26 | NA
+55 | h2PdaoxZiA0 | DVD - Kahoot for Lecture 8: CTS | 39:23 | NA
+56 | mwFcfLmm6o0 | DVD - Lecture 9a: Routing | 3:10 | NA
+57 | m8_CDRZHnI8 | DVD - Lecture 9b: Maze Routing | 11:38 | NA
+58 | a1auecsxdkI | DVD - Lecture 9c: Maze Routing (continued) | 13:00 | NA
+59 | ieKT0jDUiVY | DVD - Lecture 9d: Routing in Practice | 10:38 | NA
+60 | bx14B4oSGEA | DVD - Lecture 9e: Signal Integrity (SI) and Design for Manufacturing (DFM) | 19:13 | NA
+61 | uz4H5K2_4eY | DVD - Kahoot for Lecture 9: Routing | 29:53 | NA
+62 | ZBljnhAxZkc | DVD - Lecture 10a: Packaging | 17:18 | NA
+63 | iacofpObIKY | DVD - Lecture 10b: I/O Circuits - Digital IOs | 15:45 | NA
+64 | 7t8ohGSxrko | DVD - Lecture 10c: I/O Circuits - Analog IOs, ESD Protection, Pad Configurations | 14:36 | NA
+65 | POaSKErcoeU | DVD - Lecture 10d: System-in-Package (SiP) | 7:24 | NA
+66 | n5d3cn1KNXQ | DVD - Kahoot for Lecture 10: I/O and Packaging | 39:16 | NA
+67 | AMnWr7y2fcQ | DVD - Lecture 11a: Sign-off Timing | 13:04 | NA
+68 | HCSX9qz1qcI | DVD - Lecture 11b: Additional issues in Sign-off Timing | 11:26 | NA
+69 | da9_1-eyJnY | DVD - Lecture 11c: Chip Finishing, including Density Fill and Antenna Fixes | 11:22 | NA
+70 | lISgUxCjcxw | DVD - Lecture 11d: Sign-off Validation, including IR Drop and EM Analysis, LEC, and DRC/LVS/ERC | 18:54 | NA
+71 | PW291AyKJ6I | DVD - Kahoot for Lecture 11: Chip Finishing and Signoff | 32:34 | NA
+72 | o_mhSa5HQCc | Introduction to Tcl: The tool command language - Part 1 | 18:06 | NA
+73 | T_4Bvg6np08 | Introduction to Tcl: The tool command language - Part 2 | 15:04 | NA

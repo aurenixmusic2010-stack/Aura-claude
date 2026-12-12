@@ -1,0 +1,6 @@
+lhhQOcq2IO8 | SystemVerilog Verification -5: Functional Coverage Coding - learn SystemVerilog | 1:21 | Do Quoc Quan
+poY9d2Ke4-s | Functional Coverage in SystemVerilog Made Easy | Complete Beginner to Advanced GuideCoverage | 11:07 | VLSI-PCIE Sessions 
+lAO-LORCgRY | SystemVerilog Functional Coverage Part1 | GrowDV full course | 1:13:52 | VerifSudha
+MC1KF2QHZI4 | Functional Coverage and Covergroups in SystemVerilog | Verification Interview Question | 4:32 | Digital VLSI Interview Prep
+xgg3iVhlmJE | Functional Coverage Explained: Why 100% Can Still Miss the Bug | SystemVerilog Covergroups | 9:34 | Through Iris
+CoLvwUmKMWk | Assertions SVA Explained | Immediate vs Concurrent | Functional Coverage|CodeCoverage | Verification | 1:50 | VLSI_TOPICS

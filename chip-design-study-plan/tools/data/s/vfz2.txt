@@ -1,0 +1,8 @@
+rM7Dezk4XHI | Formal Verification 1: Why formal verification? | 49:05 | VLSI From Zero
+SjFaf0oJFO0 | Formal Verification 2: Inside a formal tool | 50:47 | VLSI From Zero
+QA8jOgI9tEA | Complete Zero to Hero on Low Power Design & Verification with UPF | 4:40:27 | vlsideepdive
+8bmt4UJmJ_k | Digital Logic Design Full Course for Beginners | Zero to Chip Design in One Video | 2:21:44 | vlsideepdive
+QLv2ZsuOeIM | Formal Verification 4: Formal property verification | 54:06 | VLSI From Zero
+04xsjgb2VP8 | Fault Testing & Verification in VLSI Design | 39:14 | Engineering Lectures
+Fj19QyIp1ME | Formal Verification Explained: Model Checking & Program Verification for Beginners | 3:35 | CodeLucky
+kINfn-ZYiLY | An Introduction to Formal Verification Methods for Neural Networks | 17:13 | MATLAB

@@ -1,0 +1,72 @@
+01 | KBTg0ju4rxM | [Part 2] Unit 1.0 - The Road Ahead | 21:38 | MakkuZjAileron
+02 | E28KczysecE | [Part 2] Unit 1.1 - Program Compilation Preview | 12:37 | MakkuZjAileron
+03 | zldqSN7YfY8 | [Part 2] Unit 1.2  - VM Abstraction - The Stack | 15:33 | MakkuZjAileron
+04 | HKpLKqIMf5g | [Part 2] Unit 1.3 - VM Abstraction - Memory Segments | 9:58 | MakkuZjAileron
+05 | Iq9KA6qRqXo | [Part 2] Unit 1.4 - VM Implementation - The Stack | 17:14 | MakkuZjAileron
+06 | GE8X15K7ReI | [Part 2] Unit 1.5 - VM Implementation - Memory Segments | 26:37 | MakkuZjAileron
+07 | I2-AQweprWQ | [Part 2] Unit 1.6 - The VM Emulator | 23:09 | MakkuZjAileron
+08 | LeJsvUUOuOQ | [Part 2] Unit 1.7 - The VM Implementation on the Hack Platform | 8:58 | MakkuZjAileron
+09 | -ah0p72Kbz8 | [Part 2] Unit 1.9 - Project 7 - Building the VM Translator Part 1 | 23:06 | MakkuZjAileron
+10 | j0qDp2iq3LA | [Part 2] Unit 1.10 - Perspective | 17:21 | MakkuZjAileron
+11 | UhC20aAl8IM | [Part 2] Unit 2.1 - Program Control | 9:40 | MakkuZjAileron
+12 | 0fWjbGza6TI | [Part 2] Unit 2.2 - Branching | 9:03 | MakkuZjAileron
+13 | mhTLP4iQqrs | [Part 2] Unit 2.3 - Functions - Abstraction | 22:04 | MakkuZjAileron
+14 | IjWMYSVSi9Q | [Part 2] Unit 2.4 - Function Call and Return - Implementation Preview | 23:45 | MakkuZjAileron
+15 | 5eka-MrsxS0 | [Part 2] Unit 2.5 - Function Call and Return - Runtime Simulation | 16:37 | MakkuZjAileron
+16 | 5gPSmDwdKSU | [Part 2] Unit 2.6 - Function Call and Return - Implementation | 25:08 | MakkuZjAileron
+17 | RcjpvXfeugE | [Part 2] Unit 2.7 - VM Implementation on the Hack Platform | 10:50 | MakkuZjAileron
+18 | P6YcKvpi8CE | [Part 2] Unit 2.8 - VM Translator - Proposed Implementation | 9:51 | MakkuZjAileron
+19 | J9AwAgPME5Q | [Part 2] Unit 2.9 - Project 8 - Building the VM Translator Part 2 | 26:58 | MakkuZjAileron
+20 | HoLgUZyLPEg | [Part 2] Unit 2.10 - Perspective | 12:17 | MakkuZjAileron
+21 | Z-D0swtp64g | [Part 2] Unit 1.8 - The VM Translator - Proposed Implementation | 12:28 | MakkuZjAileron
+22 | YKkG97oqpxw | [Part 2] Unit 3.1 - The Jack Language in a Nutshell | 10:55 | MakkuZjAileron
+23 | 0LYovergElE | [Part 2] Unit 3.2 - Object Based Programming | 20:52 | MakkuZjAileron
+24 | NrWxzQxiFHI | [Part 2] Unit 3.3 - List Processing | 21:48 | MakkuZjAileron
+25 | odFE_1uCKc8 | [Part 2] Unit 3.4 - Jack Language Specification - Syntax | 5:29 | MakkuZjAileron
+26 | ewGTC_V1Qfo | [Part 2] Unit 3.5 - Jack Language Specification - Data Types | 9:00 | MakkuZjAileron
+27 | 1zR4hIrnEUg | [Part 2] Unit 3.6 - Jack Language Specification - Classes | 15:13 | MakkuZjAileron
+28 | ul283ijUjHM | [Part 2] Unit 3.7 - Jack Language Specification - Methods | 18:31 | MakkuZjAileron
+29 | J93KxfdRQzU | [Part 2] Unit 3.8 - Developing Apps Using the Jack Language and OS | 18:43 | MakkuZjAileron
+30 | O35jFp6Oe9I | [Part 2] Unit 3.9 - A Sample Jack App - Square Dance | 24:55 | MakkuZjAileron
+31 | 7Z1QoahPrBg | [Part 2] Unit 3.10 - Graphics Optimization | 21:31 | MakkuZjAileron
+32 | YuNWwK7TRuQ | [Part 2] Unit 3.11 - Perspective | 11:46 | MakkuZjAileron
+33 | S-6pdViiezU | [Part 2] Unit 4.1 - Syntax Analysis | 7:05 | MakkuZjAileron
+34 | 8MVWOBF-7Mg | [Part 2] Unit 4.2 - Lexical Analysis | 9:15 | MakkuZjAileron
+35 | d74ZTSHfK5Y | [Part 2] Unit 4.3 - Grammars | 14:53 | MakkuZjAileron
+36 | OmAUAmEVadI | [Part 2] Unit 4.4 - Parse Trees | 6:53 | MakkuZjAileron
+37 | gHXMXzNhpVc | [Part 2] Unit 4.5 - Parse Logic | 20:08 | MakkuZjAileron
+38 | k_SkdUALb2E | [Part 2] Unit 4.6 - The Jack Grammar | 13:37 | MakkuZjAileron
+39 | 8YBhNJQTtQs | [Part 2] Unit 4.7 - The Jack Analyzer | 10:32 | MakkuZjAileron
+40 | bDOwnb-sb8w | [Part 2] Unit 4.8 - The Jack Analyzer - Proposed Implementation | 20:26 | MakkuZjAileron
+41 | KgzpIIAvPpk | [Part 2] Unit 4.9 - The Jack Analyzer - Project 10 - Building a Syntax Analyzer | 15:41 | MakkuZjAileron
+42 | QM-4Z16Yus4 | [Part 2] Unit 4.10 - Perspective | 12:51 | MakkuZjAileron
+43 | X0NWLeitY80 | [Part 2] Unit 5.1 - Code Generation | 11:32 | MakkuZjAileron
+44 | eU2ZrJQI5vE | [Part 2] Unit 5.2 - Handling Variables | 19:41 | MakkuZjAileron
+45 | s7Vz8YtLZdY | [Part 2] Unit 5.3 - Handling Expressions | 23:12 | MakkuZjAileron
+46 | yO3_wv8dNxY | [Part 2] Unit 5.4 - Handling Flow Control | 15:34 | MakkuZjAileron
+47 | CaHPwqCyHlA | [Part 2] Unit 5.5 - Handling Objects - Low-Level Aspects | 14:03 | MakkuZjAileron
+48 | AefEoEqnZLw | [Part 2] Unit 5.6 - Handling Objects - Construction | 20:20 | MakkuZjAileron
+49 | ICvMffaFRwU | [Part 2] Unit 5.7 - Handling Objects - Manipulation | 20:53 | MakkuZjAileron
+50 | hMOu4_2VyUk | [Part 2] Unit 5.8 - Handling Arrays | 23:05 | MakkuZjAileron
+51 | _PZBT4lU2tI | [Part 2] Unit 5.9 - Standard Mapping Over the Virtual Machine | 19:01 | MakkuZjAileron
+52 | mbSmhACFqr0 | [Part 2] Unit 5.10 - Completing the Compiler - Proposed Implementation | 17:00 | MakkuZjAileron
+53 | SAVh9tDBAPc | [Part 2] Unit 5.11 - Project 11 | 29:11 | MakkuZjAileron
+54 | NP1LyrNKzMg | [Part 2] Unit 5.12 - Perspective | 10:18 | MakkuZjAileron
+55 | IC7f-lEhfes | [Part 2] Unit 6.1 - Operating System | 15:24 | MakkuZjAileron
+56 | 7lWjTKWK8D8 | [Part 2] Unit 6.2 - Efficiency Matters | 17:40 | MakkuZjAileron
+57 | 7fkEpfthJxg | [Part 2] Unit 6.3 - Mathematical Operations | 21:28 | MakkuZjAileron
+58 | hX88V_Xy3SE | [Part 2] Unit 6.4 - Memory Access | 12:33 | MakkuZjAileron
+59 | E961cpQMYKA | [Part 2] Unit 6.5 - Heap Management | 30:48 | MakkuZjAileron
+60 | lr2VJNpM4ro | [Part 2] Unit 6.6 - Graphics | 15:02 | MakkuZjAileron
+61 | kl2wRmD1Dwc | [Part 2] Unit 6.7 - Line Drawing | 25:18 | MakkuZjAileron
+62 | xJxsQgzSpaE | [Part 2] Unit 6.8 - Handling Textual Output | 18:47 | MakkuZjAileron
+63 | QTh7z6tX4ME | [Part 2] Unit 6.9 - Input | 16:59 | MakkuZjAileron
+64 | U8YQke5WJOE | [Part 2] Unit 6.10 - String Processing | 17:35 | MakkuZjAileron
+65 | nYC11ayrD54 | [Part 2] Unit 6.11 - Array Processing | 6:10 | MakkuZjAileron
+66 | jCckAI0-shI | [Part 2] Unit 6.12 - The Sys Class | 12:49 | MakkuZjAileron
+67 | SqPk51suWEk | [Part 2] Unit 6.13 - Project 12 - Building the OS | 11:53 | MakkuZjAileron
+68 | t1tyx27dDHk | [Part 2] Unit 6.14 - Perspectives | 7:33 | MakkuZjAileron
+69 | Sbw2UuIaohI | [Part 2] Unit 7.1 - More Fun To Go | 9:44 | MakkuZjAileron
+70 | jFW4EstOB8g | [Part 2] Unit 7.2 - More Fun To Go | 8:58 | MakkuZjAileron
+71 | 1ZmHE0Alfvs | [Part 2] Unit 7.3 - More Fun To Go | 7:35 | MakkuZjAileron
+72 | xDVeVTCEEIo | [Part 2] Unit 7.4 - More Fun To Go | 5:03 | MakkuZjAileron

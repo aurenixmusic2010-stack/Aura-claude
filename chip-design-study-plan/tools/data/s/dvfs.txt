@@ -1,0 +1,6 @@
+Nve0FZCx7gk | Power Consumption | Dynamic Voltage and Frequency Scaling (DVFS) | 8:00 | Dr Anuj
+crJf9WvLgkg | Dynamic Voltage/Frequency Scaling Explained | 3:00 | Emergent Mind
+pOxT8TqQnV8 | 5: DVFS (Dynamic Voltage and Frequency Scaling) Explained | 8:39 | endsemprepkawaii
+smWHcSAyMA8 | What Is Dynamic Voltage Frequency Scaling | 2:44 | Cadence Design Systems
+5N_9CcGhZ2Q | Dynamic Voltage and Frequency Scaling (DVFS) Explained | Low Power VLSI Interview Question | 5:43 | Digital VLSI Interview Prep
+4OfckL6KciQ | Why DVFS? | 11:12 | Circuit Image

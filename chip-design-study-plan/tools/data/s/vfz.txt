@@ -1,0 +1,5 @@
+PLRX7Xm8POVgc4CfTZJmRBiB3x2GT9yxYj | Verilog by Explore VLSI - VLSI Design & Verification | Explore VLSI | NA
+PLRX7Xm8POVgeSd__iW7XSJf8rES0yD3cB | 100 days of VLSI Design & Verification | Explore VLSI | NA
+PLRX7Xm8POVgcMVthJnHtk9Hwtz6Q8ONSt | System Verilog by Explore VLSI - VLSI Design Verification | Explore VLSI | NA
+PLRX7Xm8POVgf-YK6sDMXdVV9EWt1ybSE6 | UVM by Explore VLSI - VLSI Design Verification | Explore VLSI | NA
+PLZjlBaHNchvOJ8f_ThiyObz1l9k2ncfKk | VLSI Design Verification and test | Electronics & Communication Engineering | NA

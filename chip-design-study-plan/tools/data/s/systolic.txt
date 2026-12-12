@@ -1,0 +1,6 @@
+2VrnkXd9QR8 | Systolic Arrays: The coolest way to multiply matrices | 2:39 | SigFyg
+cmy7LBaWuZ8 | Systolic array, how matrices are multiplied? | 3:22 | Mahmood Naderan
+DzeTDFwGcIs | Systolic Arrays Explained: How AI Chips Work | 4:17 | CodeLucky
+8zbh4gWGa7I | Computer Architecture - Lecture 27: Systolic Arrays (ETH Zürich, Fall 2020) | 1:04:51 | Onur Mutlu Lectures
+gJ1hh11V_2k | Systolic Array Performing Matrix Multiplication | 14 | Cedar Ren
+eJHvqrlMWpc | L11a Matrix Multiplication Using Systolic Array | 6:48 | CAforAI2021_IITR

@@ -1,0 +1,36 @@
+01 | 7I-JOd51ctA | Computer Architecture - Lecture 1: Introduction and Basics (Fall 2025) | 2:48:35 | NA
+02 | VWj2Krqxrnw | Computer Architecture - Lecture 2: Memory Systems and Course Logistics (Fall 2025) | 2:48:41 | NA
+03 | GhcInKOsDqk | Computer Architecture - Lecture 3: Memory Systems: Challenges and Opportunities (Fall 2025) | 2:47:32 | NA
+04 | 3P_ZkIwRgLE | Computer Architecture - Lecture 4: Memory-Centric Computing I (Fall 2025) | 2:40:50 | NA
+05 | XUZHVrlmCCU | Computer Architecture - Lecture 5: Memory-Centric Computing II (Fall 2025) | 2:38:25 | NA
+06 | I5nm_h-GaWQ | Computer Architecture - Lecture 6: Memory-Centric Computing III (Fall 2025) | 2:33:29 | NA
+07 | EHt3M3s2y40 | Computer Architecture - Lecture 7: Data Retention in Memory (Fall 2025) | 2:44:38 | NA
+08 | SxHLh0UD5xE | Computer Architecture - Lecture 8: Memory Latency (Fall 2025) | 2:46:08 | NA
+09 | q-rBRYTKPwc | Computer Architecture - Lecture 9: Memory Latency II and Memory Controllers (Fall 2025) | 2:47:04 | NA
+10 | PL9i3PgYpnw | Comp. Arch. - Lecture 10: Memory Controllers II, Service Quality and Performance (Fall 2025) | 2:49:58 | NA
+11 | N82rlxiRfYM | Comp. Arch. - Lecture 11: Memory Controllers: Service Quality and Performance II (Fall 2025) | 2:41:31 | NA
+12 | uqV-43ysc44 | Comp. Arch. - Lecture 12: Memory Robustness I (Fall 2025) | 2:31:04 | NA
+13 | 7KMJU3TJ44o | Comp. Arch. - Lecture 13: Memory Robustness II (Fall 2025) | 2:38:31 | NA
+14 | KKGRhwfcq48 | Comp. Arch. - Lecture 14: Cutting-Edge Research in Memory Robustness & Security (Fall 2025) | 2:56:54 | NA
+15 | D89ae39HwOY | Comp. Arch. - Lecture 15: Emerging Memory Technologies (Fall 2025) | 2:45:06 | NA
+16 | 3QxunKWbNiI | Comp. Arch. - Lecture 16: Flash Memory and Solid-State Drives (Fall 2025) | 2:50:22 | NA
+17 | gaGmNeD5pns | Comp. Arch. - Lecture 17: Flash Memory and Solid-State Drives II (Fall 2025) | 2:45:48 | NA
+18 | lJ5UpGvdm4Y | Comp. Arch. - Lecture 18: Simulation and Prefetching (Fall 2025) | 2:46:49 | NA
+19 | ZmlBbyTEm9U | Comp. Arch. - Lecture 19: Prefetching and Prefetcher Design II (Fall 2025) | 2:39:17 | NA
+20 | vN8xRnjT8wA | Comp. Arch. - Lecture 20: Prefetching III and Multiprocessors (Fall 2025) | 2:45:13 | NA
+21 | T2LxWfefhsc | Comp. Arch. - Lecture 21: Multiprocessors II, Memory Ordering and Cache Coherence (Fall 2025) | 2:50:07 | NA
+22 | oEo_kCDwKtE | Comp. Arch. - Lecture 22: Virtual Memory (Fall 2025) | 2:38:10 | NA
+23 | urL-gLwQWKM | Computer Architecture - D1: Discussion Session I (Fall 2025) | 3:30:25 | NA
+24 | jaTIx1NhDzU | Computer Architecture - D5: Discussion Session V (Fall 2025) | 2:20:17 | NA
+25 | ugIZM_ZoDmw | Computer Architecture - D4: Discussion Session IV (Fall 2025) | 3:33:40 | NA
+26 | O8-x5QR3M74 | Computer Architecture - D3: Discussion Session III (Fall 2025) | 1:38:48 | NA
+27 | eudHO9nki9I | Computer Architecture - D2: Discussion Session II (Fall 2025) | 2:40:18 | NA
+28 | yDnAJfiPY-E | Comp. Arch. - Lecture 23: Interconnects (Fall 2025) | 2:47:20 | NA
+29 | Kduwu_soNuU | Comp. Arch. - Lecture 24: On-Chip Networks & Router Design (Fall 2025) | 2:47:00 | NA
+30 | 9SJ2hQWU9A0 | Comp. Arch. - Lecture 25: Accelerating Biological Sequence Analysis (Fall 2025) | 2:08:01 | NA
+31 | _iltf2OC_K0 | Comp. Arch. - Lecture 26: Parallelism, Heterogeneity, and Bottleneck Acceleration (Fall 2025) | 3:38:12 | NA
+32 | XIVPdSkLbT4 | Comp. Arch. - Lecture 27: VLIW Architectures (Fall 2025) | 52:31 | NA
+33 | jll-Xc9Gpnw | Comp. Arch. - Lecture 28: Systolic Array Architectures (Fall 2025) | 42:42 | NA
+34 | S2pWIB7KO-A | Comp. Arch. - Lecture 29: SIMD and GPU Architectures (Fall 2025) | 3:14:43 | NA
+35 | tS9LuF6-1-c | Comp. Arch. - Lecture 30: GPU Programming (Fall 2025) | 2:32:35 | NA
+36 | tyYOsCpbK0E | Comp. Arch. - Lecture 31:  Speculation (Fall 2025) | 3:25:47 | NA

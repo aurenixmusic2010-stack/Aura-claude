@@ -1,0 +1,6 @@
+DB90B_UuO8c | How to fix Hold Timing Violations or Min violations | Physical Design | VLSI Interview #vlsi | 7:05 | 2 minute VLSI
+CH89i4leVVc | Timing Closure: How Engineers Fix a Chip That Fails Timing | STA Series Finale | 18:12 | Abhijit Pethe
+uTzb4oNcIvQ | How to fix Timing Errors in your FPGA design during Place and Route, meeting clock constraints | 14:00 | nandland
+BKceDK9COuQ | How to Fix Setup and Hold Violations, in the Right Order | Static Timing Analysis Interview | 9:15 | Digital VLSI Interview Prep
+VMsCLNT9mfg | Advanced STA Part 4 | How to Fix Setup and Hold Violations | 12:10 | vlsideepdive
+5Tx-C2eOOxw | Post-STA Optimization | Physical ECOs for Timing Closure | No More Mistakes | 6:37 | STA Made Simple

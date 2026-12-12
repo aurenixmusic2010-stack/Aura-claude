@@ -1,0 +1,5 @@
+PLZU5hLL_713x0_AV_rVbay0pWmED7992G | Digital VLSI Design (RTL to GDS) | Adi Teman | NA
+PLZU5hLL_713wQgIjRekOueTMJAyaoze3F | Digital VLSI Design - עברית | Adi Teman | NA
+PLZU5hLL_713zf_i38C7uLu5pUz5wTjKul | RTL2GDS Demos | Adi Teman | NA
+PLZU5hLL_713ygweO3b_9KiZUJuEI7I5yK | SoC 101 - or "Everything you wanted to know about a computer but were afraid to ask" | Adi Teman | NA
+PL4PtpyzWn6WbpzsiququkQV8Wqa_LzaqR | NPTEL - VLSI Design Flow: RTL to GDS, IIIT Delhi - Prof. Sneh Saurabh | Hardik Goswami | NA

@@ -1,0 +1,6 @@
+uBrdLmqPv0E | Setting up an OpenROAD based Design Project | 7:09 | OpenROAD EDA
+iesdHyAnQ5o | Autonomous Flow from RTL-GDS | 8:49 | OpenROAD EDA
+iSIZDIUJNYU | RTL to GDSII Flow from Scratch | OpenROAD & SKY130 Setup on Windows | Open-Source Tools | Ep. 01 | 4:24 | Chip Decoded
+6FVPsZFDK-c | From RTL to GDSII: VSDBabySoC Physical Design in OpenROAD (Floorplan → CTS → Route → STA) | 37:36 | VLSI System Design
+FGpM8YYS6ic | Installation of OpenRoad | 6:05 | NPTEL-NOC IITM
+NuFJLy9ywVg | Using the OpenROAD GUI to inspect your ASIC designs | 29:41 | Zero To ASIC Course

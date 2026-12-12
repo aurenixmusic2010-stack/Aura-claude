@@ -1,0 +1,66 @@
+01 | kag1dx3lnpg | VLSI - Lecture 1a: Introduction | 12:09 | NA
+02 | s_PxDkRYHi4 | VLSI - Lecture 1b: Introduction - The World of Chip Design | 34:47 | NA
+03 | cjKi2tpvszE | VLSI - Lecture 1c: Introduction - How a Chip is Born | 20:30 | NA
+04 | szrykeeVpxE | VLSI - Kahoot for Lecture 1: Introduction | 33:20 | NA
+05 | O9M7IHHM5-8 | VLSI - Lecture 2a: The Manufacturing Process | 20:51 | NA
+06 | btFk7jkk5e4 | VLSI - Lecture 2b: The Manufacturing Process - Detailed Process Flow | 47:57 | NA
+07 | WF8rQC8ymNM | VLSI - Lecture 2c: The Manufacturing Process - Process Variations | 16:05 | NA
+08 | K1B0AGVTw_I | VLSI - Lecture 2d: The Manufacturing Process - Manufacturing Issues | 19:55 | NA
+09 | 3QAdupYnzww | VLSI - Kahoot for Lecture 2: The Manufacturing Process | 45:33 | NA
+10 | KnKEFbpTNrU | VLSI - Lecture 3a-b: MOSFET Modeling | 29:26 | NA
+11 | J4fVI3YTozM | VLSI - Lecture 3c: MOSFET Modeling - Threshold Voltage Revisited | 37:24 | NA
+12 | XqIdkmD0xjQ | VLSI - Lecture 3d: MOSFET Modeling - Simulating Variation | 21:30 | NA
+13 | HCW0CEFPqxM | VLSI - Kahoot for Lecture 3: MOSFET Models (Sections a-d) | 38:16 | NA
+14 | nGJ_g5gblrc | VLSI - Lecture 3e: MOSFET Modeling - Leakages in NanoScaled Transistors | 35:52 | NA
+15 | wiYOQFXYJKM | VLSI - Kahoot for Lecture 3 - part 4: Leakage | 18:32 | NA
+16 | _sT7hXS0gnA | VLSI - Lecture 4: Design Metrics | 43:26 | NA
+17 | VZ_TYkh3FNA | VLSI - Kahoot for Lecture 4: Design Metrics | 22:55 | NA
+18 | ebb4bNWumfQ | VLSI - Lecture 5a: Moore's Law | 24:26 | NA
+19 | gzZnGKipvtM | VLSI - Lecture 5b: Scaling Models | 22:09 | NA
+20 | 6LEJZePBHTY | VLSI - Lecture 5c: The NanoScaled Transistor | 35:06 | NA
+21 | 07VeQSgA9kg | VLSI - Lecture 5d: Current and Future Trends | 14:10 | NA
+22 | SYHN2ecqzyA | VLSI - Kahoot for Lecture 5: Technology Scaling | 33:51 | NA
+23 | p1GXl6ZI90Q | VLSI - Lecture 6a: Interconnect (Capacitance) | 27:57 | NA
+24 | kk2z8WnVSLM | VLSI - Lecture 6b: Resistance and Interconnect Modeling | 31:42 | NA
+25 | 7XXsYAZ_ukU | VLSI - Lecture 6c: and Wire Scaling | 10:57 | NA
+26 | 7OsJDt9GtwI | VLSI - Kahoot for Lecture 6: Interconnect | 31:39 | NA
+27 | tXnFuKpZ6P0 | VLSI - Lecture 7a: Sequential Logic - Motivation | 11:31 | NA
+28 | qpQOXKWraCA | VLSI - Lecture 7b: Sequential Logic Elements | 24:16 | NA
+29 | YMq25bW-Z5g | VLSI - Lecture 7c: Timing Parameters | 22:57 | NA
+30 | 4N7eU2e2NBk | VLSI - Lecture 7d: Other Flip Flop Implementations | 13:25 | NA
+31 | gEwNvszSh3c | VLSI - Lecture 7e: Basic Timing Constraints | 25:55 | NA
+32 | ppSlta1thdI | VLSI - Lecture 7f: Static Timing Analysis Example | 11:59 | NA
+33 | 3ziMm3qwJb4 | VLSI - Kahoot for Lecture 7: Sequential Logic | 32:56 | NA
+34 | Ji2Tu7Oktaw | VLSI - Lecture 8a: SRAM - Introduction | 20:02 | NA
+35 | P78GNkk_00s | VLSI - Lecture 8b: The 6T SRAM Bitcell | 22:40 | NA
+36 | leosGXihlVI | VLSI - Lecture 8c: 6T SRAM Operation | 23:10 | NA
+37 | XgCJg2nwmis | VLSI - Lecture 8d: 6T SRAM Layout | 12:13 | NA
+38 | wpnyjgtNxzg | VLSI - Lecture 8e: SRAM Stability | 17:39 | NA
+39 | ltFrkpAEc0M | VLSI - Lecture 8f: SNM Calculation | 25:01 | NA
+40 | EkOuaGmLlQU | VLSI - Kahoot for Lecture 8: SRAM | 26:52 | NA
+41 | m_55Xzvl5gc | VLSI - Lecture 9a: SRAM Peripherals - Overview | 14:27 | NA
+42 | OJR-_onSvRg | VLSI - Lecture 9b: Row Decoder Design | 35:22 | NA
+43 | vnVpbatNxUY | VLSI - Lecture 9c: Column Decoder and Sense Amplifiers | 13:30 | NA
+44 | Lxt7gNfLV0g | VLSI - Kahoot for Lecture 9: Memory Peripherals | 26:40 | NA
+45 | hSdjb17cO7k | VLSI - Lecture 10a: Arithmetic Circuits | 28:44 | NA
+46 | b-wAjw7IAOg | VLSI - Lecture 10b: Fast Adders | 28:13 | NA
+47 | RP5RHHPcwY4 | VLSI - Kahoot for Lecture 10 (part 1): Adders | 43:33 | NA
+48 | ECOUTiyC-uk | VLSI - Lecture 10c: Basic Multiplication | 14:09 | NA
+49 | 4FwESTOVT-o | VLSI - Lecture 10d: Fast Multipliers | 20:19 | NA
+50 | jpwsk5AkHRQ | VLSI - Kahoot for Lecture 10 (part 2): Multipliers | 31:36 | NA
+51 | jIwaaM1mz5c | VLSI - Lecture 11a: Other Memories | 10:55 | NA
+52 | jhgiGfb6-ew | VLSI - Lecture 11b: Read Only Memory (ROM) | 16:15 | NA
+53 | mFF5bd_7dlw | VLSI - Lecture 11c: Dynamic RAM (DRAM) | 19:06 | NA
+54 | Vxo66KoyxNM | VLSI - Lecture 11d: Non-Volatile Memory (NVM) | 22:05 | NA
+55 | aDzUu0L-rdg | VLSI - Lecture 11e: Emerging Memories (PCM, ReRAM, MRAM, FeRAM) | 45:12 | NA
+56 | RKFNQi7uo_k | VLSI - Kahoot for Lecture 11: Other Memories | 42:35 | NA
+57 | 5FEmD8ARF1g | Advanced Process Technologies - Part 1: Moving to the Third Dimension | 13:51 | NA
+58 | sdh76SFdRdE | Advanced Process Technologies - Part 2: Fabricating a FinFET | 34:55 | NA
+59 | M9Zofh8sXT0 | Advanced Process Technologies - Part 3: FinFET Layout | 15:17 | NA
+60 | GM5qJLqP5QY | Advanced Process Technologies - Part 4: Layout Dependent Effects and Parasitics | 15:14 | NA
+61 | zbddgKrx6T4 | Advanced Process Technologies - Part 5: Current Trends | 15:55 | NA
+62 | 1ZhzhWAt7xc | Behind the Scenes of the SPICE Circuit Simulator - Part 1 | 18:06 | NA
+63 | Zk0y4J8y9nY | Behind the Scenes of the SPICE Circuit Simulator - Part 2 | 16:48 | NA
+64 | PrYmqYbrJLA | Behind the Scenes of the SPICE Circuit Simulator - Part 3 | 25:40 | NA
+65 | EEahNnLI4AI | Behind the Scenes of the SPICE Circuit Simulator - Part 4 | 17:21 | NA
+66 | hF0yXFxtqyk | Behind the Scenes of the SPICE Circuit Simulator - Part 5 | 13:52 | NA

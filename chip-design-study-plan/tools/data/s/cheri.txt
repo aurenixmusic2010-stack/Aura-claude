@@ -1,0 +1,6 @@
+p6t0bBFsyyY | Mapping the ETSI Memory-Safety Technical Standard to CHERI - Graeme Jenkinson | CHERITech'26 | 12:04 | CHERI Alliance
+XUFfBABQXMI | Carl Shaw - What is CHERI and why is it necessary? | 6:13 | Codasip
+ZP610w-P9H8 | Why Memory Is Unsafe in C/C++ | Memory Safety Explained | 5:12 | Decoded Security
+mxHMkTexEI4 | Memory Safe Pure Capability Kernel CheriBSD Demonstration | Konrad Witaszczyk | CHERI Blossoms 2025 | 3:39 | CHERI Alliance
+I5Dfbh5Ni3k | Stanford Seminar - Thunderclap & CHERI (Capability Hardware-Enhanced RISC Instructions) | 1:02:06 | Stanford Online
+cmn_F2a3YJ0 | Carl Shaw - Compartmentalization CHERI | 5:08 | Codasip

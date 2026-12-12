@@ -1,0 +1,6 @@
+gCOEunP5kjs | NUMA Architecture| Non Uniform Memory Access Policy/Model | Numa Node Configuration (CPU Affinity) | 3:07 | Jargons Simplified
+Vmb8xGD-LV8 | What is Non Uniform Memory Access? (AKIO TV) | 6:20 | AKIO TV
+lx9Peh5Vbu8 | NUMA vs UMA: Multi-Processor Memory Architecture Explained | 3:50 | CodeLucky
+M-Q02b5uvfY | What is NUMA? | 21:37 | Level1Techs
+f0ZKBusa4CI | Non-Uniform Memory Architecture (NUMA): A Nearly Unfathomable Morass of Arcana - Fedor Pikus  CppNow | 1:47:59 | CppNow
+yG1m7oGZC48 | Apple M1 Ultra & NUMA - Computerphile | 15:24 | Computerphile

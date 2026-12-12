@@ -1,0 +1,31 @@
+01 | vdxLXnKyCTE | SystemVerilog Tutorial  in 5 Minutes - 01 Introduction | 4:59 | NA
+02 | OVUB785bdwY | SystemVerilog Tutorial in 5 Minutes - 01a Hello World | 4:39 | NA
+03 | _QjZ06eg3cY | SystemVerilog Tutorial in 5 Minutes - 02 Hardware and Signal | 5:01 | NA
+04 | xVauZQLJtZs | SystemVerilog Tutorial in 5 Minutes - 03 Numerical Variables | 4:57 | NA
+05 | nqMosyjoXNE | SystemVerilog Tutorial in 5 Minutes - 04 Enumeration | 4:50 | NA
+06 | IeoYmCQE33Q | SystemVerilog Tutorial in 5 Minutes - 05 String | 4:46 | NA
+07 | I-tTaHKdnD4 | SystemVerilog Tutorial in 5 Minutes - 06 Structure | 5:00 | NA
+08 | nZVwtfyWaM8 | SystemVerilog Tutorial in 5 Minutes - 07 Fixed Size Array | 4:41 | NA
+09 | VfqM99jFyeU | SystemVerilog Tutorial in 5 Minutes - 08 Variable Size Array | 4:50 | NA
+10 | _50vBqfxoVM | SystemVerilog Tutorial in 5 Minutes - 09 Function and Task | 4:45 | NA
+11 | iXANm7mqhE4 | SystemVerilog Tutorial in 5 Minutes - 09a Function / Task Argument | 4:58 | NA
+12 | qXh0_Zovm5g | SystemVerilog Tutorial in 5 Minutes - 10 Threads, fork, join, join_any, join_none | 4:50 | NA
+13 | yoQpeVo1k8w | SystemVerilog Tutorial in 5 Minutes - 11 Events | 4:40 | NA
+14 | Eqf1xDokm2Y | SystemVerilog Tutorial in 5 Minutes - 12 Class Basic | 4:39 | NA
+15 | WPBX2nmFuP0 | SystemVerilog Tutorial in 5 Minutes - 12a Class Members Attribute | 5:00 | NA
+16 | 20zbe1dtjv4 | SystemVerilog Tutorial in 5 Minutes - 12b Class Pointer | 5:00 | NA
+17 | n1qcoE5fTEU | SystemVerilog Tutorial in 5 Minutes - 12c Class Randomization | 4:59 | NA
+18 | OpYPdGflV0s | SystemVerilog Tutorial in 5 Minutes - 12d Class Inheritance | 4:59 | NA
+19 | ChKNWUCsces | SystemVerilog Tutorial in 5 Minutes - 12e Class Polymorphism | 4:56 | NA
+20 | iF2B0hcdbuU | SystemVerilog Tutorial in 5 Minutes - 13 covergroup and coverpoint | 4:57 | NA
+21 | ogKqZrwBv6Q | SystemVerilog Tutorial in 5 Minutes - 13a coverpoint bins | 4:47 | NA
+22 | i9YdkKJ2vl0 | SystemVerilog Tutorial in 5 Minutes - 14 interface | 4:40 | NA
+23 | -QQuV23RWtM | SystemVerilog Tutorial in 5 Minutes - 15 virtual interface | 4:43 | NA
+24 | hYD7L27Wnbc | SystemVerilog Tutorial in 5 Minutes - 16 Program & Scheduling Semantics | 4:51 | NA
+25 | cnO7DfP8nA4 | SystemVerilog Tutorial in 5 Minutes 16a - Non Blocking Assignment | 4:31 | NA
+26 | ysCU6wi_Uvc | SystemVerilog Tutorial in 5 Minutes - 17 Assertion and Property | 4:53 | NA
+27 | LoSbhTDTvm8 | SystemVerilog Tutorial in 5 Minutes - 17a  Concurrent Assertions | 5:01 | NA
+28 | EQMxEvAaxV8 | SystemVerilog Tutorial in 5 Minutes 18 - Cross Modules Reference | 4:57 | NA
+29 | OhgnHaUoVzg | SystemVerilog Tutorial in 5 Minutes 19 - Compiler Directives | 4:56 | NA
+30 | zTTcIfwAsHk | SystemVerilog Tutorial in 5 Minutes 20 - Package | 4:20 | NA
+31 | 0E_7l80NVYo | SystemVerilog Tutorial in 5 Minutes 21 - Simulation Options | 4:41 | NA

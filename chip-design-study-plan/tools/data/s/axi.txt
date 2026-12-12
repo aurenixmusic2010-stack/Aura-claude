@@ -1,0 +1,6 @@
+fQc0YEAV6Dw | Arm training – Introduction to the AMBA AXI protocol | 3:05 | Arm®
+x_8CrEt0_7c | Basics of AMBA AXI Protocol | 30:27 | Prasanth S
+A_0ha_6oFDI | Introduction to Axi4 | 41:27 | SiliconAdda
+Tp6O0EsKcG8 | The AXI Protocol | 47 | Arm®
+O_vhJCH4bzg | AXI Bursts Explained: AWLEN, AWSIZE, WSTRB & the 4KB Boundary Rule | AMBA AXI | 9:16 | Through Iris
+Vj7RnRdoJmM | Design and Verification of AMBA AXI Protocol | 3:58 | Devanshu Gajjar

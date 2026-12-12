@@ -1,0 +1,3 @@
+PLEBQazB0HUyT1WmMONxRZn9NmQ_9CIKhb | Introduction to FPGA | DigiKey | 3
+PLEBQazB0HUyQ4hAPU1cJED6t3DU0h34bz | Introduction to RTOS | DigiKey | 3
+PLEBQazB0HUyTmK2zdwhaf8bLwuEaDH-52 | Introduction to Zephyr | DigiKey | 3

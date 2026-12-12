@@ -1,0 +1,30 @@
+01 | crSGS1uBSNQ | Introduction to Number Systems | 9:15 | NA
+02 | w7ZLvYAi6pY | Binary Number System | 8:25 | NA
+03 | 2U9b76JRz7s | Decimal to Binary Conversion | 9:53 | NA
+04 | 1J89-aWI-5Y | Decimal to Octal Conversion | 4:44 | NA
+05 | uVpQ9pPskNI | Decimal to Hexadecimal Conversion | 6:11 | NA
+06 | 6Tt-RA6KD30 | Binary to Decimal Conversion | 5:36 | NA
+07 | 6WGTf0fg4zA | Octal to Decimal Conversion | 5:34 | NA
+08 | 1tHgs0mrZ5I | Hexadecimal to Decimal Conversion | 4:37 | NA
+09 | urasJ3jx08I | Octal to Binary & Binary to Octal Conversion | 6:14 | NA
+10 | WI6Uvci2p7E | Hexadecimal to Binary & Binary to Hexadecimal Conversion | 6:49 | NA
+11 | s9kwJ03uzmE | Hexadecimal to Octal & Octal to Hexadecimal Conversion | 5:11 | NA
+12 | Ri0VhKhw7dY | Binary Addition | 8:02 | NA
+13 | 31N9tjaWZbs | Binary Subtraction | 5:04 | NA
+14 | _kwXcIV7dyo | Binary Multiplication | 8:14 | NA
+15 | VKemv9u40gc | Binary Division | 5:33 | NA
+16 | Qq-4h4tlKAQ | Octal Addition | 6:07 | NA
+17 | ynvcRidq--0 | Octal Subtraction | 3:00 | NA
+18 | Cvk7FyepPXQ | Octal Multiplication | 4:39 | NA
+19 | y0B6tuC6niE | Hexadecimal Addition | 5:53 | NA
+20 | 3mV7q3_OAGM | Hexadecimal Subtraction | 3:52 | NA
+21 | 66sIxqnXUvI | Hexadecimal Multiplication | 6:04 | NA
+22 | ldFofOqKcPs | r's Complement | 6:21 | NA
+23 | iS8i6RyZ2TE | (r-1)'s Complement | 8:02 | NA
+24 | S_fPMrrIA30 | 1's and 2's Complement | 4:41 | NA
+25 | V-e9Q9YWC6U | Shortcut for 2's Complement | 3:21 | NA
+26 | 1k71RxUtgUY | Data Representation using Signed Magnitude | 5:59 | NA
+27 | pWORlDyPxs8 | Data Representation using 1's Complement | 3:26 | NA
+28 | kxcL0Vb5bEQ | Data Representation using 2's Complement | 7:46 | NA
+29 | kx8DFNf6pQU | Binary Subtraction using 1's Complement | 12:04 | NA
+30 | L_m7jBvtzpQ | Binary Subtraction using 2's Complement | 13:13 | NA
