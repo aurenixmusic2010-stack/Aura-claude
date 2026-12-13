@@ -1,6 +1,6 @@
 # Chip design study plan
 
-From NAND gates to your own processor’s GDSII layout, **30 minutes a day**. **148 weeks** (about 2 years 10 months; about 1 year 5 months at 1 hour a day), **690 free videos** (about 253 hours), each checked for its real title and length.
+From NAND gates to your own processor’s GDSII layout, **30 minutes a day**. **148 weeks** (about 2 years 10 months; about 1 year 5 months at 1 hour a day), **702 free videos** (about 257 hours), each checked for its real title and length.
 
 **How each week works:** on weekdays watch about 25 minutes of the week’s videos at 1.25× speed; at the weekend do the “Do” task. Long lectures are split across weeks, and each part link starts at the right minute.
 
@@ -28,7 +28,7 @@ For the interactive version with checkboxes, a timeline and dates from your star
 | Computer mathematics | Binary arithmetic, Boolean algebra, discrete mathematics | [1](#week-1), [2](#week-2), [3](#week-3), [4](#week-4), [5](#week-5), [6](#week-6), [7](#week-7) |
 | Computer memory | SRAM, DRAM, flash, HBM | [94](#week-94), [95](#week-95), [96](#week-96) |
 | Advanced CPUs | Superscalar, speculative execution, out-of-order | [47](#week-47), [48](#week-48), [49](#week-49), [57](#week-57), [58](#week-58) |
-| Branch prediction | Static and dynamic predictors | [48](#week-48), [49](#week-49), [50](#week-50), [57](#week-57), [58](#week-58) |
+| Branch prediction | Static and dynamic predictors | [49](#week-49), [50](#week-50), [57](#week-57), [58](#week-58) |
 | Cache coherence | MESI, MOESI, coherence protocols | [97](#week-97), [98](#week-98), [99](#week-99), [100](#week-100), [101](#week-101) |
 | Multicore | Synchronisation, interconnects, NUMA | [97](#week-97), [98](#week-98), [99](#week-99), [100](#week-100), [101](#week-101) |
 | I/O architecture | DMA, interrupts, memory-mapped I/O | [90](#week-90), [102](#week-102), [103](#week-103), [104](#week-104), [105](#week-105) |
@@ -280,22 +280,24 @@ Lectures by Noam Nisan and Shimon Schocken. Watch each unit, then build the matc
 - [Unit 1.1 - Boolean Logic](https://www.youtube.com/watch?v=Noi-lpSSEcE) — Nand2Tetris Part I · 12 min
 - [Unit 1.2 - Boolean Functions](https://www.youtube.com/watch?v=B69XKPdwDMI) — Nand2Tetris Part I · 10 min
 - [Unit 1.3 - Logic Gates](https://www.youtube.com/watch?v=TSGrkNj_OqQ) — Nand2Tetris Part I · 10 min
-- [Unit 1.4 - Hardware Description Language](https://www.youtube.com/watch?v=rg0FIjUf2OE) — Nand2Tetris Part I · 18 min
+- [Introduction to Multiplexers \| MUX Basic](https://www.youtube.com/watch?v=FKvnmxte98A) — Neso Academy · 12 min
+- [Implementation of Boolean Function using Multiplexers](https://www.youtube.com/watch?v=vOFeSu6Zr94) — Neso Academy · 9 min
 
-*1 h 18 min of video this week (≈ 1 h 2 min at 1.25×)*
+*1 h 20 min of video this week (≈ 1 h 4 min at 1.25×)*
 
-- **Do:** Install the Nand2Tetris software (Java) and run the Hardware Simulator. Start Project 1: Not, And, Or, Xor, Mux, DMux.
+- **Do:** Install the Nand2Tetris software (Java) and run the Hardware Simulator. Before coding the Mux, write its truth table and draw a 4:1 mux built from three 2:1 muxes. Start Project 1: Not, And, Or, Xor, Mux, DMux.
 
 <a id="week-9"></a>
 
 #### Week 9 · part 2 of 2
 
+- [Unit 1.4 - Hardware Description Language](https://www.youtube.com/watch?v=rg0FIjUf2OE) — Nand2Tetris Part I · 18 min
 - [Unit 1.5 - Hardware Simulation](https://www.youtube.com/watch?v=q0mQ-A1WXmM) — Nand2Tetris Part I · 34 min
 - [Unit 1.6 - Multi Bit Buses](https://www.youtube.com/watch?v=7I9bGG9_BEU) — Nand2Tetris Part I · 9 min
 - [Unit 1.7 - Project 1 Overview](https://www.youtube.com/watch?v=OZlvyGaRmQQ) — Nand2Tetris Part I · 25 min
 - [Unit 1.8 - Perspectives](https://www.youtube.com/watch?v=aTU8ViDlQN0) — Nand2Tetris Part I · 10 min
 
-*1 h 17 min of video this week (≈ 1 h 2 min at 1.25×)*
+*1 h 36 min of video this week (≈ 1 h 17 min at 1.25×)*
 
 - **Do:** Finish Project 1: the 16-bit and multi-way chips (Not16, And16, Or16, Mux16, Or8Way, Mux4Way16, Mux8Way16, DMux4Way, DMux8Way). All tests pass.
 
@@ -307,9 +309,12 @@ Lectures by Noam Nisan and Shimon Schocken. Watch each unit, then build the matc
 
 - [Unit 2.1 - Binary Numbers](https://www.youtube.com/watch?v=kmYQYTqBmEU) — Nand2Tetris Part I · 8 min
 - [Unit 2.2 - Binary Addition](https://www.youtube.com/watch?v=SZhokNJETWY) — Nand2Tetris Part I · 12 min
-- [Unit 2.3 - Negative Numbers](https://www.youtube.com/watch?v=m80TRjRTn9s) — Nand2Tetris Part I · 11 min
+- [Half Adder](https://www.youtube.com/watch?v=aLUY-s7LSns) — Neso Academy · 5 min
+- [Full Adder](https://www.youtube.com/watch?v=RK3P9L2ZXk4) — Neso Academy · 14 min
+- [Full Adder using Half Adder](https://www.youtube.com/watch?v=Z_DYRgtAXfw) — Neso Academy · 7 min
+- [4 Bit Parallel Adder using Full Adders](https://www.youtube.com/watch?v=NO7Gt8IDSGA) — Neso Academy · 10 min
 
-*31 min of video this week (≈ 25 min at 1.25×)*
+*57 min of video this week (≈ 45 min at 1.25×)*
 
 - **Do:** Project 2: HalfAdder, FullAdder, Add16, Inc16.
 
@@ -317,11 +322,13 @@ Lectures by Noam Nisan and Shimon Schocken. Watch each unit, then build the matc
 
 #### Week 11 · part 2 of 2
 
+- [Unit 2.3 - Negative Numbers](https://www.youtube.com/watch?v=m80TRjRTn9s) — Nand2Tetris Part I · 11 min
+- [Lecture 17.3 - Combinational Logic Blocks: Adder/Subtractor](https://www.youtube.com/watch?v=NkgFywLV65U) — UC Berkeley · CS61C · 21 min
 - [Unit 2.4 - Arithmetic Logic Unit](https://www.youtube.com/watch?v=PEs855FNCOw) — Nand2Tetris Part I · 17 min
 - [Unit 2.5 - Project 2 Overview](https://www.youtube.com/watch?v=xtcJMxlEFek) — Nand2Tetris Part I · 8 min
 - [Unit 2.6 - Perspectives](https://www.youtube.com/watch?v=OBCWuMM7ZHc) — Nand2Tetris Part I · 11 min
 
-*35 min of video this week (≈ 28 min at 1.25×)*
+*1 h 7 min of video this week (≈ 54 min at 1.25×)*
 
 - **Do:** Project 2: the Hack ALU. Explain to yourself how the six control bits produce all 18 functions.
 
@@ -334,8 +341,9 @@ Lectures by Noam Nisan and Shimon Schocken. Watch each unit, then build the matc
 - [Unit 3.1 - Sequential Logic](https://www.youtube.com/watch?v=CDjQlw8bRU8) — Nand2Tetris Part I · 10 min
 - [Unit 3.2 - Flip Flops](https://www.youtube.com/watch?v=lFf5RjTPwC8) — Nand2Tetris Part I · 16 min
 - [Unit 3.3 - Memory Units](https://www.youtube.com/watch?v=YmBIJ-4Mzv4) — Nand2Tetris Part I · 26 min
+- [Semiconductor Memories: ROM Explained \| Types of ROM \| Applications of ROM](https://www.youtube.com/watch?v=1GREaNW21XM) — ALL ABOUT ELECTRONICS · 14 min
 
-*51 min of video this week (≈ 41 min at 1.25×)*
+*1 h 5 min of video this week (≈ 52 min at 1.25×)*
 
 - **Do:** Project 3a: Bit, Register, RAM8, RAM64.
 
@@ -343,13 +351,15 @@ Lectures by Noam Nisan and Shimon Schocken. Watch each unit, then build the matc
 
 #### Week 13 · part 2 of 2
 
+- [Using an EEPROM to replace combinational logic](https://www.youtube.com/watch?v=BA12Z7gQ4P0) — Ben Eater · 25 min
 - [Unit 3.4 - Counters](https://www.youtube.com/watch?v=AEh0F2CXWHs) — Nand2Tetris Part I · 10 min
 - [Unit 3.5 - Project 3 Overview](https://www.youtube.com/watch?v=u2O_9sZInU4) — Nand2Tetris Part I · 11 min
 - [Unit 3.6 - Perspectives](https://www.youtube.com/watch?v=WfLidRS4v7M) — Nand2Tetris Part I · 12 min
 
-*33 min of video this week (≈ 26 min at 1.25×)*
+*58 min of video this week (≈ 47 min at 1.25×)*
 
 - **Do:** Project 3b: RAM512, RAM4K, RAM16K and the program counter (PC).
+- **Do:** RAM vs ROM: explain in two lines why the Hack computer keeps its program in ROM and its data in RAM, and how a ROM can stand in for any truth table.
 
 ### Part I · Machine language (Project 4) — weeks 14–15
 
@@ -762,9 +772,9 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 #### Week 43 · part 5 of 18
 
 - [L7: Von Neumann Model & Instruction Set Architectures](https://www.youtube.com/watch?v=T0Ka9QG9t-o) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 51 min
-- [L8: Instruction Set Architectures II](https://www.youtube.com/watch?v=o2YvlUCv9d4) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 44 min · watch 0:00 → 44:00
+- [L8: Instruction Set Architectures II](https://www.youtube.com/watch?v=o2YvlUCv9d4) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 45 min · watch 0:00 → 45:00
 
-*2 h 35 min of video this week (≈ 2 h 4 min at 1.25×)*
+*2 h 36 min of video this week (≈ 2 h 4 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
 
@@ -772,22 +782,24 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 
 #### Week 44 · part 6 of 18
 
-- [L8: Instruction Set Architectures II](https://www.youtube.com/watch?v=o2YvlUCv9d4&t=2640s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 4 min · watch 44:00 → 1:47:52
-- [L9: ISA and Microarchitecture](https://www.youtube.com/watch?v=l8KpCtprJpc) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 31 min · watch 0:00 → 1:31:00
+- [L8: Instruction Set Architectures II](https://www.youtube.com/watch?v=o2YvlUCv9d4&t=2700s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 3 min · watch 45:00 → 1:47:52
+- [RISC vs CISC - Is it Still a Thing?](https://www.youtube.com/watch?v=g16wZWKcao4) — Gary Explains · 11 min
+- [L9: ISA and Microarchitecture](https://www.youtube.com/watch?v=l8KpCtprJpc) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 21 min · watch 0:00 → 1:21:00
 
 *2 h 35 min of video this week (≈ 2 h 4 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
+- **Do:** RISC vs CISC: list four differences, then compare one x86 add-to-memory instruction with the RISC-V load/add/store sequence that does the same job.
 
 <a id="week-45"></a>
 
 #### Week 45 · part 7 of 18
 
-- [L9: ISA and Microarchitecture](https://www.youtube.com/watch?v=l8KpCtprJpc&t=5460s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 17 min · watch 1:31:00 → 1:47:54
+- [L9: ISA and Microarchitecture](https://www.youtube.com/watch?v=l8KpCtprJpc&t=4860s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 27 min · watch 1:21:00 → 1:47:54
 - [L9c: Assembly Programming](https://www.youtube.com/watch?v=DTAnkPmnhIQ) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 40 min
-- [L10: Microarchitecture Fundamentals and Design II](https://www.youtube.com/watch?v=DbnRJRfKhM4) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 48 min
+- [L10: Microarchitecture Fundamentals and Design II](https://www.youtube.com/watch?v=DbnRJRfKhM4) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 28 min · watch 0:00 → 1:28:00
 
-*2 h 44 min of video this week (≈ 2 h 12 min at 1.25×)*
+*2 h 35 min of video this week (≈ 2 h 4 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
 - **Do:** Write a short assembly program (loop summing an array) and trace it by hand.
@@ -796,10 +808,10 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 
 #### Week 46 · part 8 of 18
 
+- [L10: Microarchitecture Fundamentals and Design II](https://www.youtube.com/watch?v=DbnRJRfKhM4&t=5280s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 20 min · watch 1:28:00 → 1:47:35
 - [L11: Multi-Cycle and Pipelined Processor Design](https://www.youtube.com/watch?v=7EiYH010rf4) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 48 min
-- [L12: Pipelined Processor Design II](https://www.youtube.com/watch?v=EkLmDhThlQc) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 45 min · watch 0:00 → 45:00
 
-*2 h 33 min of video this week (≈ 2 h 2 min at 1.25×)*
+*2 h 8 min of video this week (≈ 1 h 42 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
 - **Do:** Draw the multi-cycle datapath and its control state machine from memory.
@@ -808,35 +820,34 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 
 #### Week 47 · part 9 of 18
 
-- [L12: Pipelined Processor Design II](https://www.youtube.com/watch?v=EkLmDhThlQc&t=2700s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 3 min · watch 45:00 → 1:48:10
-- [L13: Precise Exceptions](https://www.youtube.com/watch?v=ECp41bY0SMg) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 32 min
+- [L12: Pipelined Processor Design II](https://www.youtube.com/watch?v=EkLmDhThlQc) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 48 min
+- [L13: Precise Exceptions](https://www.youtube.com/watch?v=ECp41bY0SMg) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 50 min · watch 0:00 → 50:00
 
-*2 h 35 min of video this week (≈ 2 h 4 min at 1.25×)*
+*2 h 38 min of video this week (≈ 2 h 7 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
-- **Do:** List every hazard type with one example each, and how forwarding/stalling fixes it.
 
 <a id="week-48"></a>
 
 #### Week 48 · part 10 of 18
 
+- [L13: Precise Exceptions](https://www.youtube.com/watch?v=ECp41bY0SMg&t=3000s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 42 min · watch 50:00 → 1:32:02
 - [L14: Out-of-Order Execution](https://www.youtube.com/watch?v=d7PWsgQs7rI) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 36 min
-- [L15: Dataflow, Superscalar Execution & Branch Prediction](https://www.youtube.com/watch?v=5kGI2EHURSY) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 57 min · watch 0:00 → 57:00
 
-*2 h 33 min of video this week (≈ 2 h 3 min at 1.25×)*
+*2 h 18 min of video this week (≈ 1 h 51 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
+- **Do:** List every hazard type with one example each, and how forwarding/stalling fixes it.
 - **Do:** Trace Tomasulo’s algorithm on a 4-instruction example on paper.
 
 <a id="week-49"></a>
 
 #### Week 49 · part 11 of 18
 
-- [L15: Dataflow, Superscalar Execution & Branch Prediction](https://www.youtube.com/watch?v=5kGI2EHURSY&t=3420s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 54 min · watch 57:00 → 1:51:29
+- [L15: Dataflow, Superscalar Execution & Branch Prediction](https://www.youtube.com/watch?v=5kGI2EHURSY) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 51 min
 - [L15c: Load-Store Handling in Out-of-Order Execution](https://www.youtube.com/watch?v=zvkIoiJbvvo) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 24 min
-- [L16: Advanced Branch Prediction](https://www.youtube.com/watch?v=d4SSiWvNnpM) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 15 min · watch 0:00 → 1:15:00
 
-*2 h 34 min of video this week (≈ 2 h 3 min at 1.25×)*
+*2 h 16 min of video this week (≈ 1 h 48 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
 
@@ -844,10 +855,10 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 
 #### Week 50 · part 12 of 18
 
-- [L16: Advanced Branch Prediction](https://www.youtube.com/watch?v=d4SSiWvNnpM&t=4500s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 36 min · watch 1:15:00 → 1:50:47
-- [L17: VLIW and Systolic Array Architectures](https://www.youtube.com/watch?v=QvT_9vznrpg) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 50 min
+- [L16: Advanced Branch Prediction](https://www.youtube.com/watch?v=d4SSiWvNnpM) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 51 min
+- [L17: VLIW and Systolic Array Architectures](https://www.youtube.com/watch?v=QvT_9vznrpg) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 53 min · watch 0:00 → 53:00
 
-*2 h 25 min of video this week (≈ 1 h 56 min at 1.25×)*
+*2 h 44 min of video this week (≈ 2 h 11 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
 - **Do:** Code a 2-bit saturating-counter predictor and a gshare predictor in Python; run them on a branch trace.
@@ -856,10 +867,10 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 
 #### Week 51 · part 13 of 18
 
+- [L17: VLIW and Systolic Array Architectures](https://www.youtube.com/watch?v=QvT_9vznrpg&t=3180s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 57 min · watch 53:00 → 1:49:39
 - [L18: SIMD Architectures](https://www.youtube.com/watch?v=GhFI92OD-Fo) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 51 min
-- [L18b: Decoupled Access-Execute](https://www.youtube.com/watch?v=5IoJe-BWpZk) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 12 min
 
-*2 h 3 min of video this week (≈ 1 h 38 min at 1.25×)*
+*2 h 48 min of video this week (≈ 2 h 14 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
 - **Do:** Explain SIMD vs. SIMT in your own words in 5 lines.
@@ -868,10 +879,10 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 
 #### Week 52 · part 14 of 18
 
+- [L18b: Decoupled Access-Execute](https://www.youtube.com/watch?v=5IoJe-BWpZk) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 12 min
 - [L19: GPU Architectures](https://www.youtube.com/watch?v=gy6brWRgrnM) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 52 min
-- [L20: GPU Arch. II & Memory Overview and Technology](https://www.youtube.com/watch?v=f4O6vcXCZx8) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 49 min · watch 0:00 → 49:00
 
-*2 h 41 min of video this week (≈ 2 h 9 min at 1.25×)*
+*2 h 4 min of video this week (≈ 1 h 39 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
 
@@ -879,10 +890,10 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 
 #### Week 53 · part 15 of 18
 
-- [L20: GPU Arch. II & Memory Overview and Technology](https://www.youtube.com/watch?v=f4O6vcXCZx8&t=2940s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 2 min · watch 49:00 → 1:51:12
-- [L21:Memory Organization, Technology, Hierarchy & Caches](https://www.youtube.com/watch?v=wTz-d6XiB_Y) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 51 min
+- [L20: GPU Arch. II & Memory Overview and Technology](https://www.youtube.com/watch?v=f4O6vcXCZx8) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 51 min
+- [L21:Memory Organization, Technology, Hierarchy & Caches](https://www.youtube.com/watch?v=wTz-d6XiB_Y) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 2 min · watch 0:00 → 1:02:00
 
-*2 h 53 min of video this week (≈ 2 h 18 min at 1.25×)*
+*2 h 53 min of video this week (≈ 2 h 19 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
 
@@ -890,10 +901,10 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 
 #### Week 54 · part 16 of 18
 
+- [L21:Memory Organization, Technology, Hierarchy & Caches](https://www.youtube.com/watch?v=wTz-d6XiB_Y&t=3720s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 49 min · watch 1:02:00 → 1:50:43
 - [L22: Caches](https://www.youtube.com/watch?v=EjjbMfHPkbg) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 51 min
-- [L23: Caches II and Prefetching](https://www.youtube.com/watch?v=eQiN4tetvHA) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 46 min · watch 0:00 → 46:00
 
-*2 h 37 min of video this week (≈ 2 h 5 min at 1.25×)*
+*2 h 39 min of video this week (≈ 2 h 7 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
 
@@ -901,11 +912,10 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 
 #### Week 55 · part 17 of 18
 
-- [L23: Caches II and Prefetching](https://www.youtube.com/watch?v=eQiN4tetvHA&t=2760s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 3 min · watch 46:00 → 1:48:46
+- [L23: Caches II and Prefetching](https://www.youtube.com/watch?v=eQiN4tetvHA) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 49 min
 - [L23b: Multi-Core Issues in Caching](https://www.youtube.com/watch?v=ohdoVff7vvY) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 31 min
-- [L24: Virtual Memory](https://www.youtube.com/watch?v=1y6qVksP2JI) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 4 min · watch 0:00 → 1:04:00
 
-*2 h 38 min of video this week (≈ 2 h 6 min at 1.25×)*
+*2 h 20 min of video this week (≈ 1 h 52 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
 - **Do:** Do the cache homework: compute hit rates for direct-mapped vs. 2-way caches on an access pattern.
@@ -914,10 +924,10 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 
 #### Week 56 · part 18 of 18
 
-- [L24: Virtual Memory](https://www.youtube.com/watch?v=1y6qVksP2JI&t=3840s) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 44 min · watch 1:04:00 → 1:47:47
+- [L24: Virtual Memory](https://www.youtube.com/watch?v=1y6qVksP2JI) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 48 min
 - [L25: Prefetching II, Processing-in-Memory, Parting Thoughts](https://www.youtube.com/watch?v=1IRxEbktmFk) — ETH Zürich · Digital Design & Comp. Arch. 2025 · 1 h 53 min
 
-*2 h 37 min of video this week (≈ 2 h 5 min at 1.25×)*
+*3 h 41 min of video this week (≈ 2 h 57 min at 1.25×)*
 
 - **Do:** Do the homework problems for this week’s lectures on the ETH course page.
 - **Do:** Walk through a 2-level page-table translation and a TLB miss by hand.
@@ -930,9 +940,10 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 
 #### Week 57 · part 1 of 2
 
-- [Lecture 31: Speculation](https://www.youtube.com/watch?v=tyYOsCpbK0E) — ETH Zürich · Computer Architecture 2025 · 1 h 43 min · watch 0:00 → 1:43:00
+- [A New Golden Age for Computer Architecture — Hennessy & Patterson, Turing Award Lecture](https://www.youtube.com/watch?v=3LVeEjsn8Ts) — Association for Computing Machinery (ACM) · 1 h 20 min
+- [Lecture 31: Speculation](https://www.youtube.com/watch?v=tyYOsCpbK0E) — ETH Zürich · Computer Architecture 2025 · 1 h 3 min · watch 0:00 → 1:03:00
 
-*1 h 43 min of video this week (≈ 1 h 22 min at 1.25×)*
+*2 h 23 min of video this week (≈ 1 h 54 min at 1.25×)*
 
 - **Do:** Re-watch DDCA L14–L16 notes. Summarise superscalar issue, register renaming, ROB and precise exceptions on one page.
 
@@ -940,9 +951,9 @@ _The Problem Solving sessions (L26–L31 in the playlist) are optional exam prac
 
 #### Week 58 · part 2 of 2
 
-- [Lecture 31: Speculation](https://www.youtube.com/watch?v=tyYOsCpbK0E&t=6180s) — ETH Zürich · Computer Architecture 2025 · 1 h 43 min · watch 1:43:00 → 3:25:47
+- [Lecture 31: Speculation](https://www.youtube.com/watch?v=tyYOsCpbK0E&t=3780s) — ETH Zürich · Computer Architecture 2025 · 2 h 23 min · watch 1:03:00 → 3:25:47
 
-*1 h 43 min of video this week (≈ 1 h 22 min at 1.25×)*
+*2 h 23 min of video this week (≈ 1 h 54 min at 1.25×)*
 
 - **Do:** Extend your Python predictors with a tournament (hybrid) predictor and compare accuracy. Deliverable for Course 2: a one-page diagram of a modern OoO core you can explain end to end.
 
@@ -1545,9 +1556,9 @@ Each block builds on the RV32I core you finished in Course 4: by the end it has 
 - [Lecture 8a: SRAM - Introduction](https://www.youtube.com/watch?v=Ji2Tu7Oktaw) — Adi Teman · Digital Integrated Circuits · 20 min
 - [Lecture 8b: The 6T SRAM Bitcell](https://www.youtube.com/watch?v=P78GNkk_00s) — Adi Teman · Digital Integrated Circuits · 23 min
 - [Lecture 8c: 6T SRAM Operation](https://www.youtube.com/watch?v=leosGXihlVI) — Adi Teman · Digital Integrated Circuits · 23 min
-- [Lecture 11c: Dynamic RAM (DRAM)](https://www.youtube.com/watch?v=mFF5bd_7dlw) — Adi Teman · Digital Integrated Circuits · 19 min
+- [Lecture 11b: Read Only Memory (ROM)](https://www.youtube.com/watch?v=jhgiGfb6-ew) — Adi Teman · Digital Integrated Circuits · 16 min
 
-*2 h 1 min of video this week (≈ 1 h 36 min at 1.25×)*
+*1 h 58 min of video this week (≈ 1 h 34 min at 1.25×)*
 
 - **Do:** Draw a 6T SRAM cell and explain read stability vs. write ability. Write a byte-enabled synchronous SRAM model in Verilog.
 
@@ -1555,12 +1566,13 @@ Each block builds on the RV32I core you finished in Course 4: by the end it has 
 
 #### Week 95 · part 2 of 3
 
+- [Lecture 11c: Dynamic RAM (DRAM)](https://www.youtube.com/watch?v=mFF5bd_7dlw) — Adi Teman · Digital Integrated Circuits · 19 min
 - [Lecture 11d: Non-Volatile Memory (NVM)](https://www.youtube.com/watch?v=Vxo66KoyxNM) — Adi Teman · Digital Integrated Circuits · 22 min
 - [How do SSDs work? (NAND flash inside)](https://www.youtube.com/watch?v=5Mh3o886qpg) — Branch Education · 18 min
 - [The Special Memory Powering the AI Revolution](https://www.youtube.com/watch?v=yAw63F1W_Us) — Asianometry · 13 min
-- [Lecture 16: Flash Memory and Solid-State Drives](https://www.youtube.com/watch?v=3QxunKWbNiI) — ETH Zürich · Computer Architecture 2025 · 59 min · watch 0:00 → 59:00
+- [Lecture 16: Flash Memory and Solid-State Drives](https://www.youtube.com/watch?v=3QxunKWbNiI) — ETH Zürich · Computer Architecture 2025 · 49 min · watch 0:00 → 49:00
 
-*1 h 52 min of video this week (≈ 1 h 30 min at 1.25×)*
+*2 h 1 min of video this week (≈ 1 h 37 min at 1.25×)*
 
 - **Do:** DRAM: sketch activate → read → precharge and look up tRCD, CL and tRP for one DDR4 or DDR5 part. Explain why DRAM needs refresh.
 
@@ -1568,9 +1580,9 @@ Each block builds on the RV32I core you finished in Course 4: by the end it has 
 
 #### Week 96 · part 3 of 3
 
-- [Lecture 16: Flash Memory and Solid-State Drives](https://www.youtube.com/watch?v=3QxunKWbNiI&t=3540s) — ETH Zürich · Computer Architecture 2025 · 1 h 51 min · watch 59:00 → 2:50:22
+- [Lecture 16: Flash Memory and Solid-State Drives](https://www.youtube.com/watch?v=3QxunKWbNiI&t=2940s) — ETH Zürich · Computer Architecture 2025 · 2 h 1 min · watch 49:00 → 2:50:22
 
-*1 h 51 min of video this week (≈ 1 h 29 min at 1.25×)*
+*2 h 1 min of video this week (≈ 1 h 37 min at 1.25×)*
 
 - **Do:** Flash and HBM: make a table comparing DDR5, GDDR6, HBM3 and NAND flash (bandwidth, latency, capacity, interface width).
 

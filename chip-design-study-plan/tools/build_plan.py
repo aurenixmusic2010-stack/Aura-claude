@@ -137,6 +137,13 @@ def pack(items, n):
             close()
     return weeks
 
+def after(items, key, extra):
+    """Insert extra videos right after the video whose title starts with key (or whose id is key)."""
+    for i, it in enumerate(items):
+        if it['id'] == key or it['t'].startswith(key):
+            return items[:i + 1] + extra + items[i + 1:]
+    raise KeyError(key)
+
 PHASES, WEEKS = [], []
 
 def phase(key, title, course, level, deliverable, intro):
@@ -198,13 +205,17 @@ def n2t(name, unit, prefix):
         if m and m.group(1) in unit:
             out.append(item(vid))
     return out
-block('Part I · Boolean logic & gates (Project 1)', n2t('n2t1', ['0', '1'], ''), 2,
-      ['Install the Nand2Tetris software (Java) and run the Hardware Simulator. Start Project 1: Not, And, Or, Xor, Mux, DMux.',
+block('Part I · Boolean logic & gates (Project 1)',
+      after(n2t('n2t1', ['0', '1'], ''), 'Unit 1.3', [item('FKvnmxte98A'), item('vOFeSu6Zr94')]), 2,
+      ['Install the Nand2Tetris software (Java) and run the Hardware Simulator. Before coding the Mux, write its truth table and draw a 4:1 mux built from three 2:1 muxes. Start Project 1: Not, And, Or, Xor, Mux, DMux.',
        'Finish Project 1: the 16-bit and multi-way chips (Not16, And16, Or16, Mux16, Or8Way, Mux4Way16, Mux8Way16, DMux4Way, DMux8Way). All tests pass.'], links=N2)
-block('Part I · Boolean arithmetic & the ALU (Project 2)', n2t('n2t1', ['2'], ''), 2,
+block('Part I · Boolean arithmetic & the ALU (Project 2)',
+      after(after(n2t('n2t1', ['2'], ''), 'Unit 2.2', [item('aLUY-s7LSns'), item('RK3P9L2ZXk4'), item('Z_DYRgtAXfw'), item('NO7Gt8IDSGA')]),
+            'Unit 2.3', P('cs61c_fa20', '75')), 2,
       ['Project 2: HalfAdder, FullAdder, Add16, Inc16.',
        'Project 2: the Hack ALU. Explain to yourself how the six control bits produce all 18 functions.'])
-block('Part I · Memory (Project 3)', n2t('n2t1', ['3'], ''), 2,
+block('Part I · Memory (Project 3)',
+      after(n2t('n2t1', ['3'], ''), 'Unit 3.3', [item('1GREaNW21XM'), item('BA12Z7gQ4P0', task='RAM vs ROM: explain in two lines why the Hack computer keeps its program in ROM and its data in RAM, and how a ROM can stand in for any truth table.')]), 2,
       ['Project 3a: Bit, Register, RAM8, RAM64.',
        'Project 3b: RAM512, RAM4K, RAM16K and the program counter (PC).'])
 block('Part I · Machine language (Project 4)', n2t('n2t1', ['4'], ''), 2,
@@ -249,7 +260,7 @@ phase('eth', 'ETH Zürich: digital design & computer architecture', 'Course 2 ·
 ETH = [L('Course page with slides, homework and past exams', 'https://safari.ethz.ch/digitaltechnik/spring2025/'),
        L('Full lecture playlist', 'https://www.youtube.com/playlist?list=PL5Q2soXY2Zi9Eo29LMgKVcaydS7V1zZW3')]
 block('Digital design & computer architecture (DDCA)',
-      P('ddca25', '1-3,5,7-31', {
+      after(P('ddca25', '1-3,5,7-31', {
           3: 'Draw a timing diagram of a D latch versus a D flip-flop for the same input.',
           7: 'Write one combinational and one sequential module in Verilog (a preview of Course 3).',
           8: 'Compute the maximum clock frequency of a small circuit from its setup time and propagation delays.',
@@ -261,11 +272,12 @@ block('Digital design & computer architecture (DDCA)',
           22: 'Explain SIMD vs. SIMT in your own words in 5 lines.',
           28: 'Do the cache homework: compute hit rates for direct-mapped vs. 2-way caches on an access pattern.',
           30: 'Walk through a 2-level page-table translation and a TLB miss by hand.',
-      }), 18,
+      }), 'o2YvlUCv9d4', [item('g16wZWKcao4', task='RISC vs CISC: list four differences, then compare one x86 add-to-memory instruction with the RISC-V load/add/store sequence that does the same job.')]), 18,
       ['Do the homework problems for this week’s lectures on the ETH course page.'] * 18, links=ETH,
       note='The Problem Solving sessions (L26–L31 in the playlist) are optional exam practice.')
 block('Advanced CPUs: speculation & branch prediction',
-      [item('tyYOsCpbK0E', src='ETH Zürich · Computer Architecture 2025')], 2,
+      [item('3LVeEjsn8Ts', title='A New Golden Age for Computer Architecture — Hennessy & Patterson, Turing Award Lecture'),
+       item('tyYOsCpbK0E', src='ETH Zürich · Computer Architecture 2025')], 2,
       ['Re-watch DDCA L14–L16 notes. Summarise superscalar issue, register renaming, ROB and precise exceptions on one page.',
        'Extend your Python predictors with a tournament (hybrid) predictor and compare accuracy. Deliverable for Course 2: a one-page diagram of a modern OoO core you can explain end to end.'],
       links=[L('ETH Computer Architecture Fall 2025 course page', 'https://safari.ethz.ch/architecture/fall2025/')])
@@ -346,7 +358,7 @@ phase('deep', 'Deep dives: memory, multicore, I/O & SoC, reliability, security',
       'You have covered the checklist topics that the eight courses only touch on: memory technologies, cache coherence, multicore, I/O, SoC integration, reliability and hardware security.',
       'Each block builds on the RV32I core you finished in Course 4: by the end it has memory-mapped peripherals, interrupts and ECC.')
 block('Memory technologies: SRAM, DRAM, flash, HBM',
-      [item('7J7X7aZvMXQ')] + P('teman_dic', '34-36,53,54') + [item('5Mh3o886qpg'), item('yAw63F1W_Us'),
+      [item('7J7X7aZvMXQ')] + P('teman_dic', '34-36,52-54') + [item('5Mh3o886qpg'), item('yAw63F1W_Us'),
        item('3QxunKWbNiI', src='ETH Zürich · Computer Architecture 2025')], 3,
       ['Draw a 6T SRAM cell and explain read stability vs. write ability. Write a byte-enabled synchronous SRAM model in Verilog.',
        'DRAM: sketch activate → read → precharge and look up tRCD, CL and tRP for one DDR4 or DDR5 part. Explain why DRAM needs refresh.',

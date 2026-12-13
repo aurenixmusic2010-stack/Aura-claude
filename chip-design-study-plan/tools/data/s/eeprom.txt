@@ -1,0 +1,5 @@
+BA12Z7gQ4P0 | Using an EEPROM to replace combinational logic | 25:22 | Ben Eater
+K88pgWhEb1M | Build an Arduino EEPROM programmer | 57:30 | Ben Eater
+JUVt_KYAp-I | Reprogramming CPU microcode with an Arduino | 31:14 | Ben Eater
+69mn1SdyKpc | Testing my Ben Eater inspired EEPROM programmer - part 2 | 16:25 | Jos van den Enden
+uqY3FMuMuRo | World's worst video card? The exciting conclusion | 24:23 | Ben Eater
