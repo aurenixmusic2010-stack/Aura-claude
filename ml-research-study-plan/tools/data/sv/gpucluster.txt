@@ -1,0 +1,6 @@
+rfu5FwncZ6s | Building a GPU cluster for AI | 56:20 | Lambda
+7Lr8aTILCUk | What Is an AI Networking Fabric? GPU Clusters, RDMA, InfiniBand & NVLink Explained | 9:29 | The Network Fixer
+N5AJJ0tAoxc | Inside a NEW AI Cluster - Tour with NVIDIA B200 | 15:14 | ServeTheHome
+9eZUW98oYdk | InfiniBand vs Ethernet, Who Will Win the AI Data Center Battle? | 3:48 | QSFPTEK
+o9xAU7KWbvI | How to Design a GPU Cluster for AI Training - The Deep Learning System Design Interview | 8:05 | AI Academy 
+nV3xJ6zXQeg | Inside Modern AI Data Centers | GPU Clusters and How Large-Scale AI Infrastructure Works | Uplatz | 9:35 | Uplatz

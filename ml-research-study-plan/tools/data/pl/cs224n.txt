@@ -1,0 +1,23 @@
+01 | DzpHeXVSC5I | Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 1 - Intro and Word Vectors | 1:20:17 | NA
+02 | nBor4jfWetQ | Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 2 - Word Vectors and Language Models | 1:19:12 | NA
+03 | HnliVHU2g9U | Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 3 - Backpropagation, Neural Network | 1:13:27 | NA
+04 | KVKvde-_MYc | Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 4 - Dependency Parsing | 1:18:57 | NA
+05 | fyc0Jzr74y4 | Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 5 - Recurrent Neural Networks | 1:18:52 | NA
+06 | Ba6Fn1-Jsfw | Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 6 - Sequence to Sequence Models | 1:17:09 | NA
+07 | J7ruSOIzhrE | Stanford CS224N: NLP w/ DL | Spring 2024 | Lecture 7 - Attention, Final Projects and LLM Intro | 1:17:44 | NA
+08 | LWMzyfvuehA | Stanford CS224N NLP with Deep Learning | 2023 | Lecture 8 - Self-Attention and Transformers | 1:17:04 | NA
+09 | DGfCRXuNA2w | Stanford CS224N NLP with Deep Learning | 2023 | Lecture 9 - Pretraining | 1:18:46 | NA
+10 | N9L32bFieEY | Stanford CS224N NLP with Deep Learning | 2023 | Lecture 11 - Natural Language Generation | 1:18:25 | NA
+11 | 35X6zlhoCy4 | Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 10 - Post-training by Archit Sharma | 1:19:42 | NA
+12 | TO0CqzqiArM | Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 11 - Benchmarking by Yann Dubois | 1:24:24 | NA
+13 | UVX7SYGCKkA | Stanford CS224N: NLP w/ DL | Spring 2024 | Lecture 12 - Efficient Training, Shikhar Murty | 1:02:32 | NA
+14 | tfVgHsKpRC8 | Stanford CS224N: NLP w/ DL| Spring 2024 | Lecture 13 - Brain-Computer Interfaces, Chaofei Fan | 1:12:49 | NA
+15 | I0tj4Y7xaOQ | Stanford CS224N: NLP w/ DL | Spring 2024 | Lecture 14 - Reasoning and Agents by Shikhar Murty | 1:03:42 | NA
+16 | dnF463_Ar9I | Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 15 - After DPO by Nathan Lambert | 1:08:57 | NA
+17 | S8d-7v3f5MQ | Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 16 - ConvNets and TreeRNNs | 1:11:56 | NA
+18 | NxH0Y78xcF4 | Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 18 - NLP, Linguistics, Philosophy | 1:16:27 | NA
+19 | 5vfIT5LOkR0 | Stanford CS224N NLP with Deep Learning | 2023 | Lecture 16 - Multimodal Deep Learning, Douwe Kiela | 1:18:23 | NA
+20 | cd3pRpEtjLs | Stanford CS224N NLP with Deep Learning | 2023 | Lec. 19 - Model Interpretability & Editing, Been Kim | 1:11:42 | NA
+21 | 8j4wpU98Q74 | Stanford CS224N NLP with Deep Learning | 2023 | Python Tutorial, Manasi Sharma | 47:14 | NA
+22 | Uv0AIRr3ptg | Stanford CS224N NLP with Deep Learning | 2023 | PyTorch Tutorial,  Drew Kaul | 47:01 | NA
+23 | b80by3Xk_A8 | Stanford CS224N NLP with Deep Learning | 2023 | Hugging Face Tutorial, Eric Frankel | 47:57 | NA

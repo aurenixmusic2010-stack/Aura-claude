@@ -1,0 +1,12 @@
+01 | WUvTyaaNkzM | The essence of calculus | 17:05 | NA
+02 | 9vKqVkMQHKk | The paradox of the derivative | Chapter 2, Essence of calculus | 16:50 | NA
+03 | S0_qX4VJhMQ | Derivative formulas through geometry | Chapter 3, Essence of calculus | 17:34 | NA
+04 | YG15m2VwSjA | Visualizing the chain rule and product rule | Chapter 4, Essence of calculus | 15:56 | NA
+05 | m2MIpDrF7Es | What's so special about Euler's number e? | Chapter 5, Essence of calculus | 13:50 | NA
+06 | qb40J4N1fa4 | Implicit differentiation, what's going on here? | Chapter 6, Essence of calculus | 15:34 | NA
+07 | kfF40MiS7zA | Limits, L'Hôpital's rule, and epsilon delta definitions | Chapter 7, Essence of calculus | 18:27 | NA
+08 | rfG8ce4nNh0 | Integration and the fundamental theorem of calculus | Chapter 8, Essence of calculus | 20:46 | NA
+09 | FnJqaIESC2s | What does area have to do with slope? | Chapter 9, Essence of calculus | 12:39 | NA
+10 | BLkz5LGWihw | Higher order derivatives | Chapter 10, Essence of calculus | 5:39 | NA
+11 | 3d6DsjIBzJ4 | Taylor series | Chapter 11, Essence of calculus | 22:20 | NA
+12 | CfW845LNObM | The other way to visualize derivatives | Chapter 12, Essence of calculus | 14:26 | NA

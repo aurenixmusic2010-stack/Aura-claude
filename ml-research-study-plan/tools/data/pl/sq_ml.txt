@@ -1,0 +1,106 @@
+001 | Gv9_4yMHFhI | A Gentle Introduction to Machine Learning | 12:45 | StatQuest with Josh Starmer
+002 | fSytzGwwBVw | Machine Learning Fundamentals: Cross Validation | 6:05 | StatQuest with Josh Starmer
+003 | Kdsp6soqA7o | Machine Learning Fundamentals: The Confusion Matrix | 7:13 | StatQuest with Josh Starmer
+004 | vP06aMoz4v8 | Machine Learning Fundamentals: Sensitivity and Specificity | 11:47 | StatQuest with Josh Starmer
+005 | PWvfrTgaPBI | The Sensitivity, Specificity, Precision, Recall Sing-a-Long!!! | 42 | StatQuest with Josh Starmer
+006 | EuBBz3bI-aA | Machine Learning Fundamentals: Bias and Variance | 6:36 | StatQuest with Josh Starmer
+007 | YtebGVx-Fxw | Entropy (for data science) Clearly Explained!!! | 16:35 | StatQuest with Josh Starmer
+008 | eJIp_mgVLwE | Mutual Information, Clearly Explained!!! | 16:14 | StatQuest with Josh Starmer
+009 | PaFPbb66DxQ | The Main Ideas of Fitting a Line to Data (The Main Ideas of Least Squares and Linear Regression.) | 9:22 | StatQuest with Josh Starmer
+010 | 7ArmBVF2dCs | Linear Regression, Clearly Explained!!! | 27:27 | StatQuest with Josh Starmer
+011 | zITIFTsivN8 | Multiple Regression, Clearly Explained!!! | 5:25 | StatQuest with Josh Starmer
+012 | NF5_btOaCig | Using Linear Models for t-tests and ANOVA, Clearly Explained!!! | 11:38 | StatQuest with Josh Starmer
+013 | CqLGvwi-5Pc | Design Matrices For Linear Models, Clearly Explained!!! | 14:40 | StatQuest with Josh Starmer
+014 | ARfXDSkQf1Y | Odds and Log(Odds), Clearly Explained!!! | 11:31 | StatQuest with Josh Starmer
+015 | 8nm0G-1uJzA | Odds Ratios and Log(Odds Ratios), Clearly Explained!!! | 16:20 | StatQuest with Josh Starmer
+016 | yIYKR4sgzI8 | StatQuest: Logistic Regression | 8:48 | StatQuest with Josh Starmer
+017 | vN5cNN2-HWE | Logistic Regression Details Pt1: Coefficients | 19:02 | StatQuest with Josh Starmer
+018 | BfKanl1aSG0 | Logistic Regression Details Pt 2: Maximum Likelihood | 10:23 | StatQuest with Josh Starmer
+019 | xxFYro8QuXA | Logistic Regression Details Pt 3: R-squared and p-value | 15:25 | StatQuest with Josh Starmer
+020 | 9T0wlKdew6I | Saturated Models and Deviance | 18:40 | StatQuest with Josh Starmer
+021 | C4N3_XJJ-jU | Logistic Regression in R, Clearly Explained!!!! | 17:15 | StatQuest with Josh Starmer
+022 | JC56jS2gVUE | Deviance Residuals | 6:18 | StatQuest with Josh Starmer
+023 | 4jRBRDbJemM | ROC and AUC, Clearly Explained! | 16:17 | StatQuest with Josh Starmer
+024 | qcvAqAH60Yw | ROC and AUC in R | 15:13 | StatQuest with Josh Starmer
+025 | Q81RR3yKn30 | Regularization Part 1: Ridge (L2) Regression | 20:27 | StatQuest with Josh Starmer
+026 | NGf0voTMlcs | Regularization Part 2: Lasso (L1) Regression | 8:19 | StatQuest with Josh Starmer
+027 | Xm2C_gTAl8c | Ridge vs Lasso Regression, Visualized!!! | 9:06 | StatQuest with Josh Starmer
+028 | 1dKRdX9bfIo | Regularization Part 3: Elastic Net Regression | 5:19 | StatQuest with Josh Starmer
+029 | ctmNq7FgbvI | Ridge, Lasso and Elastic-Net Regression in R | 17:51 | StatQuest with Josh Starmer
+030 | FgakZw6K1QQ | StatQuest: Principal Component Analysis (PCA), Step-by-Step | 21:58 | StatQuest with Josh Starmer
+031 | HMOI_lkzW08 | StatQuest: PCA main ideas in only 5 minutes!!! | 6:05 | StatQuest with Josh Starmer
+032 | oRvgq966yZg | StatQuest: PCA - Practical Tips | 8:20 | StatQuest with Josh Starmer
+033 | 0Jp4gsfOLMs | StatQuest: PCA in R | 8:57 | StatQuest with Josh Starmer
+034 | Lsue2gEM9D0 | StatQuest: PCA in Python | 11:37 | StatQuest with Josh Starmer
+035 | azXCzI57Yfc | StatQuest: Linear Discriminant Analysis (LDA) clearly explained. | 15:12 | StatQuest with Josh Starmer
+036 | i4iUvjsGCMc | Bam!!! Clearly Explained!!! | 2:49 | StatQuest with Josh Starmer
+037 | GEn-_dAyYME | StatQuest: MDS and PCoA | 8:18 | StatQuest with Josh Starmer
+038 | pGAUHhLYp5Q | StatQuest: MDS and PCoA in R | 7:45 | StatQuest with Josh Starmer
+039 | NEaUSP4YerM | StatQuest: t-SNE, Clearly Explained | 11:48 | StatQuest with Josh Starmer
+040 | 7xHsRkOdVwo | StatQuest: Hierarchical Clustering | 11:19 | StatQuest with Josh Starmer
+041 | 4b5d3muPQmA | StatQuest: K-means clustering | 8:30 | StatQuest with Josh Starmer
+042 | RDZUdRSDOok | Clustering with DBSCAN, Clearly Explained!!! | 9:30 | StatQuest with Josh Starmer
+043 | HVXime0nQeI | StatQuest: K-nearest neighbors, Clearly Explained | 5:30 | StatQuest with Josh Starmer
+044 | O2L2Uv9pdDA | Naive Bayes, Clearly Explained!!! | 15:12 | StatQuest with Josh Starmer
+045 | H3EjCKtlVog | Gaussian Naive Bayes, Clearly Explained!!! | 9:26 | StatQuest with Josh Starmer
+046 | _L39rN6gz7Y | Decision and Classification Trees, Clearly Explained!!! | 18:08 | StatQuest with Josh Starmer
+047 | wpNl-JwwplA | StatQuest: Decision Trees, Part 2 - Feature Selection and Missing Data | 5:16 | StatQuest with Josh Starmer
+048 | g9c66TUylZ4 | Regression Trees, Clearly Explained!!! | 22:33 | StatQuest with Josh Starmer
+049 | D0efHEJsfHo | How to Prune Regression Trees, Clearly Explained!!! | 16:15 | StatQuest with Josh Starmer
+050 | 589nCGeWG1w | One-Hot, Label, Target and K-Fold Target Encoding, Clearly Explained!!! | 15:23 | StatQuest with Josh Starmer
+051 | q90UDEgYqeI | Classification Trees in Python from Start to Finish | 1:06:24 | StatQuest with Josh Starmer
+052 | J4Wdy0Wc_xQ | StatQuest: Random Forests Part 1 - Building, Using and Evaluating | 9:54 | StatQuest with Josh Starmer
+053 | mIlw5j3WyVk | StatQuest: Random Forests Part 2: Missing data and clustering | 10:48 | StatQuest with Josh Starmer
+054 | 6EXPYzbfLCE | StatQuest: Random Forests in R | 15:10 | StatQuest with Josh Starmer
+055 | wl1myxrtQHQ | The Chain Rule, Clearly Explained!!! | 18:24 | StatQuest with Josh Starmer
+056 | sDv4f4s2SB8 | Gradient Descent, Step-by-Step | 23:54 | StatQuest with Josh Starmer
+057 | vMh0zPT0tLI | Stochastic Gradient Descent, Clearly Explained!!! | 10:53 | StatQuest with Josh Starmer
+058 | LsK-xG1cLYA | AdaBoost, Clearly Explained | 20:54 | StatQuest with Josh Starmer
+059 | 3CC4N4z3GJc | Gradient Boost Part 1 (of 4): Regression Main Ideas | 15:52 | StatQuest with Josh Starmer
+060 | 2xudPOBz-vs | Gradient Boost Part 2 (of 4): Regression Details | 26:46 | StatQuest with Josh Starmer
+061 | jxuNLH5dXCs | Gradient Boost Part 3 (of 4): Classification | 17:03 | StatQuest with Josh Starmer
+062 | StWY5QWMXCw | Gradient Boost Part 4 (of 4): Classification Details | 37:00 | StatQuest with Josh Starmer
+063 | W4sYsXGeCls | Troll 2, Clearly Explained!!! | 5:06 | StatQuest with Josh Starmer
+064 | OtD8wVaFm6E | XGBoost Part 1 (of 4): Regression | 25:46 | StatQuest with Josh Starmer
+065 | 8b1JEDvenQU | XGBoost Part 2 (of 4): Classification | 25:18 | StatQuest with Josh Starmer
+066 | ZVFeW798-2I | XGBoost Part 3 (of 4): Mathematical Details | 27:24 | StatQuest with Josh Starmer
+067 | oRrKeUCEbq8 | XGBoost Part 4 (of 4): Crazy Cool Optimizations | 24:27 | StatQuest with Josh Starmer
+068 | GrJP9FLV3FE | XGBoost in Python from Start to Finish | 56:43 | StatQuest with Josh Starmer
+069 | KXOTSkPL2X4 | CatBoost Part 1: Ordered Target Encoding | 8:32 | StatQuest with Josh Starmer
+070 | 3Bg2XRFOTzg | CatBoost Part 2: Building and Using Trees | 16:16 | StatQuest with Josh Starmer
+071 | e9U0QAFbfLI | Cosine Similarity, Clearly Explained!!! | 10:14 | StatQuest with Josh Starmer
+072 | efR1C6CvhmE | Support Vector Machines Part 1 (of 3): Main Ideas!!! | 20:32 | StatQuest with Josh Starmer
+073 | Toet3EiSFcM | Support Vector Machines Part 2: The Polynomial Kernel (Part 2 of 3) | 7:15 | StatQuest with Josh Starmer
+074 | Qc5IyLW_hns | Support Vector Machines Part 3: The Radial (RBF) Kernel (Part 3 of 3) | 15:52 | StatQuest with Josh Starmer
+075 | 8A7L0GsBiLQ | Support Vector Machines in Python from Start to Finish. | 44:49 | StatQuest with Josh Starmer
+076 | CqOfi41LfDw | The Essential Main Ideas of Neural Networks | 18:54 | StatQuest with Josh Starmer
+077 | IN2XmBhILt4 | Neural Networks Pt. 2: Backpropagation Main Ideas | 17:34 | StatQuest with Josh Starmer
+078 | iyn2zdALii8 | Backpropagation Details Pt. 1: Optimizing 3 parameters simultaneously. | 18:32 | StatQuest with Josh Starmer
+079 | GKZoOHXGcLo | Backpropagation Details Pt. 2: Going bonkers with The Chain Rule | 13:09 | StatQuest with Josh Starmer
+080 | 68BZ5f7P94E | Neural Networks Pt. 3: ReLU In Action!!! | 8:58 | StatQuest with Josh Starmer
+081 | 83LYR-1IcjA | Neural Networks Pt. 4: Multiple Inputs and Outputs | 13:50 | StatQuest with Josh Starmer
+082 | KpKog-L9veg | Neural Networks Part 5: ArgMax and SoftMax | 14:03 | StatQuest with Josh Starmer
+083 | M59JElEPgIg | The SoftMax Derivative, Step-by-Step!!! | 7:13 | StatQuest with Josh Starmer
+084 | 6ArSys5qHAU | Neural Networks Part 6: Cross Entropy | 9:31 | StatQuest with Josh Starmer
+085 | xBEh66V9gZo | Neural Networks Part 7: Cross Entropy Derivatives and Backpropagation | 22:08 | StatQuest with Josh Starmer
+086 | HGwBXDKFk9I | Neural Networks Part 8: Image Classification with Convolutional Neural Networks (CNNs) | 15:24 | StatQuest with Josh Starmer
+087 | AsNTP8Kwu80 | Recurrent Neural Networks (RNNs), Clearly Explained!!! | 16:37 | StatQuest with Josh Starmer
+088 | YCzL96nL7j0 | Long Short-Term Memory (LSTM), Clearly Explained | 20:45 | StatQuest with Josh Starmer
+089 | viZrOnJclY0 | Word Embedding and Word2Vec, Clearly Explained!!! | 16:12 | StatQuest with Josh Starmer
+090 | L8HKweZIOmg | Sequence-to-Sequence (seq2seq) Encoder-Decoder Neural Networks, Clearly Explained!!! | 16:50 | StatQuest with Josh Starmer
+091 | PSs6nxngL6k | Attention for Neural Networks, Clearly Explained!!! | 15:51 | StatQuest with Josh Starmer
+092 | zxQyTK8quyY | Transformer Neural Networks, ChatGPT's foundation, Clearly Explained!!! | 36:15 | StatQuest with Josh Starmer
+093 | bQ5BoolX9Ag | Decoder-Only Transformers, ChatGPTs specific Transformer, Clearly Explained!!! | 36:45 | StatQuest with Josh Starmer
+094 | GDN649X_acE | Encoder-Only Transformers (like BERT) for RAG, Clearly Explained!!! | 18:52 | StatQuest with Josh Starmer
+095 | L35fFDpwIM4 | Tensors for Neural Networks, Clearly Explained!!! | 9:40 | StatQuest with Josh Starmer
+096 | ZTt9gsGcdDo | Essential Matrix Algebra for Neural Networks, Clearly Explained!!! | 30:01 | StatQuest with Josh Starmer
+097 | KphmOJnLAdI | The matrix math behind transformer neural networks, one step at a time!!! | 23:43 | StatQuest with Josh Starmer
+098 | FHdlXe1bSe4 | The StatQuest Introduction to PyTorch | 23:22 | StatQuest with Josh Starmer
+099 | khMzi6xPbuM | Introduction to Coding Neural Networks with PyTorch and Lightning | 20:43 | StatQuest with Josh Starmer
+100 | RHGiXPuo_pI | Long Short-Term Memory with PyTorch + Lightning | 33:24 | StatQuest with Josh Starmer
+101 | Qf06XDYXCXI | Word Embedding in PyTorch + Lightning | 32:02 | StatQuest with Josh Starmer
+102 | C9QSpl5nmrY | Coding a ChatGPT Like Transformer From Scratch in PyTorch | 31:11 | StatQuest with Josh Starmer
+103 | Z-T0iJEXiwM | Reinforcement Learning: Essential Concepts | 18:13 | StatQuest with Josh Starmer
+104 | 9hbQieQh7-o | Reinforcement Learning with Neural Networks: Essential Concepts | 24:00 | StatQuest with Josh Starmer
+105 | DVGmsnxB2UQ | Reinforcement Learning with Neural Networks: Mathematical Details | 25:01 | StatQuest with Josh Starmer
+106 | qPN_XZcJf_s | Reinforcement Learning with Human Feedback (RLHF), Clearly Explained!!! | 18:02 | StatQuest with Josh Starmer

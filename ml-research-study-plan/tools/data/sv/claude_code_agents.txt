@@ -1,0 +1,5 @@
+hUCn9ZnXujQ | Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM | 1:01:19 | AI Engineer
+mIIqpQvEkH8 | Build AI Agents From Scratch with JavaScript – Full Course | 3:04:44 | freeCodeCamp.org
+O9FEe7KJJOg | Build an AI Agent From Scratch in Python (Tool Loop, No API) | 5:41 | Code Projects
+doYxGYxLsQo | Build an Agent Loop from Scratch: FULL BUILD (Typescript, Ollama, AI SDK, pi-tui) | 1:38:48 | Joe Maddalone
+YtHdaXuOAks | Guide to Agentic AI – Build a Python Coding Agent with Gemini | 2:14:23 | freeCodeCamp.org

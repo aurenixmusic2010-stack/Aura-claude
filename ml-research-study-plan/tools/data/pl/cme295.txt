@@ -1,0 +1,9 @@
+1 | Ub3GoFaUcds | Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 1 - Transformer | 1:41:59 | Stanford Online
+2 | yT84Y5zCnaA | Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks | 1:47:20 | Stanford Online
+3 | Q5baLehv5So | Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 3 - Tranformers & Large Language Models | 1:48:45 | Stanford Online
+4 | VlA_jt_3Qc4 | Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 4 - LLM Training | 1:47:27 | Stanford Online
+5 | PmW_TMQ3l0I | Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 5 - LLM tuning | 1:47:42 | Stanford Online
+6 | k5Fh-UgTuCo | Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning | 1:47:10 | Stanford Online
+7 | h-7S6HNq0Vg | Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 7 - Agentic LLMs | 1:49:23 | Stanford Online
+8 | 8fNP4N46RRo | Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation | 1:49:25 | Stanford Online
+9 | Q86qzJ1K1Ss | Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 9 - Recap & Current Trends | 1:51:31 | Stanford Online

@@ -1,0 +1,6 @@
+Pwgpl9mKars | Intuitively Understanding the Cross Entropy Loss | 5:24 | Adian Liusie
+6ArSys5qHAU | Neural Networks Part 6: Cross Entropy | 9:31 | StatQuest with Josh Starmer
+Fv98vtitmiA | Cross-Entropy - Explained | 4:27 | DataMListic
+GlYgs6v2YfU | Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2 | 33:51 | 3Blue1Brown
+8mzZsAAclbA | What is Cross-Entropy Loss in Machine learning? | 4:31 | BlackBoard AI
+EJRFP3WmS6Q | Cross Entropy Loss Error Function - ML for beginners! | 11:15 | Python Simplified

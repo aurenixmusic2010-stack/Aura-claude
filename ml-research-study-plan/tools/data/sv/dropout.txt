@@ -1,0 +1,6 @@
+FDF_Q3_98GQ | Dropout in Neural Networks - Explained | 3:59 | DataMListic
+XmLYl17DbbA | Tutorial 9- Drop Out Layers in Multi Neural Network | 11:31 | Krish Naik
+lcI8ukTUEbo | Dropout Regularization | Deep Learning Tutorial 20 (Tensorflow2.0, Keras & Python) | 19:02 | codebasics
+kry2JghtMSY | What is Dropout Regularization | How is it different? | 5:36 | Mısra Turp
+D8PJAL-MZv8 | Dropout Regularization (C2W1L06) | 9:26 | DeepLearningAI
+ARq74QuavAo | Understanding Dropout (C2W1L07) | 7:05 | DeepLearningAI

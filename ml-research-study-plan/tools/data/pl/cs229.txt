@@ -1,0 +1,21 @@
+01 | jGwO_UgTS7I | Stanford CS229: Machine Learning Lecture 1 - Andrew Ng (Autumn 2018) | 1:15:20 | Stanford Online
+02 | 4b4MUYve_U8 | Stanford CS229: Machine Learning - Linear Regression and Gradient Descent |  Lecture 2 (Autumn 2018) | 1:18:17 | Stanford Online
+03 | het9HFqo1TQ | Locally Weighted & Logistic Regression | Stanford CS229: Machine Learning - Lecture 3 (Autumn 2018) | 1:19:34 | Stanford Online
+04 | iZTeva0WSTQ | Lecture 4 - Perceptron & Generalized Linear Model | Stanford CS229: Machine Learning (Autumn 2018) | 1:22:02 | Stanford Online
+05 | nt63k3bfXS0 | Lecture 5 - GDA & Naive Bayes | Stanford CS229: Machine Learning Andrew Ng (Autumn 2018) | 1:18:52 | Stanford Online
+06 | lDwow4aOrtg | Lecture 6 - Support Vector Machines | Stanford CS229: Machine Learning Andrew Ng (Autumn 2018) | 1:20:57 | Stanford Online
+07 | 8NYoQiRANpg | Lecture 7 - Kernels | Stanford CS229: Machine Learning Andrew Ng (Autumn 2018) | 1:20:25 | Stanford Online
+08 | rjbkWSTjHzM | Lecture 8 - Data Splits, Models & Cross-Validation | Stanford CS229: Machine Learning (Autumn 2018) | 1:23:26 | Stanford Online
+09 | iVOxMcumR4A | Discussion Section: Learning Theory | Stanford CS229: Machine Learning (Autumn 2018) | 1:26:03 | Stanford Online
+10 | wr9gUr-eWdA | Lecture 9 - Decision Trees and Ensemble Methods | Stanford CS229: Machine Learning (Autumn 2018) | 1:20:41 | Stanford Online
+11 | MfIjxPh6Pys | Lecture 10 - Introduction to Neural Networks | Stanford CS229: Machine Learning (Autumn 2018) | 1:20:14 | Stanford Online
+12 | zUazLXZZA2U | Lecture 11 - Backprop & Improving Neural Networks | Stanford CS229: Machine Learning (Autumn 2018) | 1:16:38 | Stanford Online
+13 | ORrStCArmP4 | Lecture 12 - Debugging ML Models and Error Analysis | Stanford CS229: Machine Learning (Autumn 2018) | 1:18:55 | Stanford Online
+14 | rVfZHWTwXSA | Lecture 13 - Expectation-Maximization Algorithms | Stanford CS229: Machine Learning (Autumn 2018) | 1:20:31 | Stanford Online
+15 | tw6cmL5STuY | Lecture 14 - EM Algorithm & Factor Analysis | Stanford CS229: Machine Learning Andrew Ng -Autumn2018 | 1:19:48 | Stanford Online
+16 | dyb_cFywuik | Lecture 15 - PCA and ICA | Stanford CS229: Machine Learning Andrew Ng - Autumn 2018 | 1:18:35 | Stanford Online
+17 | YQA9lLdLig8 | Lecture 16 - Independent Component Analysis & RL | Stanford CS229: Machine Learning (Autumn 2018) | 1:18:10 | Stanford Online
+18 | d5gaWTo6kDM | Lecture 17 - MDPs & Value/Policy Iteration | Stanford CS229: Machine Learning Andrew Ng (Autumn2018) | 1:19:14 | Stanford Online
+19 | QFu5nuc-S0s | Lecture 18 - Continous State MDP & Model Simulation | Stanford CS229: Machine Learning (Autumn 2018) | 1:20:15 | Stanford Online
+20 | 0rt2CsEQv6U | Lecture 19 - Reward Model & Linear Dynamical System | Stanford CS229: Machine Learning (Autumn 2018) | 1:21:07 | Stanford Online
+21 | pLhPQynL0tY | RL Debugging and Diagnostics | Stanford CS229: Machine Learning Andrew Ng - Lecture 20 (Autumn 2018) | 1:12:43 | Stanford Online

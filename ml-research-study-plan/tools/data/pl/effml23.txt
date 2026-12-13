@@ -1,0 +1,46 @@
+01 | 8gxsVVT-hAk | NA | NA | NA
+02 | rCFvPEQTxKI | EfficientML.ai Lecture 1 - Introduction (MIT 6.5940, Fall 2023) | 1:17:05 | NA
+03 | 6cAmS-_vEh8 | EfficientML.ai Lecture 1 - Introduction (MIT 6.5940, Fall 2023, Zoom recording) | 1:16:55 | NA
+04 | Q9bdjoVx_m4 | EfficientML.ai Lecture 2 - Basics of Neural Networks (MIT 6.5940, Fall 2023) | 1:10:36 | NA
+05 | ieg0RJb7TeI | EfficientML.ai Lecture 2 - Basics of Neural Networks (MIT 6.5940, Fall 2023, Zoom recording) | 1:12:15 | NA
+06 | w5WiUcDJosM | EfficientML.ai Lecture 3 - Pruning and Sparsity (Part I) (MIT 6.5940, Fall 2023) | 1:09:26 | NA
+07 | 95JFZPoHbgQ | EfficientML.ai Lecture 3 - Pruning and Sparsity (Part I) (MIT 6.5940, Fall 2023, Zoom recording) | 1:09:25 | NA
+08 | 3t9aGLLaCqs | EfficientML.ai Lecture 4 - Pruning and Sparsity (Part II) (MIT 6.5940, Fall 2023) | 1:17:48 | NA
+09 | sDJymyfAOKY | EfficientML.ai Lecture 4 - Pruning and Sparsity (Part II) (MIT 6.5940, Fall 2023, Zoom recording) | 1:17:42 | NA
+10 | TSc_BibWRhM | EfficientML.ai Lecture 5 - Quantization (Part I) (MIT 6.5940, Fall 2023) | 1:15:24 | NA
+11 | MK4k64vY3xo | EfficientML.ai Lecture 5 - Quantization (Part I) (MIT 6.5940, Fall 2023, Zoom recording) | 1:15:26 | NA
+12 | g-TzDApaE88 | EfficientML.ai Lecture 6 - Quantization (Part II) (MIT 6.5940, Fall 2023) | 1:14:40 | NA
+13 | n72ndSimkB8 | EfficientML.ai Lecture 6 - Quantization (Part II) (MIT 6.5940, Fall 2023, Zoom recording) | 1:10:33 | NA
+14 | gFi29IEHRGc | EfficientML.ai Lecture 7 - Neural Architecture Search (Part I) (MIT 6.5940, Fall 2023) | 1:14:17 | NA
+15 | W84MKJSg90A | EfficientML.ai Lecture 7 - Neural Architecture Search (Part I) (MIT 6.5940, Fall 2023, Zoom) | 1:14:25 | NA
+16 | EFpGQoDQ7JI | EfficientML.ai Lecture 8 - Neural Architecture Search (Part II) (MIT 6.5940, Fall 2023) | 1:14:47 | NA
+17 | MOMc8KkGwCc | EfficientML.ai Lecture 8 - Neural Architecture Search (Part II) (MIT 6.5940, Fall 2023, Zoom) | 1:14:50 | NA
+18 | EkjVHToId7U | EfficientML.ai Lecture 9 - Knowledge Distillation (MIT 6.5940, Fall 2023) | 1:00:11 | NA
+19 | dSDW_c789zI | EfficientML.ai Lecture 9 - Knowledge Distillation (MIT 6.5940, Fall 2023, Zoom) | 1:00:11 | NA
+20 | l7RdJRYl7ZY | EfficientML.ai Lecture 10 - MCUNet: TinyML on Microcontrollers (MIT 6.5940, Fall 2023) | 1:00:46 | NA
+21 | zJ3ZDZXD_zw | EfficientML.ai Lecture 10 - MCUNet: TinyML on Microcontrollers (MIT 6.5940, Fall 2023, Zoom) | 1:00:49 | NA
+22 | HGsvWHqU29Y | EfficientML.ai Lecture 11 - TinyEngine and Parallel Processing (MIT 6.5940, Fall 2023) | 1:16:05 | NA
+23 | gGcbn0ISOJM | EfficientML.ai Lecture 11 - TinyEngine and Parallel Processing (MIT 6.5940, Fall 2023, Zoom) | 1:16:00 | NA
+24 | A12m85vbZro | EfficientML.ai Lecture 12 - Transformer and LLM (Part I) (MIT 6.5940, Fall 2023) | 1:17:49 | NA
+25 | mR4u6ZaCYe4 | EfficientML.ai Lecture 12 - Transformer and LLM (Part I) (MIT 6.5940, Fall 2023, Zoom) | 1:19:54 | NA
+26 | 7WeraZ0LLlg | EfficientML.ai Lecture 13 - Transformer and LLM (Part II) (MIT 6.5940, Fall 2023) | 1:17:03 | NA
+27 | caEDCA3Jo_4 | EfficientML.ai Lecture 13 - Transformer and LLM (Part II) (MIT 6.5940, Fall 2023, Zoom) | 1:17:03 | NA
+28 | QQY24LLww1A | EfficientML.ai Lecture 14 - Vision Transformer (MIT 6.5940, Fall 2023) | 1:14:19 | NA
+29 | fcmOYHd57Dk | EfficientML.ai Lecture 14 - Vision Transformer (MIT 6.5940, Fall 2023, Zoom) | 1:14:19 | NA
+30 | W3WwxI0M-hI | EfficientML.ai Lecture 15 - GAN, Video, and Point Cloud (MIT 6.5940, Fall 2023) | 1:08:10 | NA
+31 | WU7tpyesm68 | EfficientML.ai Lecture 15 - GAN, Video, and Point Cloud (MIT 6.5940, Fall 2023, Zoom) | 1:08:13 | NA
+32 | nFE1euQ_Wtw | EfficientML.ai Lecture 16 - Diffusion Model (MIT 6.5940, Fall 2023) | 1:16:27 | NA
+33 | 7s2YAGoLcCA | EfficientML.ai Lecture 16 - Diffusion Model (MIT 6.5940, Fall 2023, Zoom) | 1:16:27 | NA
+34 | 0vdzBAms8mE | EfficientML.ai Lecture 17: Distributed Training (Part I) (MIT 6.5940, Fall 2023) | 1:00:52 | NA
+35 | u6NEbhNiyAE | EfficientML.ai Lecture 17: Distributed Training (Part I) (MIT 6.5940, Fall 2023, Zoom) | 1:00:45 | NA
+36 | mP4BL6URdxc | EfficientML.ai Lecture 18: Distributed Training (Part II) (MIT 6.5940, Fall 2023) | 54:35 | NA
+37 | ZSZQL0q8eYY | EfficientML.ai Lecture 18: Distributed Training (Part II) (MIT 6.5940, Fall 2023, Zoom) | 54:30 | NA
+38 | PArGX623PvA | EfficientML.ai Lecture 19: On-Device Training and Transfer Learning (MIT 6.5940, Fall 2023) | 1:16:46 | NA
+39 | 0YABI9mxG60 | EfficientML.ai Lecture 19: On-Device Training and Transfer Learning (MIT 6.5940, Fall 2023, Zoom) | 1:16:48 | NA
+40 | vOPwwRCZ8q8 | EfficientML.ai Lecture 20: Efficient Fine-tuning and Prompt Engineering (MIT 6.5940, Fall 2023) | 1:17:33 | NA
+41 | uI4HWD8U6-4 | EfficientML.ai Lecture 20: Efficient Fine-tuning and Prompt Engineering (MIT 6.5940,Fall 2023,Zoom) | 1:17:23 | NA
+42 | Z8GKkgE2840 | EfficientML.ai Lecture 21: Basics of Quantum Computing (MIT 6.5940, Fall 2023) | 1:16:12 | NA
+43 | xu_6Tz5DPOw | EfficientML.ai Lecture 21: Basics of Quantum Computing (MIT 6.5940, Fall 2023, Zoom) | 1:16:26 | NA
+44 | eDtzfMRJg_Y | EfficientML.ai Lecture 22: Quantum Machine Learning (MIT 6.5940, Fall 2023) | 1:12:58 | NA
+45 | 36S3yCY193M | EfficientML.ai Lecture 22: Quantum Machine Learning (MIT 6.5940, Fall 2023, Zoom) | 1:12:51 | NA
+46 | kCTzlodCZII | EfficientML.ai Lecture 23: Noise Robust Quantum ML (MIT 6.5940, Fall 2023) | 1:14:37 | NA

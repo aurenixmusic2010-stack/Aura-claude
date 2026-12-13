@@ -1,0 +1,18 @@
+01 | JuoVZkPBiKk | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 1: Overview, Tokenization | 1:19:22 | Stanford Online
+02 | kuYAsz7zspQ | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 2: PyTorch (einops) | 1:17:25 | Stanford Online
+03 | lVynu4bo1rY | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 3: Architectures | 1:29:14 | Stanford Online
+04 | cKSwj_qZ8Jg | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 4: Attention Alternatives | 1:26:21 | Stanford Online
+05 | izZba4UA7iY | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 5: GPUs, TPUs | 1:18:39 | Stanford Online
+06 | xnDHaNUvHBg | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 6: Kernels, Triton, XLA | 1:26:41 | Stanford Online
+07 | SzpOcwdIL0Y | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 7: Parallelism | 1:21:03 | Stanford Online
+08 | 6-cXp-aOmdg | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 8: Parallelism | 1:20:11 | Stanford Online
+09 | Q15rhEWZPQ4 | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 9: Scaling Laws | 1:17:57 | Stanford Online
+10 | EfM546A79aM | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 10: Inference | 1:25:30 | Stanford Online
+11 | vTfEyOyzV9E | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 11:  Scaling Laws | 1:17:04 | Stanford Online
+12 | JpAxdTWQJxM | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 12: Evaluation | 1:18:34 | Stanford Online
+13 | -qm0ln33G24 | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 13: Data (Sources, Datasets) | 1:22:02 | Stanford Online
+14 | 5sxHosTLPF8 | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data | 1:24:46 | Stanford Online
+15 | 2oH6PWPrYFo | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 15: Mid/Post-Training | 1:19:55 | Stanford Online
+16 | dIFAi87Ws4E | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 16: Post-Training - RLVR | 1:15:51 | Stanford Online
+17 | 26FtD08ZpOU | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 17: Alignment - Multimodality | 1:17:40 | Stanford Online
+18 | 9EEm4iMAF5s | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Guest Lecture: Dan Fu | 1:11:41 | Stanford Online

@@ -1,0 +1,6 @@
+o29P0Kpobz0 | Rotary Positional Embeddings: Combining Absolute and Relative | 11:17 | Efficient NLP
+SMBkImDWOyQ | How Rotary Position Embedding Supercharges Modern LLMs [RoPE] | 13:39 | Jia-Bin Huang
+GQPOtyITy54 | RoPE (Rotary positional embeddings) explained: The positional workhorse of modern LLMs | 14:06 | DeepLearning Hero
+V8r__fXx7tU | Rotary Positional Embeddings Explained | Transformer | 20:28 | Outlier
+hCzJo4ui1P8 | Give me 30 min, I will make RoPE click forever | 29:08 | Zachary Huang
+a17DlNxkv2k | Rotary Positional Encodings | Explained Visually | 34:38 | Vizuara

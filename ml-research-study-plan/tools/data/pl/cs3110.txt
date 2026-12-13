@@ -1,0 +1,203 @@
+001 | MUcka_SvhLw | Introduction | OCaml Programming | Chapter 1 Video 1 | 2:26 | NA
+002 | JTEwC3HihFc | Functional Programming - What | OCaml Programming | Chapter 1 Video 2 | 7:22 | NA
+003 | SKr3ItChPSI | Functional Programming - Why Part 1 | OCaml Programming | Chapter 1 Video 3 | 8:14 | NA
+004 | eNLm5Xbgmd0 | Functional Programming - Why Part 2 | OCaml Programming | Chapter 1 Video 4 | 7:45 | NA
+005 | T-DIW1dhYzo | OCaml | OCaml Programming | Chapter 1 Video 5 | 5:54 | NA
+006 | A5IHFZtRfBs | Five Aspects of Learning a Programming Language | OCaml Programming | Chapter 2 Video 1 | 6:46 | NA
+007 | 3fzrFY-2ZQ8 | Expressions | OCaml Programming | Chapter 2 Video 2 | 10:41 | NA
+008 | XJ6QPtlPD7s | If Expressions | OCaml Programming | Chapter 2 Video 3 | 6:51 | NA
+009 | eRnG4gwOTlI | Let Definitions | OCaml Programming | Chapter 2 Video 4 | 5:58 | NA
+010 | ug3L97FXC6A | Let Expressions | OCaml Programming | Chapter 2 Video 5 | 3:40 | NA
+011 | _TpTC6eo34M | Variable Expressions and Scope | OCaml Programming | Chapter 2 Video 6 | 7:13 | NA
+012 | 4SqMkUwakEA | Scope and the Toplevel | OCaml Programming | Chapter 2 Video 7 | 2:40 | NA
+013 | JwoIIrj0bcM | Anonymous Functions | OCaml Programming | Chapter 2 Video 8 | 5:22 | NA
+014 | zHHCD7MOjmw | Lambdas | OCaml Programming | Chapter 2 Video 9 | 4:44 | NA
+015 | fgCTDhXAYnQ | Function Application | OCaml Programming | Chapter 2 Video 10 | 4:52 | NA
+016 | vCxIlagS7kA | Named Functions | OCaml Programming | Chapter 2 Video 11 | 7:13 | NA
+017 | _x82qitu2R8 | Recursive Functions | OCaml Programming | Chapter 2 Video 12 | 2:34 | NA
+018 | W0rO84YXIXo | Function Types | OCaml Programming | Chapter 2 Video 13 | 5:07 | NA
+019 | 85xVK0wmDTw | Partial Application | OCaml Programming | Chapter 2 Video 14 | 4:08 | NA
+020 | UWmxYBEKzN8 | Polymorphic Functions | OCaml Programming | Chapter 2 Video 15 | 2:59 | NA
+021 | OVKOx8UiwxM | Operators As Functions | OCaml Programming | Chapter 2 Video 16 | 4:28 | NA
+022 | arS9kEqCFEU | Application Operators | OCaml Programming | Chapter 2 Video 17 | 4:52 | NA
+023 | x8oLIEtSRBs | Lists | OCaml Programming | Chapter 3 Video 1 | 3:49 | NA
+024 | I9u4kFPM7YI | List Syntax and Semantics | OCaml Programming | Chapter 3 Video 2 | 4:22 | NA
+025 | E3d1IFMU558 | Records and Tuples | OCaml Programming | Chapter 3 Video 3 | 7:30 | NA
+026 | 9kyOH1kpmjk | Comparison of Data Types | OCaml Programming | Chapter 3 Video 4 | 1:21 | NA
+027 | gXlWHvEoIvg | Record Syntax and Semantics | OCaml Programming | Chapter 3 Video 5 | 5:52 | NA
+028 | 4QNzC2KZ5I4 | Tuple Syntax and Semantics | OCaml Programming | Chapter 3 Video 6 | 1:53 | NA
+029 | AkrlDpHN_zE | Pattern Matching | OCaml Programming | Chapter 3 Video 7 | 10:31 | NA
+030 | sO9wxUxajS4 | Pattern Matching with Lists | OCaml Programming | Chapter 3 Video 8 | 9:42 | NA
+031 | VgVP8Tin6yY | The Function Keyword | OCaml Programming | Chapter 3 Video 9 | 2:20 | NA
+032 | VDRTatjSl0E | Cons vs Append | OCaml Programming | Chapter 3 Video 10 | 2:05 | NA
+033 | sz72NP4u4DQ | Pattern Matching Syntax and Semantics | OCaml Programming | Chapter 3 Video 11 | 5:15 | NA
+034 | aLQJpk9vXD4 | Static Checking of Pattern Matching | OCaml Programming | Chapter 3 Video 12 | 8:34 | NA
+035 | u6P5XdRta04 | Variants | OCaml Programming | Chapter 3 Video 13 | 5:08 | NA
+036 | K_eA-8LhlVY | Pattern Matching with Variants Part 1 | OCaml Programming | Chapter 3 Video 14 | 6:11 | NA
+037 | SpuQfO_597E | Pattern Matching with Variants Part 2 | OCaml Programming | Chapter 3 Video 15 | 4:29 | NA
+038 | 3A_PNz5njt0 | Variant Syntax and Semantics | OCaml Programming | Chapter 3 Video 16 | 3:28 | NA
+039 | oMOO-cWrHuw | Algebraic Data Types | OCaml Programming | Chapter 3 Video 17 | 6:25 | NA
+040 | 3ExRHHqfWm4 | An ADT for Pokemon | OCaml Programming | Chapter 3 Video 18 | 7:39 | NA
+041 | gDh217oAfnY | Recursive Parameterized Variants | OCaml Programming | Chapter 3 Video 19 | 7:05 | NA
+042 | lByoIw5wpao | Options | OCaml Programming | Chapter 3 Video 20 | 9:31 | NA
+043 | 0zZNEJvcZqg | Exceptions | OCaml Programming | Chapter 3 Video 21 | 5:04 | NA
+044 | XTdT1zdF2IY | Handling Exceptions | OCaml Programming | Chapter 3 Video 22 | 3:15 | NA
+045 | WV9DGpRTAE0 | Binary Trees | OCaml Programming | Chapter 3 Video 23 | 2:50 | NA
+046 | rTbinjZ9-oc | Higher-Order Functions | OCaml Programming | Chapter 4 Video 1 | 6:47 | NA
+047 | qz7kn2pIl3M | Map | OCaml Programming | Chapter 4 Video 2 | 3:06 | NA
+048 | hynjCGMpcFk | Implementing Map | OCaml Programming | Chapter 4 Video 3 | 6:30 | NA
+049 | uYJVwW2BFPg | Combine | OCaml Programming | Chapter 4 Video 4 | 3:51 | NA
+050 | WKKkIGncRn8 | Fold | OCaml Programming | Chapter 4 Video 5 | 7:51 | NA
+051 | FaWtD-LRdpU | Filter | OCaml Programming | Chapter 4 Video 6 | 6:51 | NA
+052 | 5Yyk-l-cUNI | Trees with Map and Fold | OCaml Programming | Chapter 4 Video 7 | 3:23 | NA
+053 | PRvrkOy1ihY | Modular Programming | OCaml Programming | Chapter 5 Video 1 | 5:53 | NA
+054 | hIUSrPxCdHc | Modules and Structures | OCaml Programming | Chapter 5 Video 2 | 4:04 | NA
+055 | 8Q-2b7iGvXE | Functional Stacks | OCaml Programming | Chapter 5 Video 3 | 6:24 | NA
+056 | CLeXXZDkkCI | Functional Data Structures | OCaml Programming | Chapter 5 Video 4 | 2:52 | NA
+057 | EUJXBpra0oY | Module and Structure Syntax and Semantics | OCaml Programming | Chapter 5 Video 5 | 3:20 | NA
+058 | GjlKfsY2nY8 | Scope and Opening | OCaml Programming | Chapter 5 Video 6 | 3:32 | NA
+059 | rCiBfZO67A4 | Functional Queues | OCaml Programming | Chapter 5 Video 7 | 7:55 | NA
+060 | tbMU_pv0p9o | Exceptions vs Options and More Application Operators | OCaml Programming | Chapter 5 Video 8 | 6:09 | NA
+061 | 4Uew8GEegyg | Module Types and Signatures | OCaml Programming | Chapter 5 Video 9 | 5:05 | NA
+062 | LWmGzSCpvVY | Module Types for Stacks and Queues | OCaml Programming | Chapter 5 Video 10 | 5:15 | NA
+063 | VprvFk7KKWk | Module Type Syntax and Semantics | OCaml Programming | Chapter 5 Video 11 | 3:58 | NA
+064 | vuKBUhMpr-c | Abstract Types | OCaml Programming | Chapter 5 Video 12 | 5:30 | NA
+065 | hjZ8FvMUw2k | Compilation Units | OCaml Programming | Chapter 5 Video 13 | 4:49 | NA
+066 | 4yo-04VVzIw | Utop with Modules | OCaml Programming | Chapter 5 Video 14 | 5:51 | NA
+067 | SmG3ChuOLpQ | Includes | OCaml Programming | Chapter 5 Video 15 | 5:43 | NA
+068 | P1-gLiagAK4 | Include vs Open | OCaml Programming | Chapter 5 Video 16 | 1:44 | NA
+069 | CLi5RmgQ9Mg | Functors | OCaml Programming | Chapter 5 Video 17 | 6:03 | NA
+070 | sCbUwQvNYJA | Standard Library Map | OCaml Programming | Chapter 5 Video 18 | 6:46 | NA
+071 | ehe96Xnkjys | Abstraction and Specification | OCaml Programming | Chapter 6 Video 1 | 7:50 | NA
+072 | ggm5rjAyjhw | Function Specifications | OCaml Programming | Chapter 6 Video 2 | 3:39 | NA
+073 | p5OTwjNTQIs | Parts of a Function Specification | OCaml Programming | Chapter 6 Video 3 | 7:08 | NA
+074 | 4OTspWNefn4 | Data Abstractions | OCaml Programming | Chapter 6 Video 4 | 3:16 | NA
+075 | abtrrowewaw | Implementing Sets as Lists | OCaml Programming | Chapter 6 Video 5 | 4:40 | NA
+076 | n8irzSGGVao | Another Implementation of Sets | OCaml Programming | Chapter 6 Video 6 | 4:01 | NA
+077 | ZYYa66804Q4 | Abstraction Functions | OCaml Programming | Chapter 6 Video 7 | 8:00 | NA
+078 | ebcnwXuWPI0 | Implementing Abstraction Functions | OCaml Programming | Chapter 6 Video 8 | 6:39 | NA
+079 | mEtR4YGMRPY | Representation Invariants | OCaml Programming | Chapter 6 Video 9 | 4:28 | NA
+080 | 4bfh_aONcRc | Implementing Representation Invariants | OCaml Programming | Chapter 6 Video 10 | 5:40 | NA
+081 | PKAgq97NBdg | Abstraction Functions and Commutative Diagrams | OCaml Programming | Chapter 6 Video 11 | 3:15 | NA
+082 | Rgo-T6gF9cA | Testing and Validation | OCaml Programming | Chapter 6 Video 12 | 5:29 | NA
+083 | zF3updL6EkM | Bugs | OCaml Programming | Chapter 6 Video 13 | 2:33 | NA
+084 | W8FEhZIpYCg | Approaches to Testing | OCaml Programming | Chapter 6 Video 14 | 6:33 | NA
+085 | PmfQ9xS2YhQ | Black Box vs Glass Box Testing | OCaml Programming | Chapter 6 Video 15 | 1:29 | NA
+086 | 2GjVqe9IKEk | Black Box Testing | OCaml Programming | Chapter 6 Video 16 | 9:34 | NA
+087 | 128hYUobA_g | Glass Box Testing | OCaml Programming | Chapter 6 Video 17 | 6:54 | NA
+088 | efAvB6KuHLY | Bisect | OCaml Programming | Chapter 6 Video 18 | 3:45 | NA
+089 | 62SYeSlSCNM | Randomized Testing and QCheck | OCaml Programming | Chapter 6 Video 19 | 7:29 | NA
+090 | 4dp6ODe4MH4 | Debugging | OCaml Programming | Chapter 6 Video 20 | 4:48 | NA
+091 | 48GBq4koKPs | Formal Verification | OCaml Programming | Chapter 6 Video 21 | 6:56 | NA
+092 | zjDUrMdVC5U | Equality of Expressions | OCaml Programming | Chapter 6 Video 22 | 4:47 | NA
+093 | MjpZJA1jIqU | Equational Reasoning | OCaml Programming | Chapter 6 Video 23 | 6:37 | NA
+094 | By4VSmpzuHw | Inductive Proofs about Recursive Functions | OCaml Programming | Chapter 6 Video 24 | 7:49 | NA
+095 | JRNxlQYOLyw | Example Proof: Summation | OCaml Programming | Chapter 6 Video 25 | 3:58 | NA
+096 | htMNllWnLzg | Example Proof: Iterative Factorial | OCaml Programming | Chapter 6 Video 26 | 11:57 | NA
+097 | Lkb-eTUrHTs | Induction on an ADT for Natural Numbers | OCaml Programming | Chapter 6 Video 27 | 6:22 | NA
+098 | Xo3rW_dTqEg | Induction on Lists | OCaml Programming | Chapter 6 Video 28 | 5:31 | NA
+099 | 4B2jF2zHSCs | Example Proof: List Length and Append | OCaml Programming | Chapter 6 Video 29 | 4:39 | NA
+100 | UJyE8ylHFA0 | Induction on Trees | OCaml Programming | Chapter 6 Video 30 | 6:25 | NA
+101 | aiJDQeWL2G0 | Example Proof: Preorder and Length | OCaml Programming | Chapter 6 Video 31 | 6:12 | NA
+102 | J-x9hcNqRhY | Induction and Recursion | OCaml Programming | Chapter 6 Video 32 | 7:10 | NA
+103 | Xy7GTfEfIK4 | Total Correctness | OCaml Programming | Chapter 6 Video 33 | 5:35 | NA
+104 | Pyz2xEzD2cY | Equational Specification of Stacks | OCaml Programming | Chapter 6 Video 34 | 5:45 | NA
+105 | lAJz6ZnsbNI | Equational Specification of Queues | OCaml Programming | Chapter 6 Video 35 | 9:14 | NA
+106 | 8uJmKmsiF2I | Design of Equations | OCaml Programming | Chapter 6 Video 36 | 8:35 | NA
+107 | R0tGac0jaEQ | Refs | OCaml Programming | Chapter 7 Video 1 | 4:22 | NA
+108 | ByV1N3hDgSw | Syntax and Semantics of Refs | OCaml Programming | Chapter 7 Video 2 | 5:05 | NA
+109 | aj0bpOyv7Gs | Semicolon | OCaml Programming | Chapter 7 Video 3 | 4:38 | NA
+110 | pt06BxGhjDQ | Aliasing | OCaml Programming | Chapter 7 Video 4 | 3:35 | NA
+111 | o5wFQvCRJsc | Implementing a Counter | OCaml Programming | Chapter 7 Video 5 | 7:25 | NA
+112 | 9RNeX5t4_xA | Mutable Fields | OCaml Programming | Chapter 7 Video 6 | 3:05 | NA
+113 | dLi6Vo_Yp34 | Mutable Singly Linked Lists Part 1 | OCaml Programming | Chapter 7 Video 7 | 4:59 | NA
+114 | EEXa3bY4ZwI | Mutable Singly Linked Lists Part 2 | OCaml Programming | Chapter 7 Video 8 | 6:30 | NA
+115 | -k4rM1viJH4 | Arrays Part 1 | OCaml Programming | Chapter 7 Video 9 | 5:39 | NA
+116 | GkIgGhqHI7M | Arrays Part 2 | OCaml Programming | Chapter 7 Video 10 | 5:53 | NA
+117 | hr8SmQK8ld8 | Map ADT: Insert, Find, Remove | OCaml Programming | Chapter 8 Video 1 | 5:48 | NA
+118 | I5E_BPkE_fE | Map ADT: Bindings, Of List | OCaml Programming | Chapter 8 Video 2 | 5:01 | NA
+119 | 6JUcwUgAHl8 | Association Lists: Rep Type | OCaml Programming | Chapter 8 Video 3 | 4:27 | NA
+120 | yZkQhcIM0OA | Association Lists: Bindings | OCaml Programming | Chapter 8 Video 4 | 5:03 | NA
+121 | 5aZNbVTXmtE | Association Lists: Of List | OCaml Programming | Chapter 8 Video 5 | 4:48 | NA
+122 | bKFfD3oHKTE | Association Lists: Improving Tests, and TDD | OCaml Programming | Chapter 8 Video 6 | 5:09 | NA
+123 | ek2Obhfx064 | Association Lists: Insert, Find, Remove | OCaml Programming | Chapter 8 Video 7 | 3:07 | NA
+124 | cUEN8sFVkS4 | Direct Address Map ADT | OCaml Programming | Chapter 8 Video 8 | 3:52 | NA
+125 | eDd9i-imDYo | Array Map: Rep Type, and Create | OCaml Programming | Chapter 8 Video 9 | 6:56 | NA
+126 | mrpti_Guevs | Array Map: Remaining Operations | OCaml Programming | Chapter 8 Video 10 | 5:51 | NA
+127 | NyZ07rpq7tk | Association Lists vs Arrays | OCaml Programming | Chapter 8 Video 11 | 1:31 | NA
+128 | LOWAC3WOl6Q | Hash Table Rep Type v1 | OCaml Programming | Chapter 8 Video 12 | 6:36 | NA
+129 | mn2pDfusFyY | Hash Table Rep Type v2 | OCaml Programming | Chapter 8 Video 13 | 7:45 | NA
+130 | BzusuFH1tNw | Rehashing | OCaml Programming | Chapter 8 Video 14 | 3:12 | NA
+131 | 8IJpySZ5iLM | Hash Table Interface | OCaml Programming | Chapter 8 Video 15 | 3:04 | NA
+132 | FN-YyNaSkz8 | Hash Table Insert Implementation | OCaml Programming | Chapter 8 Video 16 | 10:20 | NA
+133 | Du4SxDJzS6g | Hash Table Resize Implementation | OCaml Programming | Chapter 8 Video 17 | 7:35 | NA
+134 | GKtcy5AfPgc | Hash Table Find and Remove Implementation | OCaml Programming | Chapter 8 Video 18 | 2:52 | NA
+135 | YQUHqv-RXI8 | Hash Tables vs Other Data Structures for Maps | OCaml Programming | Chapter 8 Video 19 | 1:30 | NA
+136 | tGktnJWmCy0 | Hash Functions | OCaml Programming | Chapter 8 Video 20 | 8:34 | NA
+137 | 1fPx0hcXlRg | Efficiency Analysis of Rehashing | OCaml Programming | Chapter 8 Video 21 | 5:26 | NA
+138 | eKzgddLniSw | Amortized Analysis of Hash Tables | OCaml Programming | Chapter 8 Video 22 | 6:59 | NA
+139 | GwnYcPmn8PQ | The Idea of Amortized Analysis | OCaml Programming | Chapter 8 Video 23 | 1:32 | NA
+140 | 7OV9iKT0Huw | Amortized Analysis of Two-list Queues | OCaml Programming | Chapter 8 Video 24 | 4:32 | NA
+141 | -846PptyO7Q | Theory of Amortized Analysis | OCaml Programming | Chapter 8 Video 25 | 4:25 | NA
+142 | ICT_TfQUa8w | Bankers and Physicists Methods | OCaml Programming | Chapter 8 Video 26 | 7:23 | NA
+143 | uOKHuYloCsI | Functional Maps and Sets | OCaml Programming | Chapter 8 Video 27 | 4:03 | NA
+144 | Xx9V5vrkjJA | Binary Search Trees | OCaml Programming | Chapter 8 Video 28 | 6:00 | NA
+145 | pFUJgaYUH6o | Binary Search Tree Efficiency | OCaml Programming | Chapter 8 Video 29 | 7:38 | NA
+146 | BGkipOJdH3U | Balanced Trees | OCaml Programming | Chapter 8 Video 30 | 2:27 | NA
+147 | JzhG0jDxGqg | Red-Black Trees | OCaml Programming | Chapter 8 Video 31 | 7:12 | NA
+148 | gDTCRj2-bCU | Red-Black Tree Implementation: Rep Type, Empty, Mem | OCaml Programming | Chapter 8 Video 32 | 1:39 | NA
+149 | dCBAhbIEoYM | Okasaki's Algorithm for Red-Black Tree Insertion | OCaml Programming | Chapter 8 Video 33 | 3:00 | NA
+150 | igUOhpGICgA | Red-Black Tree Rotations | OCaml Programming | Chapter 8 Video 34 | 9:09 | NA
+151 | D4FJMJUIMSw | Red-Black Tree Insert Implementation | OCaml Programming | Chapter 8 Video 35 | 2:39 | NA
+152 | giSzhfuTMMA | Red-Black Set Performance | OCaml Programming | Chapter 8 Video 36 | 1:53 | NA
+153 | B_e8Qr4nl4A | Implementing Maps with Red-Black Trees | OCaml Programming | Chapter 8 Video 37 | 5:11 | NA
+154 | OKcCiMV2dQA | Compilers and Interpreters | OCaml Programming | Chapter 9 Video 1 | 3:08 | NA
+155 | ei5hwusIV-8 | Compiler Architecture | OCaml Programming | Chapter 9 Video 2 | 7:28 | NA
+156 | yySh6WLCn7A | Calculator: Intro | OCaml Programming | Chapter 9 Video 3 | 2:24 | NA
+157 | bUJg1vEJXDc | Calculator: Parse Integers | OCaml Programming | Chapter 9 Video 4 | 8:48 | NA
+158 | VzefPP4769w | Calculator: Evaluate Integers | OCaml Programming | Chapter 9 Video 5 | 4:04 | NA
+159 | BPJQgWCHJyU | Calculator: Addition | OCaml Programming | Chapter 9 Video 6 | 7:24 | NA
+160 | H6ctVn-DpP4 | Calculator: Multiplication | OCaml Programming | Chapter 9 Video 7 | 1:13 | NA
+161 | 73c6fmcaJ0w | Calculator: Precedence and Associativity | OCaml Programming | Chapter 9 Video 8 | 4:47 | NA
+162 | n5okhQHguU0 | Calculator: Whitespace and Parentheses | OCaml Programming | Chapter 9 Video 9 | 2:06 | NA
+163 | duTIBuK_fdw | Tokens and AST | OCaml Programming | Chapter 9 Video 10 | 2:26 | NA
+164 | -BBbgVhj66s | Menhir and Ocamllex | OCaml Programming | Chapter 9 Video 11 | 7:11 | NA
+165 | NQacOvZbbX4 | Grammars and BNF | OCaml Programming | Chapter 9 Video 12 | 7:05 | NA
+166 | J-DkHQ37kaM | Small-Step Evaluation | OCaml Programming | Chapter 9 Video 13 | 1:16 | NA
+167 | P456qGgeoYs | Evaluation Relations | OCaml Programming | Chapter 9 Video 14 | 5:52 | NA
+168 | c_11LeMoPtk | Let Semantics | OCaml Programming | Chapter 9 Video 15 | 2:48 | NA
+169 | 4eywIvwhTfs | Substitution Examples | OCaml Programming | Chapter 9 Video 16 | 4:34 | NA
+170 | lBqdzVTSdCc | Definition of Substitution | OCaml Programming | Chapter 9 Video 17 | 2:14 | NA
+171 | gttjeAd5IS0 | Implementing Let in the Calculator | OCaml Programming | Chapter 9 Video 18 | 8:32 | NA
+172 | 348PIgywcss | SimPL Small Step | OCaml Programming | Chapter 9 Video 19 | 7:24 | NA
+173 | Y2hiUqlfW8U | SimPL Big Step | OCaml Programming | Chapter 9 Video 20 | 6:02 | NA
+174 | ozocssmPMFY | Core OCaml Small Step | OCaml Programming | Chapter 9 Video 21 | 3:32 | NA
+175 | WrHrKnbRc1w | Substitution in Functions | OCaml Programming | Chapter 9 Video 22 | 7:27 | NA
+176 | cYnSVZIczJE | Environment Model of SimPL | OCaml Programming | Chapter 9 Video 23 | 7:00 | NA
+177 | 93CN7gV_G2w | Environment Model Example | OCaml Programming | Chapter 9 Video 24 | 3:42 | NA
+178 | YZO-vQohBYA | SimPL Environment Model Interpreter | OCaml Programming | Chapter 9 Video 25 | 4:28 | NA
+179 | l0Db3KW5X_U | Function Semantics in the Environment Model | OCaml Programming | Chapter 9 Video 26 | 6:39 | NA
+180 | Y0V_92x5J-Q | Closures | OCaml Programming | Chapter 9 Video 27 | 8:00 | NA
+181 | s9kiXx0cSb4 | Lexical vs Dynamic Scope | OCaml Programming | Chapter 9 Video 28 | 2:25 | NA
+182 | z2ktAgYTCRw | Remaining Core OCaml Environment Model | OCaml Programming | Chapter 9 Video 29 | 2:20 | NA
+183 | VZTrEYb6PPk | Recap of All Models | OCaml Programming | Chapter 9 Video 30 | 3:57 | NA
+184 | _whuqDIWiO0 | Type Checking | OCaml Programming | Chapter 9 Video 31 | 5:53 | NA
+185 | 9Lxz8qS3uQ8 | SimPL Type System | OCaml Programming | Chapter 9 Video 32 | 3:51 | NA
+186 | BN_nIMgFZ_o | Adding Types to SimPL Interpreter | OCaml Programming | Chapter 9 Video 33 | 3:02 | NA
+187 | m3bt3BYB0vQ | SimPL Type Checker Part 1 | OCaml Programming | Chapter 9 Video 34 | 9:41 | NA
+188 | TiKPU5rYeF8 | SimPL Type Checker Part 2 | OCaml Programming | Chapter 9 Video 35 | 6:31 | NA
+189 | MrmEIbDOfnk | Type Safety | OCaml Programming | Chapter 9 Video 36 | 5:57 | NA
+190 | _yDo9Q9EOHY | Hindley-Milner Type Inference | OCaml Programming | Chapter 9 Video 37 | 7:38 | NA
+191 | hrl9Q68dIfQ | Type Inference Relation | OCaml Programming | Chapter 9 Video 38 | 2:40 | NA
+192 | NkAt9eApGSw | Inference of Constants and Names | OCaml Programming | Chapter 9 Video 39 | 3:17 | NA
+193 | 0EHUTbWnYWw | Inference of Ifs | OCaml Programming | Chapter 9 Video 40 | 6:52 | NA
+194 | y2Y2aRnxncE | Inference of Functions | OCaml Programming | Chapter 9 Video 41 | 4:59 | NA
+195 | 2HRcvmQBWIM | Inference of Applications | OCaml Programming | Chapter 9 Video 42 | 5:08 | NA
+196 | o1wT8FC9hpE | Intuition for Unification | OCaml Programming | Chapter 9 Video 43 | 7:16 | NA
+197 | cNqPY5MSutM | Unification Algorithm | OCaml Programming | Chapter 9 Video 44 | 6:03 | NA
+198 | trmq3wYcUxU | A Worked Example of Type Inference | OCaml Programming | Chapter 9 Video 45 | 13:14 | NA
+199 | 1jjGyPA9o1g | Finishing Type Inference | OCaml Programming | Chapter 9 Video 46 | 3:08 | NA
+200 | tB8sDHFT54I | Naive Inference of Let | OCaml Programming | Chapter 9 Video 47 | 7:29 | NA
+201 | me-Ll7mjNh8 | Let Polymorphism | OCaml Programming | Chapter 9 Video 48 | 5:30 | NA
+202 | 6tj9WrRqPeU | The Value Restriction | OCaml Programming | Chapter 9 Video 49 | 10:22 | NA
+203 | GdcOy6zVFC4 | The Curry-Howard Correspondence | 45:33 | NA

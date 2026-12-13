@@ -1,0 +1,6 @@
+h9R0Hvdnn6I | How Voice AI Pipeline Works | STT, LLM & TTS Explained | 13:56 | Codiste
+t-QrEJYqJdA | Paul Town lecture on using Ai text to speech for level editing | 2:21:23 | Anon Gloyper
+UX2bXCnFAdI | Audio Processing with Large Language Models - Tara Sainath | 52:19 | ConvAI_RG (Conversational AI Reading Group)
+ZsY1KUL3c4Y | Audio and Speech LLMs: Transcription Voice and Understanding | 10:27 | Zero to Builder: Cloud, AI & Blockchain
+zjkBMFhNj_g | [1hr Talk] Intro to Large Language Models | 59:48 | Andrej Karpathy
+3jGAU2sbAyY | Why TTS Models Now Look Like LLMs — Samuel Humeau, Mistral | 22:26 | AI Engineer

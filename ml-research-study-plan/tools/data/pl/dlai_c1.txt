@@ -1,0 +1,43 @@
+01 | CS4cs9xVecg | Welcome (Deep Learning Specialization C1W1L01) | 5:32 | NA
+02 | n1l-9lIMW7E | What is a Neural Network? (C1W1L02) | 7:17 | NA
+03 | BYGpKPY9pO0 | Supervised Learning with a Neural Network (C1W1L03) | 8:29 | NA
+04 | xflCLdJh0n0 | Why is deep learning taking off? (C1W1L04) | 10:22 | NA
+05 | ysnIDax71yY | About This Course (C1W1L05) | 2:28 | NA
+06 | 7AZjh2VXD6E | Course Resources (C1W1L06) | 1:56 | NA
+07 | eqEc66RFY0I | Binary Classification (C1W2L01) | 8:24 | NA
+08 | hjrYrynGWGA | Logistic Regression (C1W2L02) | 6:00 | NA
+09 | SHEPb1JHw5o | Logistic Regression Cost Function (C1W2L03) | 8:12 | NA
+10 | uJryes5Vk1o | Gradient Descent (C1W2L04) | 11:24 | NA
+11 | GzphoJOVEcE | Derivatives (C1W2L05) | 7:11 | NA
+12 | 5H7M5Vd3-pk | More Derivative Examples (C1W2L06) | 10:28 | NA
+13 | hCP1vGoCdYU | Computation Graph (C1W2L07) | 3:34 | NA
+14 | nJyUyKN-XBQ | Derivatives With Computation Graphs (C1W2L08) | 14:34 | NA
+15 | z_xiwjEdAC4 | Logistic Regression Gradient Descent (C1W2L09) | 6:43 | NA
+16 | KKfZLXcF-aE | Gradient Descent on m Examples (C1W2L10) | 8:01 | NA
+17 | qsIrQi0fzbY | Vectorization (C1W2L11) | 8:05 | NA
+18 | pYWASRauTzs | More Vectorization Examples (C1W2L12) | 6:20 | NA
+19 | okpqeEUdEkY | Vectorizing Logistic Regression (C1W2L13) | 7:33 | NA
+20 | 2BkqApHKwn0 | Vectorizing Logistic Regression's Gradient Computation (C1W2L14) | 9:38 | NA
+21 | tKcLaGdvabM | Broadcasting in Python (C1W2L15) | 11:06 | NA
+22 | V2QlTmh6P2Y | A Note on Python/Numpy Vectors (C1W2L16) | 6:50 | NA
+23 | 0S9c7nHoDws | Quick Tour of Jupyter/iPython Notebooks (C1W2L17) | 3:44 | NA
+24 | k_S5fnKjO-4 | Explanation of Logistic Regression's Cost Function (C1W2L18) | 7:15 | NA
+25 | fXOsFF95ifk | Neural Network Overview (C1W3L01) | 4:27 | NA
+26 | CcRkHl75Z-Y | Neural Network Representations (C1W3L02) | 5:15 | NA
+27 | rMOdrD61IoU | Computing Neural Network Output (C1W3L03) | 9:58 | NA
+28 | xy5MOQpx3aQ | Vectorizing Across Multiple Examples (C1W3L04) | 9:06 | NA
+29 | kkWRbIb42Ms | Explanation For Vectorized Implementation (C1W3L05) | 7:38 | NA
+30 | Xvg00QnyaIY | Activation Functions (C1W3L06) | 10:57 | NA
+31 | NkOv_k7r6no | Why Non-linear Activation Functions (C1W3L07) | 5:36 | NA
+32 | P7_jFxTtJEo | Derivatives Of Activation Functions (C1W3L08) | 7:58 | NA
+33 | 7bLEWDZng_M | Gradient Descent For Neural Networks (C1W3L09) | 9:58 | NA
+34 | yXcQ4B-YSjQ | Backpropagation Intuition (C1W3L10) | 15:49 | NA
+35 | 6by6Xas_Kho | Random Initialization (C1W3L11) | 7:58 | NA
+36 | 2gw5tE2ziqA | Deep L-Layer Neural Network (C1W4L01) | 5:51 | NA
+37 | a8i2eJin0lY | Forward Propagation in a Deep Network (C1W4L02) | 7:16 | NA
+38 | yslMo3hSbqE | Getting Matrix Dimensions Right (C1W4L03) | 11:10 | NA
+39 | 5dWp1mw_XNk | Why Deep Representations? (C1W4L04) | 10:34 | NA
+40 | B7-iPbddhsw | Building Blocks of a Deep Neural Network (C1W4L05) | 8:34 | NA
+41 | qzPQ8cEsVK8 | Forward and Backward Propagation (C1W4L06) | 10:30 | NA
+42 | VTE2KlfoO3Q | Parameters vs Hyperparameters (C1W4L07) | 7:17 | NA
+43 | 2zgon7XfN4I | What does this have to do with the brain? (C1W4L08) | 3:18 | NA

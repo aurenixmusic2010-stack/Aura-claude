@@ -1,0 +1,6 @@
+JDaMpwCiiJU | François Chollet - Creating Keras 3 | 1:05:32 | Google for Developers
+_5fTPEoeFZk | Introduction to Keras Core with Francois Chollet | PyImageSearch | LiveStream | 36:47 | PyImageSearch
+1MGDzUDMV3g | Francois Chollet AMA: Learning new topics, Research, JAX & Keras API | 26:12 | CoreWeave
+DYChOdNR0y0 | Scale Transform 2021 - The Next Five Years of Keras & Tensor Flow with Francois Chollet | 31:27 | Scale
+4tO3TfL0QzY | The Secrets of Productive Developer Tools | by François Chollet | Kaggle Days San Francisco | 35:15 | Kaggle
+2trkMj4HCpM | PyTorch and Keras TensorFlow for the Next 3 Years, Reflections from GTC 2021 | 10:27 | Jeff Heaton

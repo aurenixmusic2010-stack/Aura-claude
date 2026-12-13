@@ -1,0 +1,6 @@
+GDN649X_acE | Encoder-Only Transformers (like BERT) for RAG, Clearly Explained!!! | 18:52 | StatQuest with Josh Starmer
+xI0HHN5XKDo | BERT Neural Network - EXPLAINED! | 11:37 | CodeEmporium
+WZOqXkld9mk | Lec 18 | Pre-Training Strategies: ELMo, BERT | 48:23 | NPTEL IIT Delhi
+3Sv_8HQOlV0 | Lec 37: Encoder only Transformer Model | 32:42 | NPTEL IIT Guwahati
+t45S_MwAcOw | Transformer models and BERT model: Overview | 11:38 | Google Cloud Tech
+90mGPxR2GgY | BERT explained: Training, Inference,  BERT vs GPT/LLamA, Fine tuning, [CLS] token | 54:52 | Umar Jamil

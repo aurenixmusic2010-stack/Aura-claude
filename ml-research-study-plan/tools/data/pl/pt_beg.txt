@@ -1,0 +1,8 @@
+1 | IC0_FRiX-sw | Introduction to PyTorch | 23:33 | NA
+2 | r7QDUPb2dCM | Introduction to PyTorch Tensors | 39:13 | NA
+3 | M0fX15_-xrY | The Fundamentals of Autograd | 14:02 | NA
+4 | OSqIP-mOWOI | Building Models with PyTorch | 14:09 | NA
+5 | 6CEld3hZgqc | PyTorch TensorBoard Support | 7:13 | NA
+6 | jF43_wj_DCQ | Training with PyTorch | 14:57 | NA
+7 | Am2EF9CLu-g | Model Understanding with Captum | 12:50 | NA
+8 | Dk88zv1KYMI | Production Inference Deployment with PyTorch | 15:41 | NA

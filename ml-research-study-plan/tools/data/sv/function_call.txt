@@ -1,0 +1,6 @@
+h8gMhXYAv1k | What is Tool Calling? Connecting LLMs to Your Data | 4:57 | IBM Technology
+Y8t4fYqIDgs | Function Calling Explained Simply | How LLMs Use Tools | Agentic AI Series | 9:55 | Coding with Neeraj
+QiRdYCNXAxk | How LLM Tool Calling Works | 16:01 | Tommy Eberle
+gMeTK6zzaO4 | LLM Function Calling - AI Tools Deep Dive | 31:14 | Adam Lucek
+Guv5AIpYuLQ | Function Calling Explained: How LLMs Use Tools and APIs | 10:05 | Geek's Lesson
+kwvA2Cxntuw | LLMs Can Use Tools, Just Like You and I - LLM Function Calling Explained | 7:58 | Gary Explains

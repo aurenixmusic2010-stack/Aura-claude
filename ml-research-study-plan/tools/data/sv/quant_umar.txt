@@ -1,0 +1,8 @@
+0VdNflU08yA | Quantization explained with PyTorch - Post-Training Quantization, Quantization-Aware Training | 50:55 | Umar Jamil
+oM4VmoabDAI | Coding LLaMA 2 from scratch in PyTorch - KV Cache, Grouped Query Attention, Rotary PE, RMSNorm | 3:04:11 | Umar Jamil
+PXWYUTMt-AU | LoRA: Low-Rank Adaptation of Large Language Models - Explained visually + PyTorch code from scratch | 26:55 | Umar Jamil
+qGyFrqc34yc | Reinforcement Learning from Human Feedback explained with math derivations and the PyTorch code. | 2:15:13 | Umar Jamil
+zy8ChVd_oTM | Flash Attention derived and coded from first principles with Triton (Python) | 7:38:18 | Umar Jamil
+90mGPxR2GgY | BERT explained: Training, Inference,  BERT vs GPT/LLamA, Fine tuning, [CLS] token | 54:52 | Umar Jamil
+Mn_9W1nCFLo | LLaMA explained: KV-Cache, Rotary Positional Embedding, RMS Norm, Grouped Query Attention, SwiGLU | 1:10:55 | Umar Jamil
+UiX8K-xBUpE | Mistral / Mixtral Explained: Sliding Window Attention, Sparse Mixture of Experts, Rolling Buffer | 1:26:21 | Umar Jamil

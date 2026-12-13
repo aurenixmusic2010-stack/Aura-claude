@@ -1,0 +1,8 @@
+ErfnhcEV1O8 | A Short Introduction to Entropy, Cross-Entropy and KL-Divergence | 10:41 | Aurélien Géron
+ywfYMQD6yYk | dotAI 2018 - Aurelien Geron - Knowledge Graphs & Deep Learning at YouTube | 19:13 | dotconferences
+Ys8ofBeR2kA | Deep Learning Reproducibility with TensorFlow | 11:39 | Aurélien Géron
+djIOzpMrXSw | Machine Learning & Flutter with Aurélien Geron and Maksim Lin | 1:33:20 | Google Developer Groups on Campus - UoA
+WTNH0tcscqo | TensorFlow 2.0 Changes | 13:48 | Aurélien Géron
+Y_FYE1Qum3Q | 919: Hopes and Fears of AGI, with All-Time Bestselling ML Author Aurélien Géron | 1:29:08 | Super Data Science: ML & AI Podcast with Jon Krohn
+d1ZRzcKdTOI | Hands-on Machine Learning with Sk-Learn, Keras, and TensorFlow|| Aurélien Géron || Chapter-3(Part-3) | 9:20 | Ravi's content
+QDYIQKovm9I | Python - Machine Learning - 12 - Randomized Search | 7:20 | Jithesh Kuyyalil

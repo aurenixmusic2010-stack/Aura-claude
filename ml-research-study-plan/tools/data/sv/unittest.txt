@@ -1,0 +1,8 @@
+6tNS--WetLI | Python Tutorial: Unit Testing Your Code with the unittest Module | 39:13 | Corey Schafer
+SO7m7nod0ts | Python FastAPI Tutorial (Part 17): Testing the API - Pytest, Fixtures, and Mocking External Services | 1:22:26 | Corey Schafer
+EgpLj86ZHFQ | Please Learn How To Write Tests in Python… • Pytest Tutorial | 33:10 | Tech With Tim
+cHYq1MRoyI0 | Pytest Tutorial – How to Test Python Code | 1:28:39 | freeCodeCamp.org
+ah9vvNIQzNw | Python unit testing   some better practices | 21:47 | Doug's Core Dumps
+tIrcxwLqzjQ | CS50P - Lecture 5 - Unit Tests | 50:54 | CS50
+IEEhzQoKtQU | Python Threading Tutorial: Run Code Concurrently Using the Threading Module | 36:05 | Corey Schafer
+CqvZ3vGoGs0 | Python Tutorial for Beginners 9: Import Modules and Exploring The Standard Library | 21:57 | Corey Schafer

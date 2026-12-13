@@ -1,0 +1,8 @@
+ngCos392W4w | 5 Simple Steps for Solving Any Recursive Problem | 21:03 | Reducible
+aPQY__2H3tE | 5 Simple Steps for Solving Dynamic Programming Problems | 21:27 | Reducible
+Q83nN97LVOU | This is a Better Way to Understand Recursion | 4:03 | Alex Hyett
+rf6uf3jNjbo | Towers of Hanoi: A Complete Recursive Visualization | 21:13 | Reducible
+FtwF6cmzamo | A Preview for Data Structures and Algorithms | 3:36 | Reducible
+U4yGQp5aCTM | Undecidable Problems: Reducibility (Part 1) | What are Reductions? | 4:42 | lydia
+N28g_YBXY8Y | 9. Reducibility | 1:16:37 | MIT OpenCourseWare
+Ty0JcR6Dvis | FFT Example: Unraveling the Recursion | 7:39 | Reducible

@@ -1,0 +1,6 @@
+8L11aMN5KY8 | A Friendly Introduction to Generative Adversarial Networks (GANs) | 21:01 | Luis Serrano Academy
+BR9h47Jtqyw | A friendly introduction to Deep Learning and Neural Networks | 33:20 | Luis Serrano Academy
+wen3221_3gU | Universal Approximation Theorem - The Fundamental Building Block of Deep Learning | 13:16 | Luis Serrano Academy
+qjpZOtibTu0 | GENERACIÓN DE IMÁGENES con redes adversarias I LUIS SERRANO I Coloquio CIMAT-DEMAT | 59:39 | CIMAT
+SSXDkfiPs7c | Denoising and Variational Autoencoders | 31:46 | Luis Serrano Academy
+xFOnqNbCQ9o | Autoencoders - Explained | 2:51 | DataMListic

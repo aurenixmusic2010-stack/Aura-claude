@@ -1,0 +1,6 @@
+A2Xf8YgFdko | What is LightGBM? A quick and easy introduction | 1:57 | This Technology Life
+9uxWzeLglr0 | LightGBM algorithm explained | Lightgbm vs xgboost | lightGBM regression| LightGBM model | 10:48 | Unfold Data Science
+TyvYZ26alZs | Visual Guide to Gradient Boosted Trees (xgboost) | 4:06 | Econoscent
+0wdkjLE8u1I | LightGBM Explained | Fast Gradient Boosting Machine Learning Algorithm | 8:54 | Tech Pulse Labs
+0YRg9DVl0AI | Module 10- Theory 3:  Advanced ML boosting techniques: XGboost, Catboost, LightGBM | 46:06 | Pedram Jahangiry
+BQK9NtiZfxI | Tutorial Series : LightGBM (Light Gradient Boosting Machine) in OpenMathAI | 6:57 | OpenMathAI

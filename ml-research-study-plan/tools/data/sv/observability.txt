@@ -1,0 +1,6 @@
+Iyc80hY2yYk | LangSmith 101 for AI Observability | Full Walkthrough | 9:02 | James Briggs
+4FFspU4riHk | LangSmith Crash Course | LangSmith Tutorial for Beginners | Observability in GenAI | CampusX | 2:07:40 | CampusX
+uVZx-Ox2tNE | Langfuse vs LangSmith Explained | LLM Observability for RAG & AI Agents | 16:01 | Naveen Tech Hub
+hQutS5VO7p0 | LangSmith and Langfuse for Basic Tracing | 5:09 | Skill Kiwi AI Factory
+2E8iTvGo9Hs | 10 min Walkthrough of Langfuse – Open Source LLM Observability, Evaluation, and Prompt Management | 10:10 | Langfuse
+HH887f9sozs | Langfuse vs LangSmith (2025) – Best Tool for LLM Prompt Tracking & Debugging? | 1:32 | Digibase Media

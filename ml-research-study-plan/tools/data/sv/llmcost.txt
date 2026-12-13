@@ -1,0 +1,6 @@
+hMs8VNRy5Ys | Deep Dive: Optimizing LLM inference | 36:12 | Julien Simon
+9tvJ_GYJA-o | Mastering LLM Inference Optimization From Theory to Cost Effective Deployment: Mark Moyou | 33:39 | AI Engineer
+u57EnkQaUTY | What is Prompt Caching? Optimize LLM Latency with AI Transformers | 9:06 | IBM Technology
+9dbLSKeH_TM | LLM Inference Optimization Explained — From 8 Tokens/sec to 50+ | 10:14 | AI deepdive
+DdmgD5RMe1U | LLM Inference Optimization #2: Tensor, Data & Expert Parallelism (TP, DP, EP, MoE) | 20:18 | Faradawn Yang
+UOWSHg18cL0 | Headroom: A Context Optimization Layer for LLM Applications - Tejas Chopra, Netflix, Inc. | 41:11 | The Linux Foundation

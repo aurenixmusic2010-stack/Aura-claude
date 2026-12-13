@@ -1,0 +1,6 @@
+_0D5lXDjNpw | JAX in 100 Seconds | 3:24 | Fireship
+juo5G3t4qAo | JAX Crash Course - Accelerating Machine Learning code! | 26:39 | AssemblyAI
+SstuvS-tVc0 | Machine Learning with JAX - From Zero to Hero | Tutorial #1 | 1:17:57 | Aleksa Gordić - The AI Epiphany
+wq-UsiOkBRU | JAX Tutorial: The Lightning-Fast ML Library For Python | 1:04:38 | NeuralNine
+CxTUFiWCVjk | Getting started with JAX on NVIDIA GPUs | 4:00 | Google Cloud Tech
+M-8rBiR-yiw | 3 Minute Jax Guide - A Guide for League of Legends | 3:00 | 3 Minute League of Legends

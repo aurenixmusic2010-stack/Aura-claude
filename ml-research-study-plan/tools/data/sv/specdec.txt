@@ -1,0 +1,6 @@
+VkWlLSTdHs8 | Faster LLMs: Accelerate Inference with Speculative Decoding | 9:39 | IBM Technology
+Uu97yR5nSfE | What is Speculative Decoding? making LLMs faster | 4:53 | Data Science in your pocket
+l8gWQlrVOKQ | How LLMs Get Faster Without Changing Their Outputs | Speculative Decoding | 24:35 | Jia-Bin Huang
+zQs0bQF95dc | LLM Inference Optimization Explained: KV Cache, Speculative Decoding & Cost | Chapter 9 | 2:39:40 | onepagecode
+S-8yr_RibJ4 | Speculative Decoding: When Two LLMs are Faster than One | 12:46 | Efficient NLP
+p23SblAIoXc | Speculative Decoding explained | 0:54 | IndividualKex

@@ -1,0 +1,6 @@
+rRGVjLyS9hc | SORA From Scratch: Diffusion Transformers for Video Generation Models | 0:11 | Mario
+iv-5mZ_9CPY | But how do AI images and videos actually work? | Guest video by Welch Labs | 37:20 | 3Blue1Brown and Welch Labs
+5CPa6KeVL3Q | Diffusion Transformers (DiT) & AI Video Generation: How AI Imagines Entire Worlds from Noise — Vi... | 7:57 | Arc Genesis
+vXtapCFctTI | Stanford CS25: V5 I Transformers in Diffusion Models for Image Generation and Beyond | 1:14:32 | Stanford Online
+X2hJYbgOSGA | OpenAI Sora: 60FPS Video Diffusion & World Simulator | 10:53 | Lets learn with Ajay
+fG3IE9dkyKY | How does OpenAI's Sora work? | 4:27 | Jia-Bin Huang

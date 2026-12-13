@@ -1,0 +1,6 @@
+lwkwqvqywDQ | Information Extraction Explained: NER, Relations & Knowledge Graphs | 7:48 | Duniya Drift
+4AjieiJ1CXo | Relation Extraction | Stanford CS224U Natural Language Understanding | Spring 2021 | 13:06 | Stanford Online
+pO3Jsr31s_Q | Lecture 7 – Relation Extraction | Stanford CS224U: Natural Language Understanding | Spring 2019 | 1:19:04 | Stanford Online
+25u7ZmczdI8 | Relation extraction: A deeper dive into methods for extracting information from text | 8:44 | Lars Juhl Jensen
+Ke-P4_ZEgEU | CLIB2026-21 Stanković et al. Relation Extraction from Text of Various Domains: A Serbian Case Study | 25:32 | Department of Computational Linguistics - IBL, BAS
+wlqQXjNbWjM | Foundations of Language Technology, Lecture 11 (Information Extraction), Part 1 | 23:42 | Steph Eger

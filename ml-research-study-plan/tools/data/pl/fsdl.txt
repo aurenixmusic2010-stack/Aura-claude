@@ -1,0 +1,18 @@
+01 | -Iob-FW5jVM | Lecture 01: When to Use ML and Course Vision (FSDL 2022) | 53:34 | NA
+02 | hltjXcaxExY | Lab Intro and Overview (FSDL 2022) | 13:17 | NA
+03 | 9w8CVuHUk8U | Lab 01: Neural networks in PyTorch (FSDL 2022) | 7:09 | NA
+04 | 6fSd8RdtDBs | Lab 02: PyTorch Lightning and Convolutional NNs (FSDL 2022) | 8:37 | NA
+05 | lsWLgQyaeik | Lab 03: Transformers and Paragraphs (FSDL 2022) | 10:44 | NA
+06 | BPYOsDCZbno | Lecture 02: Development Infrastructure & Tooling (FSDL 2022) | 51:52 | NA
+07 | NEGDJuINE9E | Lab 04: Experiment Management (FSDL 2022) | 32:10 | NA
+08 | RLemHNAO5Lw | Lecture 03: Troubleshooting & Testing (FSDL 2022) | 42:42 | NA
+09 | D65SlCSoS-0 | Lab 05: Troubleshooting & Testing (FSDL 2022) | 29:15 | NA
+10 | Jlm4oqW41vY | Lecture 04: Data Management (FSDL 2022) | 34:53 | NA
+11 | zoS5Fx2Ou1Y | Lab 06: Data Annotation (FSDL 2022) | 15:16 | NA
+12 | W3hKjXg7fXM | Lecture 05: Deployment (FSDL 2022) | 57:29 | NA
+13 | 2j6rG-4zS6w | Lab 07: Web Deployment (FSDL 2022) | 31:03 | NA
+14 | nra0Tt3a-Oc | Lecture 06: Continual Learning (FSDL 2022) | 1:05:18 | NA
+15 | -mKzxSC0r7w | Lab 08: Monitoring (FSDL 2022) | 30:58 | NA
+16 | Rm11UeGwGgk | Lecture 07: Foundation Models (FSDL 2022) | 1:00:02 | NA
+17 | a54xH6nT4Sw | Lecture 08: ML Teams and Project Management (FSDL 2022) | 1:04:01 | NA
+18 | 7FQpbYTqjAA | Lecture 09: Ethics (FSDL 2022) | 1:25:02 | NA

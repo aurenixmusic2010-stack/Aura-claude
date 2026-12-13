@@ -1,0 +1,175 @@
+001 | TrcCbdWwCBc | Multivariable functions | Multivariable calculus | Khan Academy | 6:02 | Khan Academy
+002 | iBgOoaeLUcM | Representing points in 3d | Multivariable calculus | Khan Academy | 6:39 | Khan Academy
+003 | 2DRmfxkH_VI | Introduction to 3d graphs | Multivariable calculus | Khan Academy | 7:06 | Khan Academy
+004 | E9bAwP7iK80 | Interpreting graphs with slices | Multivariable calculus | Khan Academy | 5:38 | Khan Academy
+005 | WsZj5Rb6do8 | Contour plots | Multivariable calculus | Khan Academy | 5:36 | Khan Academy
+006 | bb4bSCjlFAw | Parametric curves | Multivariable calculus | Khan Academy | 5:51 | Khan Academy
+007 | 345SnWfahhY | Parametric surfaces | Multivariable calculus | Khan Academy | 6:21 | Khan Academy
+008 | 5FWAVmwMXWg | Vector fields, introduction | Multivariable calculus | Khan Academy | 5:05 | Khan Academy
+009 | VJ2ZDLQk3IQ | Fluid flow and vector fields | Multivariable calculus | Khan Academy | 3:35 | Khan Academy
+010 | Go3UvzbsSGo | 3d vector fields, introduction | Multivariable calculus | Khan Academy | 5:10 | Khan Academy
+011 | ZiMYRBtDB2M | 3d vector field example | Multivariable calculus | Khan Academy | 4:04 | Khan Academy
+012 | roRR6A3TozM | Transformations, part 1 | Multivariable calculus | Khan Academy | 5:16 | Khan Academy
+013 | Rkm0dLTYUuw | Transformations, part 2 | Multivariable calculus | Khan Academy | 4:38 | Khan Academy
+014 | U2SQXHMqclc | Transformations, part 3 | Multivariable calculus | Khan Academy | 3:29 | Khan Academy
+015 | AXqhWeUEtQU | Partial derivatives, introduction | 10:56 | Khan Academy
+016 | dfvnCHqzK54 | Partial derivatives and graphs | 6:54 | Khan Academy
+017 | kdMep5GUOBw | Formal definition of partial derivatives | 7:58 | Khan Academy
+018 | J08-L2buigM | Symmetry of second partial derivatives | 7:02 | Khan Academy
+019 | tIpKfDc295M | Gradient | 5:31 | Khan Academy
+020 | _-02ze7tf08 | Gradient and graphs | 6:11 | Khan Academy
+021 | N_ZRcLheNv0 | Directional derivative | 7:14 | Khan Academy
+022 | 4RBkIJPG6Yo | Directional derivative, formal definition | 6:39 | Khan Academy
+023 | 4tdyIGIEtNU | Directional derivatives and slope | 8:50 | Khan Academy
+024 | TEB2z7ZlRAw | Why the gradient is the direction of steepest ascent | 10:32 | Khan Academy
+025 | ZTbTYEMvo10 | Gradient and contour maps | 6:17 | Khan Academy
+026 | sBldw95xMD4 | Position vector valued functions | Multivariable Calculus | Khan Academy | 7:45 | Khan Academy
+027 | E9Q_Lc0g1xE | Derivative of a position vector valued function | Multivariable Calculus | Khan Academy | 14:45 | Khan Academy
+028 | FYMn61HLw1k | Differential of a vector valued function | Multivariable Calculus | Khan Academy | 5:04 | Khan Academy
+029 | vcwvzUVLPw0 | Vector valued function derivative example | Multivariable Calculus | Khan Academy | 12:45 | Khan Academy
+030 | NO3AqAaAE6o | Multivariable chain rule | 9:33 | Khan Academy
+031 | hFvBZf-Jx28 | Multivariable chain rule intuition | 7:47 | Khan Academy
+032 | qZlBjnC3iro | Vector form of the multivariable chain rule | 5:25 | Khan Academy
+033 | m2mW2FQJgEE | Multivariable chain rule and directional derivatives | 6:41 | Khan Academy
+034 | 5mMLaK1ByZc | More formal treatment of multivariable chain rule | 11:55 | Khan Academy
+035 | ugtUGhBSeE0 | Curvature intuition | 4:12 | Khan Academy
+036 | gspjhwSNMWs | Curvature formula, part 1 | 6:06 | Khan Academy
+037 | Q-BxnC-uWQo | Curvature formula, part 2 | 7:06 | Khan Academy
+038 | 8V4_4M90RfA | Curvature formula, part 3 | 8:37 | Khan Academy
+039 | WmdN_iPhxAI | Curvature formula, part 4 | 8:34 | Khan Academy
+040 | 8aHUrjgF6s0 | Curvature formula, part 5 | 7:46 | Khan Academy
+041 | AE8NVTyESd8 | Curvature of a helix, part 1 | 6:28 | Khan Academy
+042 | kjNgXVZ1aZ4 | Curvature of a helix, part 2 | 7:19 | Khan Academy
+043 | biK6_fWLDRc | Curvature of a cycloid | 4:43 | Khan Academy
+044 | ln43wOC3iC4 | Computing the partial derivative of a vector-valued function | 2:18 | Khan Academy
+045 | e7Nel0UoXR8 | Partial derivative of a parametric surface, part 1 | 9:29 | Khan Academy
+046 | lz8L-0SoMo0 | Partial derivative of a parametric surface, part 2 | 7:03 | Khan Academy
+047 | ar9SeJpbPI8 | Partial derivatives of vector fields | 8:34 | Khan Academy
+048 | VhtFSSq3lXo | Partial derivatives of vector fields, component by component | 7:31 | Khan Academy
+049 | c0MR-vWiUPU | Divergence intuition, part 1 | 6:21 | Khan Academy
+050 | Yeie-aJT2eU | Divergence intuition, part 2 | 5:28 | Khan Academy
+051 | uOX7SijjH9w | Divergence formula, part 1 | 3:39 | Khan Academy
+052 | TKlpZ0UUJTQ | Divergence formula, part 2 | 6:04 | Khan Academy
+053 | AlXVrAOls-8 | Divergence example | 4:11 | Khan Academy
+054 | TyYlBXNETZE | Divergence notation | 4:49 | Khan Academy
+055 | eEwZeY51mT0 | 2d curl intuition | 3:54 | Khan Academy
+056 | qF9Kz37Ksq0 | 2d curl formula | 5:43 | Khan Academy
+057 | cAAEMza4GvQ | 2d curl example | 5:39 | Khan Academy
+058 | szLkF7isbI0 | 2d curl nuance | 5:00 | Khan Academy
+059 | h5BmWo5_sc8 | Describing rotation in 3d with a vector | 6:06 | Khan Academy
+060 | erMopRd-MXg | 3d curl intuition, part 1 | 5:50 | Khan Academy
+061 | 4yzV8m8X3Kk | 3d curl intuition, part 2 | 8:17 | Khan Academy
+062 | a_49iMi10kg | 3d curl formula, part 1 | 7:40 | Khan Academy
+063 | 0k4tWeI3R0Y | 3d curl formula, part 2 | 6:12 | Khan Academy
+064 | GRuEOLcdWjo | 3d curl computation example | 5:36 | Khan Academy
+065 | EW08rD-GFh0 | Laplacian intuition | 5:31 | Khan Academy
+066 | XbCvGRjjzgg | Laplacian computation example | 5:21 | Khan Academy
+067 | 6cMn1F6bNPU | Explicit Laplacian formula | 4:03 | Khan Academy
+068 | JQSC0lCPG24 | Harmonic Functions | 10:56 | Khan Academy
+069 | VmfTXVG9S0U | Jacobian prerequisite knowledge | 9:22 | Khan Academy
+070 | Vnga_psnCAo | Local linearity for a multivariable function | 5:23 | Khan Academy
+071 | bohL918kXQk | The Jacobian matrix | 6:22 | Khan Academy
+072 | CGbBbH1e7Yw | Computing a Jacobian matrix | 3:53 | Khan Academy
+073 | p46QWyHQE6M | The Jacobian Determinant | 8:53 | Khan Academy
+074 | cHNT7_F8m1Y | What is a tangent plane | 3:20 | Khan Academy
+075 | H2hOwKszKRo | Controlling a plane in space | 10:40 | Khan Academy
+076 | QL6qb1h65hg | Computing a tangent plane | 9:41 | Khan Academy
+077 | o7_zS7Bx2VA | Local linearization | 9:13 | Khan Academy
+078 | 80bJA_tSbo4 | What do quadratic approximations look like | 4:42 | Khan Academy
+079 | UV5yj5A3QIM | Quadratic approximation formula, part 1 | 7:09 | Khan Academy
+080 | szHMvVXxp-g | Quadratic approximation formula, part 2 | 9:50 | Khan Academy
+081 | fW3snxnCPEY | Quadratic approximation example | 12:09 | Khan Academy
+082 | LbBcuZukCAw | The Hessian matrix | Multivariable calculus | Khan Academy | 6:10 | Khan Academy
+083 | 0yEiCV-xEWQ | Expressing a quadratic form with a matrix | 8:20 | Khan Academy
+084 | ClFrIg0PpnM | Vector form of multivariable quadratic approximation | 8:35 | Khan Academy
+085 | ux7EQ3ip2DU | Multivariable maxima and minima | 8:04 | Khan Academy
+086 | 8aAU4r_pUUU | Saddle points | 5:50 | Khan Academy
+087 | nRJM4mY-Pq0 | Warm up to the second partial derivative test | 11:37 | Khan Academy
+088 | m1FhUjMMv30 | Second partial derivative test | 11:52 | Khan Academy
+089 | sJo7D74PAak | Second partial derivative test intuition | 10:43 | Khan Academy
+090 | shWXeUn5BHk | Second partial derivative test example, part 1 | 6:11 | Khan Academy
+091 | TqslX-bUTD8 | Second partial derivative test example, part 2 | 7:43 | Khan Academy
+092 | vwUV2IDLP8Q | Constrained optimization introduction | 6:29 | Khan Academy
+093 | yuqB-d5MjZA | Lagrange multipliers, using tangency to solve constrained optimization | 8:43 | Khan Academy
+094 | aep6lwPqm6I | Finishing the intro lagrange multiplier example | 6:39 | Khan Academy
+095 | BSKtQcLQLWU | Lagrange multiplier example, part 1 | 7:50 | Khan Academy
+096 | 5gCx5YCmXbI | Lagrange multiplier example, part 2 | 6:51 | Khan Academy
+097 | hQ4UNu1P2kw | The Lagrangian | 12:28 | Khan Academy
+098 | m-G3K2GPmEQ | Meaning of Lagrange multiplier | 10:08 | Khan Academy
+099 | b9B2FZ5cqbM | Proof for the meaning of Lagrange multipliers | Multivariable Calculus | Khan Academy | 17:19 | Khan Academy
+100 | _60sKaoRmhU | Introduction to the line integral | Multivariable Calculus | Khan Academy | 18:49 | Khan Academy
+101 | uXjQ8yc9Pdg | Line integral example 1 | Line integrals and Green's theorem | Multivariable Calculus | Khan Academy | 13:03 | Khan Academy
+102 | wyTjyQMVvc4 | Line integral example 2 (part 1) | Multivariable Calculus | Khan Academy | 12:53 | Khan Academy
+103 | Qqanbd3gLhw | Line integral example 2 (part 2) | Multivariable Calculus | Khan Academy | 9:58 | Khan Academy
+104 | t3cJYNdQLYg | Line integrals and vector fields | Multivariable Calculus | Khan Academy | 16:47 | Khan Academy
+105 | AFF8FXxt5os | Using a line integral to find the work done by a vector field example | Khan Academy | 11:32 | Khan Academy
+106 | eGRZKkmI_fo | Parametrization of a reverse path | Khan Academy | 7:27 | Khan Academy
+107 | 99pD1-6ZpuM | Scalar field line integral independent of path direction | Multivariable Calculus | Khan Academy | 16:22 | Khan Academy
+108 | fuSOY9r1R6w | Vector field line integrals dependent on path direction | Multivariable Calculus | Khan Academy | 15:51 | Khan Academy
+109 | K_fgnCJOI8I | Path independence for line integrals | Multivariable Calculus | Khan Academy | 17:14 | Khan Academy
+110 | I2dbzp0zHuw | Closed curve line integrals of conservative vector fields | Multivariable Calculus | Khan Academy | 8:25 | Khan Academy
+111 | Q9t1LghwdGc | Example of closed line integral of conservative field | Multivariable Calculus | Khan Academy | 11:02 | Khan Academy
+112 | LpY8Qa3IP1w | Second example of line integral of conservative vector field | Multivariable Calculus | Khan Academy | 10:19 | Khan Academy
+113 | 85zGYB-34jQ | Double integral 1 | Double and triple integrals | Multivariable Calculus | Khan Academy | 10:29 | Khan Academy
+114 | TdLD2Zh-nUQ | Double integrals 2 | Double and triple integrals | Multivariable Calculus | Khan Academy | 9:51 | Khan Academy
+115 | z8BM6cHifPA | Double integrals 3 | Double and triple integrals | Multivariable Calculus | Khan Academy | 8:04 | Khan Academy
+116 | twT-WZChfZ8 | Double integrals 4 | Double and triple integrals | Multivariable Calculus | Khan Academy | 9:24 | Khan Academy
+117 | hrIPO8mQqtw | Double integrals 5 | Double and triple integrals | Multivariable Calculus | Khan Academy | 9:51 | Khan Academy
+118 | 0pv0QtOi5l8 | Double integrals 6 | Double and triple integrals | Multivariable Calculus | Khan Academy | 9:59 | Khan Academy
+119 | vr0sTKbV7lI | Triple integrals 1 | Double and triple integrals | Multivariable Calculus | Khan Academy | 10:38 | Khan Academy
+120 | vxQvL_WhBGU | Triple integrals 2 | Double and triple integrals | Multivariable Calculus | Khan Academy | 7:26 | Khan Academy
+121 | ZN2PfqZ4ihM | Triple integrals 3 | Double and triple integrals | Multivariable Calculus | Khan Academy | 11:48 | Khan Academy
+122 | owKAHXf1y1A | Introduction to parametrizing a surface with two parameters | Multivariable Calculus | Khan Academy | 19:03 | Khan Academy
+123 | bJ_09eoCmag | Determining a position vector-valued function for a parametrization of two parameters | Khan Academy | 16:33 | Khan Academy
+124 | c7ByaI3T7Dc | Partial derivatives of vector-valued functions | Multivariable Calculus | Khan Academy | 10:07 | Khan Academy
+125 | 9k97m8oWnaY | Introduction to the surface integral | Multivariable Calculus | Khan Academy | 22:14 | Khan Academy
+126 | 7sQCcGlK2bY | Example of calculating a surface integral part 1 | Multivariable Calculus | Khan Academy | 10:45 | Khan Academy
+127 | qQAhhithHa8 | Example of calculating a surface integral part 2 | Multivariable Calculus | Khan Academy | 10:29 | Khan Academy
+128 | s2_NTiISZl4 | Example of calculating a surface integral part 3 | Multivariable Calculus | Khan Academy | 9:54 | Khan Academy
+129 | E_Hwhp74Rhc | Surface integral example part 1: Parameterizing the unit sphere | Khan Academy | 11:05 | Khan Academy
+130 | tyVCA_8MUV4 | Surface integral example part 2: Calculating the surface differential | Khan Academy | 12:51 | Khan Academy
+131 | uzOXGgAgmPs | Surface integral example part 3: The home stretch | Multivariable Calculus | Khan Academy | 12:39 | Khan Academy
+132 | PpUWpxAb39w | Surface integral ex2 part 1: Parameterizing the surface | Multivariable Calculus | Khan Academy | 5:10 | Khan Academy
+133 | ItW5CxLsLSo | Surface integral ex2 part 2: Evaluating integral | Multivariable Calculus | Khan Academy | 9:51 | Khan Academy
+134 | EOpzN8ZHqpU | Surface integral ex3 part 1: Parameterizing the outside surface | Khan Academy | 9:00 | Khan Academy
+135 | xGiILI906C4 | Surface integral ex3 part 2: Evaluating the outside surface | Multivariable Calculus | Khan Academy | 9:10 | Khan Academy
+136 | wiVWafc3JBM | Surface integral ex3 part 3: Top surface | Multivariable Calculus | Khan Academy | 12:41 | Khan Academy
+137 | bhrmEy0wvD0 | Surface integral ex3 part 4: Home stretch | Multivariable Calculus | Khan Academy | 4:02 | Khan Academy
+138 | ivg3dLTarbs | Conceptual understanding of flux in three dimensions | Multivariable Calculus | Khan Academy | 8:23 | Khan Academy
+139 | usH9VUi2-Xg | Constructing a unit normal vector to a surface | Multivariable Calculus | Khan Academy | 6:23 | Khan Academy
+140 | NCwwfvPEVn8 | Vector representation of a surface integral | Multivariable Calculus | Khan Academy | 9:35 | Khan Academy
+141 | l5zJvZKfMYE | Green's theorem proof part 1 | Multivariable Calculus | Khan Academy | 14:26 | Khan Academy
+142 | qdFD-0OWBRo | Green's theorem proof (part 2) | Multivariable Calculus | Khan Academy | 19:27 | Khan Academy
+143 | gGXnILbrhsM | Green's theorem example 1 | Multivariable Calculus | Khan Academy | 10:31 | Khan Academy
+144 | sSyPAAyL8nQ | Green's theorem example 2 | Multivariable Calculus | Khan Academy | 7:07 | Khan Academy
+145 | _9x2cqO7-Ig | Constructing a unit normal vector to a curve | Multivariable Calculus | Khan Academy | 10:08 | Khan Academy
+146 | eoJGBr-tJXo | 2D divergence theorem | Line integrals and Green's theorem | Multivariable Calculus | Khan Academy | 14:43 | Khan Academy
+147 | qs0hRHfnzTQ | Conceptual clarification for 2D divergence theorem | Multivariable Calculus | Khan Academy | 9:28 | Khan Academy
+148 | 9iaYNaENVH4 | Stokes' theorem intuition | Multivariable Calculus | Khan Academy | 12:12 | Khan Academy
+149 | TPov_v9mLWc | Green's and Stokes' theorem relationship | Multivariable Calculus | Khan Academy | 6:54 | Khan Academy
+150 | 84NkvxfMPtM | Orienting boundary with surface | Multivariable Calculus | Khan Academy | 3:29 | Khan Academy
+151 | U6U4HhR3Fqc | Orientation and stokes | Multivariable Calculus | Khan Academy | 4:26 | Khan Academy
+152 | yDB-191sa2M | Conditions for stokes theorem | Multivariable Calculus | Khan Academy | 4:44 | Khan Academy
+153 | E2MRMdaPKcc | Stokes example part 1 | Multivariable Calculus | Khan Academy | 3:10 | Khan Academy
+154 | 9bwy85M1Zxg | Stokes example part 2: Parameterizing the surface | Multivariable Calculus | Khan Academy | 4:02 | Khan Academy
+155 | VPz4bCQDGgk | Stokes example part 3: Surface to double integral | Multivariable Calculus | Khan Academy | 8:05 | Khan Academy
+156 | clL2jLXtX4I | Stokes example part 4: Curl and final answer | Multivariable Calculus | Khan Academy | 6:54 | Khan Academy
+157 | A57_63yP1UU | Evaluating line integral directly - part 1 | Multivariable Calculus | Khan Academy | 7:44 | Khan Academy
+158 | Jhu1M53AF0E | Evaluating line integral directly - part 2 | Multivariable Calculus | Khan Academy | 6:23 | Khan Academy
+159 | XyiQ2dwJHXE | 3D divergence theorem intuition | Divergence theorem | Multivariable Calculus | Khan Academy | 9:14 | Khan Academy
+160 | asyIsn59Lnc | Divergence theorem example 1 | Divergence theorem | Multivariable Calculus | Khan Academy | 10:45 | Khan Academy
+161 | qIBqvr5_QqQ | Stokes' theorem proof part 1 | Multivariable Calculus | Khan Academy | 5:14 | Khan Academy
+162 | apWQoMKVmW4 | Stokes' theorem proof part 2 | Multivariable Calculus | Khan Academy | 7:39 | Khan Academy
+163 | 4o4P7KrkzXg | Stokes' theorem proof part 3 | Multivariable Calculus | Khan Academy | 4:11 | Khan Academy
+164 | 1og25U-d3_8 | Stokes' theorem proof part 4 | Multivariable Calculus | Khan Academy | 7:19 | Khan Academy
+165 | a29qZSRDBdE | Stokes' theorem proof part 5 | Multivariable Calculus | Khan Academy | 5:28 | Khan Academy
+166 | 02gVmoObrjM | Stokes' theorem proof part 6 | Multivariable Calculus | Khan Academy | 5:27 | Khan Academy
+167 | YT6XwkcPcsw | Stokes' theorem proof part 7 | Multivariable Calculus | Khan Academy | 11:49 | Khan Academy
+168 | A11AfJ2-3rE | Type I regions in three dimensions | Divergence theorem | Multivariable Calculus | Khan Academy | 8:39 | Khan Academy
+169 | pZ_2bATPi2I | Type II regions in three dimensions | Divergence theorem | Multivariable Calculus | Khan Academy | 7:29 | Khan Academy
+170 | bxGnbVOtRYo | Type III regions in three dimensions | Divergence theorem | Multivariable Calculus | Khan Academy | 6:33 | Khan Academy
+171 | vCAFlt4pQSQ | Divergence theorem proof (part 1) | Divergence theorem | Multivariable Calculus | Khan Academy | 8:29 | Khan Academy
+172 | OM3e-J3euXo | Divergence theorem proof (part 2) | Divergence theorem | Multivariable Calculus | Khan Academy | 7:30 | Khan Academy
+173 | 3_W6bGuTfzU | Divergence theorem proof (part 3) | Divergence theorem | Multivariable Calculus | Khan Academy | 6:21 | Khan Academy
+174 | lUD7ti47IQc | Divergence theorem proof (part 4) | Divergence theorem | Multivariable Calculus | Khan Academy | 8:09 | Khan Academy
+175 | DrRsXhln4S8 | Divergence theorem proof (part 5) | Divergence theorem | Multivariable Calculus | Khan Academy | 3:12 | Khan Academy

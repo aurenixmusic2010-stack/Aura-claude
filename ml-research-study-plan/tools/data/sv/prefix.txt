@@ -1,0 +1,6 @@
+yu27PWzJI_Y | What is Prompt Tuning? | 8:33 | IBM Technology
+HcVtpLAGMXo | LLM (Parameter Efficient) Fine Tuning - Explained! | 23:07 | CodeEmporium
+t1caDsMzWBk | LoRA & QLoRA Fine-tuning Explained In-Depth | 14:39 | Mark Hennings
+8uy_WII76L0 | LLM2 Module 2 - Efficient Fine-Tuning | 2.3 PEFT and Soft Prompt | 13:27 | Databricks
+GI33C9FYmCc | Fine-Tune a Giant AI Without Touching Its Weights - PEFT, Adapters & Prefix Tuning Explained | 38:43 | Cogitute AI
+WjR1W9PE7q0 | Parameter Efficient Fine Tuning PEFT | 13:51 | Machine Learning Studio

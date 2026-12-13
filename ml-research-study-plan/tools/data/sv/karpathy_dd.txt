@@ -1,0 +1,6 @@
+7xTGNNLPyMI | Deep Dive into LLMs like ChatGPT | 3:31:24 | Andrej Karpathy
+zjkBMFhNj_g | [1hr Talk] Intro to Large Language Models | 59:48 | Andrej Karpathy
+EWvNQjAaOHw | How I use LLMs | 2:11:12 | Andrej Karpathy
+PHMpTkoyorc | Andrej Karpathy Deep Dive into LLMs like ChatGPT summarized | 15:19 | Data Science in your pocket
+yPK61_HZaU8 | Глубокое погружение в LLM | Большие Языковые Модели ChatGPT DeepSeek | Обучение ИИ | Андрей Карпаты | 3:31:23 | Кос Ибрагимов | СМО про ИИ и Маркетинг
+kCc8FmEb1nY | Let's build GPT: from scratch, in code, spelled out. | 1:56:20 | Andrej Karpathy

@@ -1,0 +1,6 @@
+1 | -K3bZYHYHEA | Part 1: Welcome to the Distributed Data Parallel (DDP) Tutorial Series | 1:57 | NA
+2 | Cvdhwx-OBBo | Part 2: What is Distributed Data Parallel (DDP) | 3:16 | NA
+3 | -LAtx9Q6DA8 | Part 3: Multi-GPU training with DDP (code walkthrough) | 10:14 | NA
+4 | 9kIvQOiwYzg | Part 4: Multi-GPU DDP Training with Torchrun (code walkthrough) | 11:07 | NA
+5 | KaAJtI1T2x4 | Part 5: Multinode DDP Training with Torchrun (code walkthrough) | 9:09 | NA
+6 | XFsFDGKZHh4 | Part 6: Training a GPT-like model with DDP (code walkthrough) | 14:57 | NA

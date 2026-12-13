@@ -1,0 +1,5 @@
+Nk7qDiLHyuU | LiteLLM AI Gateway: Routing, API Keys, Budgets, and Guardrails for Local and Cloud Models | 9:13 | Paul Zuradzki
+mwP4sdp7gW0 | LiteLLM: Free Open Source Gateway to Manage All Your LLM Providers | 8:27 | Elestio
+QkElI_HcuT8 | I Built an Auto Router for Local LLMs with LiteLLM + Pi Coding Agent | 20:05 | Execute Automation
+KKM2MjznzYk | What is LiteLLM and Why it is the Leading Open Source LLM Gateway? | 1:32 | LiteLLM AI Gateway
+I8AqT4uCToo | Bifrost vs LiteLLM (2026): Which AI Gateway Is Actually Faster? | 6:16 | AI Quality Nerd

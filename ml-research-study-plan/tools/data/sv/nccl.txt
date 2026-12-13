@@ -1,0 +1,6 @@
+T22e3fgit-A | Lecture 17: NCCL | 59:43 | GPU MODE
+Jz9E1_pNBS8 | NCCL Explained: How NVIDIA's GPU Communication Library Powers Distributed Deep Learning | 5:57 | Yi's Learning Notes
+BHqoXoRuH-I | NCCL: High-Speed Inter-GPU Communication for Large-Scale Training - Sylvain Jeaugey, NVIDIA | 41:06 | Coding Workflows
+2xMzQ1Z2Qe0 | MultiGPU + NCCL from the authors | 1:41:13 | GPU MODE
+kyQtbyR536I | Multi-GPU Communication Libraries for Scaling HPC and AI Workloads | NVIDIA GTC 2025 | 41:41 | NVIDIA Developer
+yZWHacgYhuk | PyTorch Symmetric Memory + NCCL Device APIs: A New Path Towards Multi-GP... Ke Wen & Sylvain Jeaugey | 24:32 | PyTorch Foundation

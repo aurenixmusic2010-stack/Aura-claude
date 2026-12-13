@@ -1,0 +1,8 @@
+eJIp_mgVLwE | Mutual Information, Clearly Explained!!! | 16:14 | StatQuest with Josh Starmer
+M3RoR0qQI5E | Mutual Information: Understanding Dependencies That Correlation Misses | 5:39 | The Synthetic Mind
+YtebGVx-Fxw | Entropy (for data science) Clearly Explained!!! | 16:35 | StatQuest with Josh Starmer
+kQH3_8-diBQ | Mutual Information - Explained | 3:36 | DataMListic
+9wCnvr7Xw4E | Bayes' Theorem, Clearly Explained!!!! | 14:00 | StatQuest with Josh Starmer
+pneluWj-U-o | The Fisher Information | 17:28 | Mutual Information
+C3p2wI4RAi8 | Importance Sampling | 12:46 | Mutual Information
+e9U0QAFbfLI | Cosine Similarity, Clearly Explained!!! | 10:14 | StatQuest with Josh Starmer

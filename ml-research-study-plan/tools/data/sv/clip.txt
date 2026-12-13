@@ -1,0 +1,6 @@
+X-rNSi7A5gA | OpenAI CLIP model explained | Contrastive Learning | Architecture | 1:18 | Mayank Pratap Singh
+KcSXcpluDe4 | How AI 'Understands' Images (CLIP) - Computerphile | 18:05 | Computerphile
+T9XSU0pKX2E | OpenAI CLIP: ConnectingText and Images (Paper Explained) | 48:07 | Yannic Kilcher
+8sVgLz3-W_s | What CLIP models are (Contrastive Language-Image Pre-training) | 6:35 | Super Data Science: ML & AI Podcast with Jon Krohn
+jXD6O93Ptks | OpenAI CLIP model explained | 12:08 | Machine Learning Studio
+FCDKn-vpn_o | CLIP - Explained! | 13:27 | CodeEmporium

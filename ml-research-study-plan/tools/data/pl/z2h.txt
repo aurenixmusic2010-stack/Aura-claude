@@ -1,0 +1,10 @@
+01 | VMj-3S1tku0 | The spelled-out intro to neural networks and backpropagation: building micrograd | 2:25:52 | Andrej Karpathy
+02 | PaCmpygFfXo | The spelled-out intro to language modeling: building makemore | 1:57:45 | Andrej Karpathy
+03 | TCH_1BHY58I | Building makemore Part 2: MLP | 1:15:40 | Andrej Karpathy
+04 | P6sfmUTpUmc | Building makemore Part 3: Activations & Gradients, BatchNorm | 1:55:58 | Andrej Karpathy
+05 | q8SA3rM6ckI | Building makemore Part 4: Becoming a Backprop Ninja | 1:55:24 | Andrej Karpathy
+06 | t3YJ5hKiMQ0 | Building makemore Part 5: Building a WaveNet | 56:22 | Andrej Karpathy
+07 | kCc8FmEb1nY | Let's build GPT: from scratch, in code, spelled out. | 1:56:20 | Andrej Karpathy
+08 | bZQun8Y4L2A | State of GPT | BRK216HFS | 42:40 | Microsoft Developer
+09 | zduSFxRajkE | Let's build the GPT Tokenizer | 2:13:35 | Andrej Karpathy
+10 | l8pRSuU81PU | Let's reproduce GPT-2 (124M) | 4:01:26 | Andrej Karpathy

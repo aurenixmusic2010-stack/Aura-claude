@@ -1,0 +1,6 @@
+0YqjeqLhDDE | Lecture 1 Part 1: Introduction and Motivation | 57:42 | MIT OpenCourseWare
+v8EIBpBEC6A | Lecture 2 Part 1: Derivatives in Higher Dimensions: Jacobians and Matrix Functions | 1:13:57 | MIT OpenCourseWare
+DH118YqIgow | Lecture 2 Part 2: Vectorization of Matrix Functions | 30:18 | MIT OpenCourseWare
+J7DzL2_Na80 | 1. The Geometry of Linear Equations | 39:49 | MIT OpenCourseWare
+BKo57m-uU1k | Lecture 3 Part 1: Kronecker Products and Jacobians | 53:05 | MIT OpenCourseWare
+9YtmGy-wfE4 | 2. Linear Algebra | 1:12:37 | MIT OpenCourseWare

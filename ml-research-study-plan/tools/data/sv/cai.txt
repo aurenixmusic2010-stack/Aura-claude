@@ -1,0 +1,6 @@
+B0GE-jSWH7w | Constitutional AI - Harmlessness from AI Feedback | 8:05 | ResGeek
+Z8fcKq7X6aw | Constitutional AI: Training a Harmless LLM from AI Feedback (RLAIF) | 13:10 | AI Papers Decoded
+nNHBb_2hMWI | RLAIF vs. RLHF: the technology behind Anthropic’s Claude (Constitutional AI Explained) | 5:54 | AssemblyAI
+ybfMgpx06b8 | Constitutional AI Explained | Training a Harmless AI With AI Feedback | 16:18 | Paper Explained
+BKe6HJzMz4o | Constitutional AI: Training Harmless Assistants with AI Feedback Instead of Human Labels | 12:09 | AI Papers Explained
+9L5HxhudWfM | Constitutional AI Explained: Harmless AI Without Human Harm Labels | 6:44 | Paper Frontier AI

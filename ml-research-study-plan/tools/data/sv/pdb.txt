@@ -1,0 +1,8 @@
+bHx8A8tbj2c | Start Python Debugging With pdb | 4:15 | Real Python
+0LPuG825eAk | python debugger crash course: pdb / breakpoint (beginner - intermediate) anthony explains #097 | 15:01 | anthonywritescode
+6KQ_h0XBmxk | How to Debug Your Python Code with the Python Debugger (pdb) | 29:07 | ProgrammingKnowledge
+SijGz115V-o | Python Debugging with pdb: A Beginner's Guide | 7:46 | CodeLucky
+a7qIcIaL4zs | Command-Line Python Debugging with pdb | 12:53 | NeuralNine
+djtuctqWdlU | How to Use Debugging Using PDB | Debugging in Python 3.12.1 | Introduction & PDB Debugging | 15:35 | Computing Knowledge
+btNa_f6F8OY | An Introduction to Python’s Debugger | Debugging in Python with Pdb | 21:08 | Hello Python By ProgrammingKnowledge
+b4p-SBjHh28 | Debugging Python with Visual Studio Code (VSCode) | 11:36 | ProgrammingKnowledge

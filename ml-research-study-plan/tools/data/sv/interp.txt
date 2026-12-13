@@ -1,0 +1,6 @@
+0LIACHcxpHU | #047 Interpretable Machine Learning - Christoph Molnar | 1:40:22 | Machine Learning Street Talk
+dT8W7jdIT5M | Interpretable Machine Learning - A Brief History, State-of-the-Art and Challenges | 38:51 | Christoph Molnar
+LBuGzyOkx7c | Cracking the Code: Machine Learning Made Understandable - Christoph Molnar | 57:20 | DataTalksClub ⬛
+WMpXU05GBBE | 120 Christoph Molnar, Author of Interpretable Machine Learning | 51:02 | Leanpub
+lx4SJOVtxI8 | Interpretable Machine Learning Models Simply Explained - Rulefit, GA2M, Rule Lists, and Scorecard | 1:12:36 | Rajistics - data science, AI, and machine learning
+OQ0MR1mbGLg | Interpreting Black Box Models with Christoph Molnar #40 | 55:19 | AI Stories Podcast - Neil Leiser

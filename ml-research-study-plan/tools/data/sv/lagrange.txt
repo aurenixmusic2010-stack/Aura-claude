@@ -1,0 +1,8 @@
+yuqB-d5MjZA | Lagrange multipliers, using tangency to solve constrained optimization | 8:43 | Khan Academy
+AXqhWeUEtQU | Partial derivatives, introduction | 10:56 | Khan Academy
+LbBcuZukCAw | The Hessian matrix | Multivariable calculus | Khan Academy | 6:10 | Khan Academy
+OQvtaPDFP2o | The Math Trick to BUILD Physics with | 1:15:44 | More in Depth
+t3cJYNdQLYg | Line integrals and vector fields | Multivariable Calculus | Khan Academy | 16:47 | Khan Academy
+tIpKfDc295M | Gradient | 5:31 | Khan Academy
+bohL918kXQk | The Jacobian matrix | 6:22 | Khan Academy
+rB83DpBJQsE | Divergence and curl:  The language of Maxwell's equations, fluid flow, and more | 15:42 | 3Blue1Brown

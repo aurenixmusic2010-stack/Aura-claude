@@ -1,0 +1,6 @@
+OY_ObCiMBSw | Azure Machine Learning Explained: MLOps, MLflow, Model Registry & Deployment #genai #ai #llm | 4:24 | AI Learning Hub
+IPEeJDsCHLI | The MLOps Lifecycle: Data Versioning, Tracking, Pipelines, Registry | 5:33 | Coding with Preet
+cUxRj3Jc0lQ | MLflow Model Registry: A Complete Guide to Managing ML Models | @CodeKamikaze | MlOps (7) | 11:58 | Code Kamikaze
+6kTVwX293Ec | MLOps Explained 🚀 | End-to-End ML Lifecycle, CI/CD & Monitoring (Complete Guide) | 11:12 | BMR EDUCATION
+1bLmE7b_TDY | Reproducibility and versioning of ML systems | Spela Poklukar | DSC Europe 2022 | 31:39 | Data Science Conference
+EHoeLnZeHus | Amazon SageMaker Model Registry Explained | Versioning, Governance & Hands-On Demo | 33:51 | ImTechnos

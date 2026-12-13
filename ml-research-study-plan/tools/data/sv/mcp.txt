@@ -1,0 +1,6 @@
+kQmXtrmQ5Zg | Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic | 1:44:12 | AI Engineer
+CQywdSdi5iA | The Model Context Protocol (MCP) | 19:35 | Anthropic
+CEvIs9y1uog | Don't Build Agents, Build Skills Instead – Barry Zhang & Mahesh Murag, Anthropic | 16:22 | AI Engineer
+-UQ6OZywZ2I | All You Need To Know About Model Context Protocol(MCP) | 24:43 | Krish Naik
+E2DEHOEbzks | Model Context Protocol (MCP) Explained for Beginners: AI Flight Booking Demo! | 24:10 | KodeKloud
+x-8pBqWiTzk | MCP: Origins and Requests For Startups — Theodora Chu, Model Context Protocol PM, Anthropic | 17:45 | AI Engineer

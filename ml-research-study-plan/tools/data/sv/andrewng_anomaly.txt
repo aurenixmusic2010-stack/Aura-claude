@@ -1,0 +1,6 @@
+UqqPm-Q4aMo | Anomaly Detection | ML-005 Lecture 15 | Stanford University | Andrew Ng | 1:30:57 | Machine Learning and AI
+2bwZ9yPIuSE | [Vietsub] Andrew Ng - Bài 76: Anomaly Detection - Phân phối Gauss | 10:28 | Lân ở Đức
+HfzN9wGhU_A | Anomaly Detection in Machine Learning | Gaussian Distribution Explained (Step-by-Step) | 7:18 | Coursesteach
+LSnFepQDWfc | 15   8   Anomaly Detection using the Multivariate Gaussian Distribution Optional 14 min | 14:04 | zz h
+PyTlGMiml6U | 93机器学习（Machine Learning）- 吴恩达（Andrew Ng）中文字幕版Anomaly Detection vs  Superv | 7:37 | la fe (一个人的独白)
+NOQoTxV0VoU | Basics of Anomaly Detection with Multivariate Gaussian Distribution | 18:15 | FELT Labs

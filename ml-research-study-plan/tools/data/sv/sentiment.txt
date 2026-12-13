@@ -1,0 +1,6 @@
+GSt00_-0ncQ | HuggingFace Crash Course - Sentiment Analysis, Model Hub, Fine Tuning | 38:12 | Patrick Loeber
+cWpgaIeF8pU | Hugging Face Tutorial (2024) - Sentiment Analysis, Text Generation, LLM | 17:08 | Karina Data Scientist
+szczpgOEdXs | Sentiment Analysis with BERT Neural Network and Python | 31:56 | Nicholas Renotte
+B2oQvZF2D1k | perform sentiment analysis with Deep Learning (Python) | Huggingface starter guide (Part 1) | 13:53 | wirednav
+NLvQ5oj-Sg4 | 1 - Fine-Tuning DistilBERT for Emotion Recognition using HuggingFace | NLP Hugging Face Project | 1:25:34 | Laxmi Kant | KGP Talkie
+KGUmhQMUBgo | Applied AI: Hugging Face Transformers Tutorial | Sentiment Analysis with BERT & Pipelines | 5:47 | AdiTOSH

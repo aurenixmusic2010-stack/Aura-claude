@@ -1,0 +1,8 @@
+tb8gHvYlCFs | Python Requests Tutorial: Request Web Pages, Download Images, POST Data, Read JSON, and More | 25:01 | Corey Schafer
+ng2o98k983k | Python Tutorial: Web Scraping with BeautifulSoup and Requests | 45:48 | Corey Schafer
+th5_9woFJmk | Python YouTube API Tutorial: Getting Started - Creating an API Key and Querying the API | 20:49 | Corey Schafer
+a6fIbtFB46g | Python Tutorial: Web Scraping with Requests-HTML | 56:27 | Corey Schafer
+Xi1F2ZMAZ7Q | Requests Library in Python - Beginner Crash Course | 20:32 | NeuralNine
+U2ZN104hIcc | Python Tutorial: pip - An in-depth look at the package management system | 9:06 | Corey Schafer
+1lxrb_ezP-g | How to Write Python Scripts to Analyze JSON APIs and Sort Results | 48:43 | Corey Schafer
+Xnbef8F_Yfc | Master Python Requests In 15 Minutes. Call Any API | 16:52 | Tech With Tim

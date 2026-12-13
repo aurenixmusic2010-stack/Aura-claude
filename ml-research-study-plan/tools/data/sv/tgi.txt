@@ -1,0 +1,6 @@
+MxOBZ-E2J8w | Deploying Fine‑Tuned Models on Hugging Face, VLLM, Text‑Generation‑Inference (TGI) | 16:03 | SH AI Academy
+m_iPBW1f780 | Hugging Face Text Generation Inference (TGI): Deploy and Serve Your LLM Model Efficiently | 6:05 | Nayankumar Gajjar
+1zJd6XwU9l4 | Text Generation with TGI on AWS Inferentia2 | Hugging Face | 6:16 | Dr Sam Mokhtari
+C2qVmEkzatY | Demo: Unleashing Gemma in production with Hugging Face Text Generation Inference (TGI) | 7:20 | Google for Developers
+qMbZqjWSRSQ | Serving Gemma on GKE using Text Generation Inference (TGI) | 5:43 | Container Bytes
+oxwsizy1Spw | Inference Providers: Best Way to Build with Open Source Models | 18:51 | Hugging Face

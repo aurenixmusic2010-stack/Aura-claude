@@ -1,0 +1,6 @@
+yBLNbeKbFKI | Simplify Data Preprocessing with Python's Column Transformer: A Step-by-Step Guide | 13:52 | Ryan & Matt Data Science
+jzKSAeJpC6s | Understanding Pipeline in Machine Learning with Scikit-learn (sklearn pipeline) | 9:07 | Dr. Data Science
+5TVj6iEBR4I | Column Transformer in Machine Learning | How to use ColumnTransformer in Sklearn | 15:41 | CampusX
+NGq8wnH5VSo | Use ColumnTransformer to apply different preprocessing to different columns | 3:24 | Data School
+Q0cH85HHvag | Scikit-learn Tutorial #7: ColumnTransformer | 15:18 | Mathew K Analytics
+K321evy-exY | scikit-learn Pipeline and ColumnTransformer Tutorial 2026: Preprocess, Tune, Save | 1:30 | FlowForge Lab

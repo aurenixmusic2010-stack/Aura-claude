@@ -1,0 +1,6 @@
+FThvfkXWqtE | MedAI #54: FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness | Tri Dao | 47:47 | Stanford MedAI
+gMOAud7hZg4 | FlashAttention - Tri Dao | Stanford MLSys #67 | 58:58 | Stanford MLSys Seminars
+LKwyHWYEIMQ | FlashAttention: Accelerate LLM training | 11:27 | Machine Learning Studio
+gBMO1JZav44 | How FlashAttention Accelerates Generative AI Revolution | 11:54 | Jia-Bin Huang
+iUlQJr2vwUg | Flash Attention in 3 minutes! | 3:13 | Kavishka Abeywardana
+rLtcZ3LwhMI | FLASH ATTENTION EXPLAINED IN 2 MINUTES | 1:54 | PEXT

@@ -1,0 +1,6 @@
+1 | NFo9v_yKQXA | Reinforcement Learning, by the Book | 18:19 | NA
+2 | _j6pvGEchWU | Bellman Equations, Dynamic Programming, Generalized Policy Iteration | Reinforcement Learning Part 2 | 21:33 | NA
+3 | bpUszPiWM7o | Monte Carlo And Off-Policy Methods | Reinforcement Learning Part 3 | 27:06 | NA
+4 | AJiG3ykOxmY | Temporal Difference Learning (including Q-Learning) | Reinforcement Learning Part 4 | 28:39 | NA
+5 | Vky0WVh_FSk | Function Approximation | Reinforcement Learning Part 5 | 21:16 | NA
+6 | e20EY4tFC_Q | Policy Gradient Methods | Reinforcement Learning Part 6 | 29:05 | NA

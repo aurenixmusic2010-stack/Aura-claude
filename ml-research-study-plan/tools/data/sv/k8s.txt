@@ -1,0 +1,6 @@
+s_o8dwzRlu4 | Kubernetes Crash Course for Absolute Beginners [NEW] | 1:12:04 | TechWorld with Nana
+X48VuDVv0do | Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours] | 3:36:55 | TechWorld with Nana
+Xv9dnKHO8tg | Kubernetes Simply Explained | 4:14 | TechWorld with Nana
+VnvRFRk_51k | What is Kubernetes | Kubernetes explained in 15 mins | 14:13 | TechWorld with Nana
+umXEmn3cMWY | Kubernetes Architecture explained | Kubernetes Tutorial 15 | 13:08 | TechWorld with Nana
+-ykwb1d0DXU | What is Helm in Kubernetes? Helm and Helm Charts explained  | Kubernetes Tutorial 23 | 14:16 | TechWorld with Nana

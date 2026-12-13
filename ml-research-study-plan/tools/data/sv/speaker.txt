@@ -1,0 +1,6 @@
+aeX15UQ-dCw | Speaker Verification | 1:15 | SkilliAlgo
+nvqs4BeG6mM | Verification: I-Vector PLDA System | 1:33 | Manwai Mak
+ZRfkcojsUD4 | Who is Real Bob? Adversarial Attacks on Speaker Recognition Systems | 13:25 | IEEE Symposium on Security and Privacy
+_kjxx4yDwVc | How to Build Speaker Recognition with SpeechBrain & PyTorch | Full Tutorial | 3:37 | Research Rocks
+8nZjiXEdMH0 | X-vectors: Robust DNN embeddings for speaker recognition | 21:44 | MLOps
+fBg70CVwH4Q | EEC201 Speaker Recognition 2021 | 16:41 | William Orozco

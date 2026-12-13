@@ -1,0 +1,6 @@
+ScWTYHQra5E | L11.6 Xavier Glorot and Kaiming He Initialization | 12:22 | Sebastian Raschka
+lyN-OCCrhuo | Weight Initialization | Xavier | He | Zero | Symmetry Problem | Deep Learning Part 7 | 18:06 | ByteQuest
+tYFO434Lpm0 | Weight Initialization for Deep Feedforward Neural Networks | 4:10 | AssemblyAI
+9dkq5XRJ3Uo | Weight Initialization Explained — Xavier, He & Why It Matters | 8:38 | CodeToAGI
+0tYkycTYMRw | Neural network weight initialization techniques - Xavier/Glorot | He/Kaiming | LeCun #learnintamil | 21:01 | Data Science with Keerthi
+nwVOSgcrbQI | Xavier/Glorot and He Weight Initialization in Deep Learning | 21:07 | CampusX

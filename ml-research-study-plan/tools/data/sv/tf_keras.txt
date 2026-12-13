@@ -1,0 +1,6 @@
+qFJeN9V1ZsI | Keras with TensorFlow Course - Python Deep Learning and Neural Networks for Beginners Tutorial | 2:47:55 | freeCodeCamp.org
+i8NETqtGHms | TensorFlow in 100 Seconds | 2:39 | Fireship
+wQ8BIBpya2k | Deep Learning with Python, TensorFlow, and Keras tutorial | 20:34 | sentdex
+gWvwu7qLjJs | TensorFlow Crash Course for Beginners (2026) | Daniel Bourke | 22:56:49 | Zero To Mastery and Daniel Bourke
+SY9o3jvuVbg | Intro to Python Deep Learning libraries- Tensorflow, Keras, PyTorch | Programming foundations for ML | 34:18 | Vizuara
+tPYj3fFJGjk | TensorFlow 2.0 Complete Course - Python Neural Networks for Beginners Tutorial | 6:52:08 | freeCodeCamp.org

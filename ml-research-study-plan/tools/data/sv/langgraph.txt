@@ -1,0 +1,6 @@
+29XE10U6ooc | LangChain Academy New Course: Introduction to LangGraph | 2:37 | LangChain
+B_BCeWhyD5Q | LangChain Academy New Course: LangGraph Essentials | 1:38 | LangChain
+z30BJFWe89c | Introduction to Deep Agents | LangChain Academy New Course | 1:43 | LangChain
+n5bY1gIq2gU | LangChain Academy New Course: Introduction to LangChain - Python | 2:26 | LangChain
+jGg_1h0qzaM | LangGraph Complete Course for Beginners – Complex AI Agents with Python | 3:09:52 | freeCodeCamp.org
+qAF1NjEVHhY | LangChain vs LangGraph: A Tale of Two Frameworks | 9:55 | IBM Technology

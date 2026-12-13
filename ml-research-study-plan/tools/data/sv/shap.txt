@@ -1,0 +1,6 @@
+MQ6fFDwjuco | SHAP values for beginners | What they mean and their applications | 7:07 | A Data Odyssey
+G2Qojy5IRtk | Shapley Values and Cooperative Game Theory | Machine Learning Interpretability | 6:51 | Soledad Galli | Data Scientist @ Train in Data
+NBg7YirBTN8 | Shapley Values : Data Science Concepts | 15:03 | ritvikmath
+-6LJuVhgIp4 | Shapley Values - Explained | 4:57 | DataMListic
+ck0vnh5bS_M | SHAP Values - Explained | 25:03 | NStatum
+kJLNqrJTpyA | Kaggle 30 Days of ML (Day 18) - SHAP - Shapley Values - Interpretable Machine Learning - XAI | 21:06 | 1littlecoder

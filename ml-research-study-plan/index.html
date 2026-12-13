@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI & ML research study plan</title>
+<meta name="claude:search" content="A week-by-week self-study plan for AI and machine-learning research at 30 minutes a day, from algebra, Python and linear algebra through classical ML, deep learning, reinforcement learning, transformers and LLMs, generative and multimodal AI, AI infrastructure and agents. Each week lists free YouTube lectures with exact durations and a practice task or project, with checkboxes, a timeline of all 194 weeks and a topic coverage map. Works like a course syllabus and progress tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ededea);--mute:light-dark(#5d5d58,#a9a9a3);--con:light-dark(#d8d8d4,#33332f);--con2:light-dark(#efefec,#242422);--line:light-dark(#c4c4bf,#3d3d39);--hi:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;font-weight:800;margin:0 0 10px;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.08;font-weight:800;margin:0 0 8px;letter-spacing:-.01em}
+h3{font-size:19px;line-height:1.25;margin:0;font-weight:700}
+p{margin:0 0 12px;max-width:70ch}
+.top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 48px;align-items:end}
+.lede{font-size:18px;color:var(--mute);max-width:56ch}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
+.figs div{background:var(--bg);padding:12px 14px}
+.figs b{display:block;font-size:clamp(26px,3vw,34px);line-height:1.05;font-weight:800}
+.figs span{font-size:14px;color:var(--mute)}
+/* timeline drawing */
+.tl{margin-top:34px;border:2px solid var(--ink);padding:16px 16px 12px;background:var(--con2)}
+.axis{display:grid;grid-template-columns:13em minmax(0,1fr);gap:12px;font-size:13px;color:var(--mute);margin-bottom:6px}
+.ticks{position:relative;height:18px}
+.ticks span{position:absolute;top:0;transform:translateX(-1px);border-left:1px solid var(--mute);padding-left:4px;white-space:nowrap}
+.row{display:grid;grid-template-columns:13em minmax(0,1fr);gap:12px;align-items:center;padding:5px 0}
+.row a.lab{font-size:14px;font-weight:600;text-decoration:none;line-height:1.2}
+.row a.lab small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.track{position:relative;height:26px}
+.bar{position:absolute;top:0;bottom:0;display:flex;gap:1px;background:var(--bg);outline:1px solid var(--ink)}
+.bar i{flex:1;background:var(--con);cursor:pointer}
+.bar i.d{background:var(--ink)}
+.bar i.c{background:var(--hi);outline:2px solid var(--ink);z-index:1}
+.legend{font-size:13px;color:var(--mute);margin:10px 0 0}
+/* controls */
+.ctl{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:22px}
+.ctl label{font-size:14px;color:var(--mute);display:flex;gap:8px;align-items:center}
+input[type=date],input[type=search]{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:2px solid var(--ink);padding:8px 10px;min-height:44px;border-radius:0}
+input[type=search]{width:min(320px,100%)}
+button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:8px 16px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;border-radius:0}
+button.ghost{background:transparent;color:var(--ink)}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.prog{flex:1 1 220px;display:flex;gap:10px;align-items:center;font-size:14px}
+.prog .m{flex:1;height:10px;background:var(--con);position:relative}
+.prog .m b{position:absolute;inset:0 auto 0 0;background:var(--ink)}
+/* nav */
+nav{display:flex;gap:6px 18px;white-space:nowrap;font-size:15px;border-block:2px solid var(--ink);padding-block:10px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+/* how it works */
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line);margin-top:20px}
+.how div{background:var(--bg);padding:16px}
+.how b{display:block;font-size:17px;margin-bottom:4px}
+.how p{font-size:15px;color:var(--mute);margin:0}
+/* phases */
+.ph{border-top:2px solid var(--ink)}
+.ph.alt{background:var(--con2)}
+.phead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px 48px;margin-bottom:22px}
+.kick{font-size:14px;color:var(--mute);margin-bottom:6px}
+.deliv{font-size:18px;font-weight:600;line-height:1.4;margin-bottom:10px}
+.links{list-style:none;padding:0;margin:8px 0 0;font-size:15px;display:grid;gap:4px}
+.links a{font-weight:600}
+.note{font-size:14px;color:var(--mute)}
+.blk{margin:26px 0 10px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.blk h3{font-size:21px}
+.blk span{color:var(--mute);font-size:14px}
+.weeks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.wk{background:var(--bg);border:2px solid var(--con);padding:14px 16px 12px;display:flex;flex-direction:column;gap:8px}
+.wk.done{border-color:var(--ink)}
+.wk.cur{border-color:var(--ink);box-shadow:inset 6px 0 0 var(--hi)}
+.wh{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.wh h4{margin:0;font-size:17px;line-height:1.25}
+.wh .sub{font-size:13px;color:var(--mute);font-weight:400;display:block;margin-top:2px}
+.chk{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;cursor:pointer;min-height:44px;padding-left:4px;flex:none}
+.chk input{width:22px;height:22px;accent-color:var(--ink);margin:0}
+.vids{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.vids li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font-size:15px;line-height:1.35}
+.vids li a{font-weight:500}
+.vids .src{grid-column:1;font-size:13px;color:var(--mute)}
+.vids .dur{grid-row:1;grid-column:2;font-size:13px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+.vids .seg{font-size:13px;color:var(--ink);background:var(--con);padding:0 5px;margin-left:4px;white-space:nowrap}
+.do{border-top:1px solid var(--con);padding-top:8px;margin:0;padding-left:0;list-style:none;font-size:15px;display:grid;gap:4px}
+.do li::before{content:"Do: ";font-weight:700}
+.tot{font-size:13px;color:var(--mute)}
+.pj{font-style:normal;font-size:12px;font-weight:700;background:var(--hi);color:#111;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.wk.pw{border-style:dashed}
+.empty{font-size:15px;color:var(--mute);margin:0}
+/* checklist */
+.cl{display:grid;gap:0;border-top:2px solid var(--ink)}
+.cl div{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) minmax(0,1.3fr);gap:6px 18px;padding:10px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.cl b{font-size:16px}
+.cl span{color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chips a{font-size:13px;text-decoration:none;border:1px solid var(--ink);padding:2px 7px;font-variant-numeric:tabular-nums}
+.chips a.d{background:var(--ink);color:var(--bg)}
+.res{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.res h3{font-size:17px;margin-bottom:8px}
+footer{font-size:14px;color:var(--mute)}
+.hide{display:none!important}
+@media(max-width:900px){.top,.phead{grid-template-columns:minmax(0,1fr)}.weeks{grid-template-columns:minmax(0,1fr)}.res{grid-template-columns:repeat(2,minmax(0,1fr))}.how{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.row,.axis{grid-template-columns:minmax(0,1fr);gap:4px}.axis>span{display:none}.cl div{grid-template-columns:minmax(0,1fr)}.res{grid-template-columns:minmax(0,1fr)}.figs b{font-size:24px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>AI &amp; ML research study plan</h1>
+    <p class="lede">From algebra to training, aligning and serving your own LLM and shipping five agent systems, 30 minutes a day. All eight parts and all 31 sections of your curriculum, in prerequisite order, with only free videos — each one checked for its real title and length.</p>
+   </div>
+   <div class="figs" id="figs">
+    <div><b>194 weeks</b><span>at 30 min a day</span></div>
+    <div><b>≈ 3 yr 9 mo</b><span>≈ 1 yr 10 mo at 1 hour a day</span></div>
+    <div><b>927 videos</b><span>about 410 hours, all free</span></div>
+    <div><b id="fin">—</b><span>finish date from your start date</span></div>
+   </div>
+  </div>
+  <div class="tl" aria-label="Timeline of all 194 weeks by phase">
+   <div class="axis"><span></span><div class="ticks" id="ticks"></div></div>
+   <div id="rows"><p class="empty">Loading the plan…</p></div>
+   <p class="legend">Each small block is one week. Black = done, yellow = this week. Tap a block to jump to that week.</p>
+  </div>
+  <div class="ctl">
+   <label for="start">Start date <input type="date" id="start"></label>
+   <div class="prog"><span id="pct">0 of 194 weeks done</span><span class="m"><b id="pbar" style="width:0"></b></span></div>
+   <button id="go">Go to this week</button>
+  </div>
+ </div>
+</header>
+
+<div class="band" style="padding-block:0">
+ <div class="wrap">
+  <nav class="scroll" id="nav"><a href="#how">How each week works</a></nav>
+  <div class="how" id="how">
+   <div><b>Weekdays: watch</b><p>About 25 minutes of the week’s videos at 1.25× speed, plus a few lines of notes. Long lectures are split; each part link starts at the right minute.</p></div>
+   <div><b>Weekend: do</b><p>The “Do” task: code it, solve it or build it. 27 weeks are whole project weeks with no videos; those projects are what make you employable, so don’t skip them.</p></div>
+   <div><b>Falling behind is normal</b><p>The weeks are a guide, not a deadline. Tick a week when it’s done; the timeline and finish date follow you.</p></div>
+  </div>
+  <div class="ctl" style="margin-top:18px">
+   <label for="q">Search videos and tasks <input type="search" id="q" placeholder="e.g. LoRA, PCA, Kubernetes"></label>
+   <label for="hd"><input type="checkbox" id="hd" style="width:22px;height:22px;accent-color:currentColor"> Hide finished weeks</label>
+  </div>
+ </div>
+</div>
+
+<main id="main"></main>
+
+<section class="band ph" id="checklist">
+ <div class="wrap">
+  <h2>Every topic in your curriculum has its own weeks</h2>
+  <p class="lede">All 31 sections, §1 to §31, broken into their subtopics. Each row links to the weeks whose videos or projects teach it. Some sections moved so that nothing is taught before its prerequisites: RL comes after deep learning, Linux and Git come with Python, and infrastructure comes before agents.</p>
+  <div class="cl" id="cl"></div>
+ </div>
+</section>
+
+<section class="band ph alt" id="resources">
+ <div class="wrap">
+  <h2>Free books, practice and compute</h2>
+  <p class="lede">Read alongside the videos, practise on real problems, train on free GPUs, and keep up with new research once you get to the LLM phase.</p>
+  <div class="res" id="res"></div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p>Every video and book here is free. Alex Aiken’s compiler lectures and one Andrew Ng lecture are re-uploads by others; Andrew Ng’s Machine Learning Specialization videos carry generic titles on YouTube, so the plan names each lesson. Free Colab and Kaggle GPUs cover almost every exercise; a multi-node training run is easier with a few dollars of cloud credit. Progress and start date are saved in this browser only.</p>
+ </div>
+</footer>
+
+<script src="plan.js"></script>
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hms = s => { const h = Math.floor(s/3600), m = Math.floor(s%3600/60), x = s%60; return (h ? h + ':' + String(m).padStart(2,'0') : m) + ':' + String(x).padStart(2,'0'); };
+const mins = s => { const m = Math.max(1, Math.round(s/60)); return m >= 60 ? (Math.floor(m/60) + ' h ' + (m%60 ? m%60 + ' min' : '')).trim() : m + ' min'; };
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+                set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const ymd = d => d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+const parse = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
+const fmt = (d, y) => d.toLocaleDateString(undefined, y ? {month:'short', day:'numeric', year:'numeric'} : {month:'short', day:'numeric'});
+
+let P = null;
+let done = new Set(store.get('mlp-done', []));
+let start = store.get('mlp-start', null);
+if (!start) { const t = new Date(); t.setDate(t.getDate() - ((t.getDay() + 6) % 7)); start = ymd(t); }
+const startEl = document.getElementById('start');
+startEl.value = start;
+
+const weekDate = n => { const d = parse(start); d.setDate(d.getDate() + (n-1)*7); return d; };
+const current = () => { for (const w of P.weeks) if (!done.has(w.w)) return w.w; return null; };
+
+function drawTimeline() {
+  const N = P.weeks.length, cur = current();
+  const yrs = [];
+  for (let y = 0; y*52 < N; y++) yrs.push(`<span style="left:${(y*52)/N*100}%">${weekDate(y*52+1).getFullYear()} · week ${y*52+1}</span>`);
+  document.getElementById('ticks').innerHTML = yrs.join('');
+  document.getElementById('rows').innerHTML = P.phases.map((ph, i) => {
+    const ws = P.weeks.filter(w => w.p === i), a = ws[0].w, b = ws[ws.length-1].w;
+    const cells = ws.map(w => `<i data-w="${w.w}" class="${done.has(w.w) ? 'd' : ''}${w.w === cur ? ' c' : ''}" title="Week ${w.w}: ${esc(w.b)}"></i>`).join('');
+    return `<div class="row"><a class="lab" href="#phase-${ph.key}">${esc(ph.short)}<small>Weeks ${a}–${b}</small></a>
+      <div class="track"><div class="bar" style="left:${(a-1)/N*100}%;width:${(b-a+1)/N*100}%">${cells}</div></div></div>`;
+  }).join('');
+}
+
+function weekCard(w) {
+  const d0 = weekDate(w.w), d1 = new Date(d0); d1.setDate(d1.getDate() + 6);
+  const tot = w.v.reduce((s, x) => s + x.e - x.s, 0);
+  const vids = w.v.map(x => {
+    const part = !(x.s === 0 && x.e === x.d);
+    const url = 'https://www.youtube.com/watch?v=' + encodeURIComponent(x.id) + (x.s ? '&t=' + x.s + 's' : '');
+    return `<li><a href="${url}">${esc(x.t)}</a><span class="dur">${mins(x.e - x.s)}</span>
+      <span class="src">${esc(x.c)}${part ? `<span class="seg">${hms(x.s)} → ${hms(x.e)}</span>` : ''}</span></li>`;
+  }).join('');
+  const tasks = w.tasks.filter(Boolean).map(t => `<li>${esc(t)}</li>`).join('');
+  const isDone = done.has(w.w), isCur = w.w === current();
+  return `<article class="wk${w.proj ? ' pw' : ''}${isDone ? ' done' : ''}${isCur ? ' cur' : ''}" id="week-${w.w}" data-w="${w.w}">
+    <div class="wh"><h4>Week ${w.w}${w.proj ? ' <em class="pj">Project</em>' : ''}<span class="sub">${fmt(d0)} – ${fmt(d1, true)} · part ${w.k} of ${w.n}${w.sec ? ' · ' + esc(w.sec) : ''}</span></h4>
+    <label class="chk"><input type="checkbox" data-w="${w.w}" ${isDone ? 'checked' : ''} aria-label="Week ${w.w} done"> Done</label></div>
+    ${vids ? `<ul class="vids">${vids}</ul><span class="tot">${mins(tot)} of video this week (≈ ${mins(tot/1.25)} at 1.25×)</span>` : '<p class="empty">No new videos: the whole week goes to the project.</p>'}
+    ${tasks ? `<ul class="do">${tasks}</ul>` : ''}
+  </article>`;
+}
+
+function renderMain() {
+  document.getElementById('main').innerHTML = P.phases.map((ph, i) => {
+    const ws = P.weeks.filter(w => w.p === i);
+    const blocks = ph.blocks.map(b => {
+      const bw = ws.filter(w => w.w >= b.start && w.w <= b.end);
+      const links = b.links.length ? `<ul class="links">${b.links.map(l => `<li><a href="${esc(l.u)}">${esc(l.t)}</a></li>`).join('')}</ul>` : '';
+      return `<div class="blk"><h3>${esc(b.title)}</h3><span>${b.sec ? esc(b.sec) + ' · ' : ''}Weeks ${b.start}–${b.end}</span></div>
+        ${b.note ? `<p class="note">${esc(b.note)}</p>` : ''}${links ? `<div style="margin-bottom:14px">${links}</div>` : ''}
+        <div class="weeks">${bw.map(weekCard).join('')}</div>`;
+    }).join('');
+    return `<section class="band ph${i % 2 ? ' alt' : ''}" id="phase-${ph.key}"><div class="wrap">
+      <div class="phead"><div><div class="kick">${esc(ph.course)} · weeks ${ws[0].w}–${ws[ws.length-1].w} (${ws.length} weeks)</div><h2>${esc(ph.title)}</h2></div>
+      <div><p class="deliv">Deliverable: ${esc(ph.deliverable)}</p><p>${esc(ph.intro)}</p></div></div>
+      ${blocks}</div></section>`;
+  }).join('');
+}
+
+function renderChecklist() {
+  document.getElementById('cl').innerHTML = P.checklist.map(c =>
+    `<div><b>${esc(c.t)}</b><span>${esc(c.s)}</span><div class="chips">${c.w.map(n => `<a href="#week-${n}" class="${done.has(n) ? 'd' : ''}">Week ${n}</a>`).join('')}</div></div>`).join('');
+  document.getElementById('res').innerHTML = P.resources.map(r =>
+    `<div><h3>${esc(r.t)}</h3><ul class="links">${r.items.map(l => `<li><a href="${esc(l.u)}">${esc(l.t)}</a></li>`).join('')}</ul></div>`).join('');
+}
+
+function refresh() {
+  const n = P.weeks.filter(w => done.has(w.w)).length, N = P.weeks.length;
+  document.getElementById('pct').textContent = `${n} of ${N} weeks done`;
+  document.getElementById('pbar').style.width = (n/N*100) + '%';
+  const end = weekDate(N); end.setDate(end.getDate() + 6);
+  document.getElementById('fin').textContent = fmt(end, true);
+  const cur = current();
+  for (const el of document.querySelectorAll('.wk')) {
+    const w = +el.dataset.w;
+    el.classList.toggle('done', done.has(w));
+    el.classList.toggle('cur', w === cur);
+  }
+  drawTimeline();
+  renderChecklist();
+  filter();
+}
+
+function filter() {
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const hd = document.getElementById('hd').checked;
+  for (const el of document.querySelectorAll('.wk')) {
+    const hit = !q || el.textContent.toLowerCase().includes(q);
+    el.classList.toggle('hide', !hit || (hd && done.has(+el.dataset.w)));
+  }
+}
+
+function dates() {
+  for (const w of P.weeks) {
+    const el = document.querySelector(`#week-${w.w} .sub`);
+    if (!el) continue;
+    const d0 = weekDate(w.w), d1 = new Date(d0); d1.setDate(d1.getDate() + 6);
+    el.textContent = `${fmt(d0)} – ${fmt(d1, true)} · part ${w.k} of ${w.n}` + (w.sec ? ' · ' + w.sec : '');
+  }
+}
+
+function boot(plan) {
+  P = plan;
+  document.getElementById('nav').innerHTML = '<a href="#how">How each week works</a>' +
+    P.phases.map(ph => `<a href="#phase-${ph.key}">${esc(ph.short)}</a>`).join('') +
+    '<a href="#checklist">Topic coverage</a><a href="#resources">Resources</a>';
+  renderMain();
+  refresh();
+  if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+}
+
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.matches('.chk input')) {
+    const w = +t.dataset.w;
+    t.checked ? done.add(w) : done.delete(w);
+    store.set('mlp-done', [...done]);
+    refresh();
+  }
+});
+document.getElementById('rows').addEventListener('click', e => {
+  const c = e.target.closest('i[data-w]');
+  if (c) { const el = document.getElementById('week-' + c.dataset.w); if (el) { el.classList.remove('hide'); el.scrollIntoView(); } }
+});
+startEl.addEventListener('change', () => { if (startEl.value) { start = startEl.value; store.set('mlp-start', start); dates(); refresh(); } });
+document.getElementById('go').addEventListener('click', () => { const c = current(); const el = c && document.getElementById('week-' + c); if (el) { el.classList.remove('hide'); el.scrollIntoView(); } });
+document.getElementById('q').addEventListener('input', filter);
+document.getElementById('hd').addEventListener('change', filter);
+
+if (window.PLAN) boot(window.PLAN);
+else fetch('plan.json').then(r => r.json()).then(boot).catch(() => {
+  document.getElementById('rows').innerHTML = '<p class="empty">The plan could not load. Reload the page to try again.</p>';
+});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+o68RRGxAtDo | Multi-Head Attention (MHA), Multi-Query Attention (MQA), Grouped Query Attention (GQA) Explained | 7:24 | DataMListic
+sKdQL8Bg4_o | Multi Query Attention (MQA) and Grouped Query Attention (GQA) explained !! | 6:31 | Under The Hood
+pVP0bu8QA2w | Variants of Multi-head attention: Multi-query (MQA) and Grouped-query attention (GQA) | 8:13 | Machine Learning Studio
+yzONjmXM8As | Multi-Query Attention & Grouped-Query Attention Explained Visually (MQA vs GQA) | 8:15 | Visual AI
+LOP2BRozd0s | Grouped Query Attention (GQA) Explained: A Smaller KV Cache | 10:30 | Softmaxedd
+Mn_9W1nCFLo | LLaMA explained: KV-Cache, Rotary Positional Embedding, RMS Norm, Grouped Query Attention, SwiGLU | 1:10:55 | Umar Jamil

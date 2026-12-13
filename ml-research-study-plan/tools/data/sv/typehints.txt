@@ -1,0 +1,8 @@
+0oBLMwHdZ2Y | The REAL Reason You Should Use Type Hints in Python | 13:01 | ArjanCodes
+dgBCEB2jVU0 | 5 Reasons Why You Should Use Type Hints In Python | 13:54 | ArjanCodes
+RwH2UzC2rIo | Python Tutorial: Type Hints - From Basic Annotations to Advanced Generics | 40:59 | Corey Schafer
+QORvB-_mbZ0 | Python Typing - Type Hints & Annotations | 24:46 | Tech With Tim
+lX9UQp2NwTk | The Ultimate Guide to Writing Classes in Python | 25:39 | ArjanCodes
+vhdUyGs_f6c | 5 Tips for Writing Clean Python Code | 25:59 | ArjanCodes
+g-Cytq7YDCc | Stop Writing Brittle Python Functions | 20:56 | ArjanCodes
+15WB30NqDT0 | The BIGGEST Misconception About Type Hints In Python Explained | 5:15 | Indently

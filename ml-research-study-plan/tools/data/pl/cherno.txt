@@ -1,0 +1,115 @@
+001 | 18c3MTX0PK0 | Welcome to C++ | 7:05 | NA
+002 | 1OsGXuNA5cc | How to Setup C++ on Windows | 8:36 | NA
+003 | 1E_kBSka_ec | How to Setup C++ on Mac | 3:29 | NA
+004 | LKLuvoY6U0I | How to Setup C++ on Linux | 8:12 | NA
+005 | SfGuIVzE_Os | How C++ Works | 20:21 | NA
+006 | 3tIqpEmWMLI | How the C++ Compiler Works | 17:55 | NA
+007 | H4s55GgAg0I | How the C++ Linker Works | 15:52 | NA
+008 | zB9RI8_wExo | Variables in C++ | 13:46 | NA
+009 | V9zuox47zr0 | Functions in C++ | 9:50 | NA
+010 | 9RJTQmK0YPI | C++ Header Files | 15:10 | NA
+011 | 0ebzPwixrJA | How to DEBUG C++ in VISUAL STUDIO | 19:20 | NA
+012 | qEgCT87KOfc | CONDITIONS and BRANCHES in C++ (if statements) | 23:43 | NA
+013 | qeH9Xv_90KM | BEST Visual Studio Setup for C++ Projects! | 12:08 | NA
+014 | _1AwR-un4Hk | Loops in C++ (for loops, while loops) | 12:20 | NA
+015 | a3IZ8WaIFAA | Control Flow in C++ (continue, break, return) | 8:20 | NA
+016 | DTxHyVn0ODg | POINTERS in C++ | 16:59 | NA
+017 | IzoFn3dfsPA | REFERENCES in C++ | 10:13 | NA
+018 | 2BP8NhxjrO0 | CLASSES in C++ | 8:42 | NA
+019 | fLgTtaqqJp0 | CLASSES vs STRUCTS in C++ | 8:32 | NA
+020 | 3dHBFBw13E0 | How to Write a C++ Class | 11:32 | NA
+021 | f3FVU-iwNuA | Static in C++ | 6:29 | NA
+022 | V-BFlMrBtqQ | Static for Classes and Structs in C++ | 9:12 | NA
+023 | x55jfOd5PEE | ENUMS in C++ | 7:45 | NA
+024 | FXhALMsHwEY | Constructors in C++ | 6:58 | NA
+025 | D8cWquReFqw | Destructors in C++ | 4:47 | NA
+026 | X8nYM8wdNRE | Inheritance in C++ | 8:00 | NA
+027 | oIV2KchSyGQ | Virtual Functions in C++ | 6:45 | NA
+028 | UWAdd13EfM8 | Interfaces in C++ (Pure Virtual Functions) | 6:55 | NA
+029 | 6OVQ8nh3KP0 | Visibility in C++ | 8:49 | NA
+030 | ENDaJi08jCU | Arrays in C++ | 18:31 | NA
+031 | ijIxcB9qjaU | How Strings Work in C++ (and how to use them) | 19:26 | NA
+032 | FeHZHF0f2dw | String Literals in C++ | 14:07 | NA
+033 | 4fJBrditnJU | CONST in C++ | 12:54 | NA
+034 | bP9z3H3cVMY | The Mutable Keyword in C++ | 6:56 | NA
+035 | 1nfuYMXjZsA | Member Initializer Lists in C++ (Constructor Initializer List) | 8:37 | NA
+036 | ezqsL-st8qg | Ternary Operators in C++ (Conditional Assignment) | 8:01 | NA
+037 | Ks97R1knQDY | How to CREATE/INSTANTIATE OBJECTS in C++ | 13:03 | NA
+038 | NUZdUSqsCs4 | The NEW Keyword in C++ | 10:53 | NA
+039 | Rr1NX1lH3oE | Implicit Conversion and the Explicit Keyword in C++ | 7:54 | NA
+040 | mS9755gF66w | OPERATORS and OPERATOR OVERLOADING in C++ | 12:44 | NA
+041 | Z_hPJ_EhceI | The "this" keyword in C++ | 6:08 | NA
+042 | iNuTwvD6ciI | Object Lifetime in C++ (Stack/Scope Lifetimes) | 11:00 | NA
+043 | UOB7-B2MfwA | SMART POINTERS in C++ (std::unique_ptr, std::shared_ptr, std::weak_ptr) | 11:37 | NA
+044 | BvR1Pgzzr38 | Copying and Copy Constructors in C++ | 20:52 | NA
+045 | 4p3grlSpWYA | The Arrow Operator in C++ | 7:53 | NA
+046 | PocJ5jXv8No | Dynamic Arrays in C++ (std::vector) | 14:14 | NA
+047 | HcESuwmlHEY | Optimizing the usage of std::vector in C++ | 9:44 | NA
+048 | f7mtWD9GdJ4 | Local Static in C++ | 7:40 | NA
+049 | or1dAmUO8k0 | Using Libraries in C++ (Static Linking) | 18:43 | NA
+050 | pLy69V2F_8M | Using Dynamic Libraries in C++ | 10:07 | NA
+051 | Wt4dxDNmDA8 | Making and Working with Libraries in C++ (Multiple Projects in Visual Studio) | 12:27 | NA
+052 | 3cm0VckC8q0 | How to Deal with Multiple Return Values in C++ | 17:20 | NA
+053 | I-hZkUa9mIs | Templates in C++ | 17:58 | NA
+054 | wJ1L2nSIV1s | Stack vs Heap Memory in C++ | 19:31 | NA
+055 | j3mYki1SrKE | Macros in C++ | 19:36 | NA
+056 | 2vOPEuiGXVo | The "auto" keyword in C++ | 17:04 | NA
+057 | Hw42GkHPyvk | Static Arrays in C++ (std::array) | 10:39 | NA
+058 | p4sDgQ-jao4 | Function Pointers in C++ | 12:41 | NA
+059 | mWgmBBz0y8c | Lambdas in C++ | 11:54 | NA
+060 | 4NYC-VU-svE | Why I don't "using namespace std" | 14:35 | NA
+061 | ts1Eek5w7ZA | Namespaces in C++ | 13:17 | NA
+062 | wXBcwHwIt_I | Threads in C++ | 11:35 | NA
+063 | oEx5vGNFrLk | Timing in C++ | 11:15 | NA
+064 | gNgUMA_Ur0U | Multidimensional Arrays in C++ (2D arrays) | 20:21 | NA
+065 | x0uUKWJzSO4 | Sorting in C++ | 6:43 | NA
+066 | 8egZ_5GA9Bc | Type Punning in C++ | 13:20 | NA
+067 | 6uqU9Y578n4 | Unions in C++ | 8:50 | NA
+068 | jELbKhGkEi0 | Virtual Destructors in C++ | 7:55 | NA
+069 | pWZS1MtxI-A | Casting in C++ | 13:25 | NA
+070 | 9ncNA6Co2Nk | Conditional and Action Breakpoints in C++ | 11:08 | NA
+071 | CWglkNBUmD4 | Safety in modern C++ and how to teach it | 17:52 | NA
+072 | eSI4wctZUto | Precompiled Headers in C++ | 21:30 | NA
+073 | CiHfz6pTolQ | Dynamic Casting in C++ | 13:59 | NA
+074 | YG4jexlSAjc | BENCHMARKING in C++ (how to measure performance) | 14:52 | NA
+075 | eUsTO5BO3WI | STRUCTURED BINDINGS in C++ | 10:03 | NA
+076 | UAAiwObNhQ0 | How to Deal with OPTIONAL Data in C++ | 10:06 | NA
+077 | qCc_Vqg3hJk | Multiple TYPES of Data in a SINGLE VARIABLE in C++? | 10:03 | NA
+078 | 7nPrUBNGRAk | How to store ANY data in C++ | 13:14 | NA
+079 | 5HWCsmE9DrE | How to make C++ run FASTER (with std::async) | 23:10 | NA
+080 | ZO68JEgoPeg | How to make your STRINGS FASTER in C++! | 15:02 | NA
+081 | xlAH4dbMVnU | VISUAL BENCHMARKING in C++ (how to measure performance visually) | 18:09 | NA
+082 | PPup1yeU45I | SINGLETONS in C++ | 19:16 | NA
+083 | S7oVXMzTo4w | Small String Optimization in C++ | 13:14 | NA
+084 | sLlGEUO_EGE | Track MEMORY ALLOCATIONS the Easy Way in C++ | 13:25 | NA
+085 | fbYknr-HPYE | lvalues and rvalues in C++ | 14:13 | NA
+086 | FHPtchw-eHA | Continuous Integration in C++ | 14:42 | NA
+087 | vYW6TOwFK2M | Static Analysis in C++ | 14:35 | NA
+088 | qYxTP7wrCho | Argument Evaluation Order in C++ | 11:22 | NA
+089 | ehMg6zvXuMY | Move Semantics in C++ | 13:10 | NA
+090 | OWNeCTd7yQE | std::move and the Move Assignment Operator in C++ | 16:06 | NA
+091 | TzB5ZeKQIHM | ARRAY - Making DATA STRUCTURES in C++ | 23:19 | NA
+092 | ryRf4Jh_YC0 | VECTOR/DYNAMIC ARRAY -  Making DATA STRUCTURES in C++ | 45:25 | NA
+093 | SgcHcbQ0RCQ | ITERATORS in C++ | 17:09 | NA
+094 | F9eDv-YIOQ0 | Writing an ITERATOR in C++ | 19:44 | NA
+095 | _zQqN5OYCCM | How to REALLY learn C++ | 8:13 | NA
+096 | KXwRt7og0gI | Intro to Binary and Bitwise Operators in C++ | 21:40 | NA
+097 | HoQhw6_1NAA | Bitwise AND (&), OR (|), XOR (^) and NOT (~) in C++ | 20:27 | NA
+098 | kQsHF7C-FUY | I did a C++ University Assignment | 50:23 | NA
+099 | vWXrFetSH8w | BEST WAY to make Desktop Applications in C++ | 26:00 | NA
+100 | KiB0vRi2wlc | Maps in C++ (std::map and std::unordered_map) | 30:00 | NA
+101 | PksUUwvq-po | What exactly is NULL? | 18:06 | NA
+102 | 5glH8dGoeCA | How to Properly Setup C++ Projects | 32:46 | NA
+103 | OK0G4cmeX-I | Conversion Operators in C++ | 19:56 | NA
+104 | JPlTuRj1OJo | Make C++ Apps & Games FOR THE WEB | 15:30 | NA
+105 | M0GLQEfplxs | Weak Pointers in C++ (std::weak_ptr) | 17:25 | NA
+106 | Xx-NcqmveDc | Stop using std::vector wrong | 23:14 | NA
+107 | LlzT3OBD5fA | Naming Conventions in C++ | 16:08 | NA
+108 | teOe2IKGlC0 | C++ FINALLY Made Logging GOOD! | 13:57 | NA
+109 | Vz40rDiWnN8 | C++ FINALLY Improved Error Handling with std::expected! | 22:31 | NA
+110 | RzdM54i7buY | HTTP in C++ | 13:04 | NA
+111 | y5MQPlIASHg | Be Careful with References! // Bugs of C++ | 11:50 | NA
+112 | CKgNHc9YNe0 | HTTP SERVER in C++ | 15:34 | NA
+113 | KhftHT09F5g | DON'T DELETE THIS! // Bugs of C++ | 17:03 | NA
+114 | FP27I7v0BeM | Reference Counting in C++ | 14:03 | NA
+115 | vtGjBFBrYEw | Is This C++ Code Actually Safe? | 12:57 | NA

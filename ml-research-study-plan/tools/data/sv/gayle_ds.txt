@@ -1,0 +1,8 @@
+njTh_OwMljA | Data Structures: Linked Lists | 7:43 | HackerRank
+zIjfhVPRZCg | Data Structures: Tries | 4:55 | HackerRank
+MFOAbpfrJ8g | Data Structures: Cycles in a Linked List | 5:19 | HackerRank
+oSWTXtMglKE | Data Structures: Trees | 9:57 | HackerRank
+shs0KM3wKv8 | Data Structures: Hash Tables | 6:25 | HackerRank
+t0Cq6tVNRBA | Data Structures: Heaps | 10:32 | HackerRank
+vlYZb68kAY0 | Data Structures: Solve 'Contacts' Using Tries | 8:54 | HackerRank
+wjI1WNcIntg | Data Structures: Stacks and Queues | 5:46 | HackerRank

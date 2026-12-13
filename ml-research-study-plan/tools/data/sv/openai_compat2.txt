@@ -1,0 +1,5 @@
+1GlQJnwzDJw | Serve LLMs Locally in Python: vLLM with an OpenAI-Compatible API | 8:03 | Professor Py: AI Engineering
+KeiONZkY6Aw | vLLM Deep Dive: Fast Local LLM Serving, OpenAI API, Batching, vs Ollama (Full Tutorial 2026) | 13:06 | Tech On Cue
+SF0-p_VjLok | Run a 7B Model as Your Own OpenAI API (vLLM Tutorial) | 9:32 | LocalLayer
+92QnLMC8ESE | Stop Paying OpenAI Bills: Run Unlimited Local AI for $0 (vLLM & Qwen 2.5 Guide) | 2:09 | RepoDrift
+q5IF2PHA5SA | vLLM: Easily Deploying & Serving LLMs | 15:19 | NeuralNine

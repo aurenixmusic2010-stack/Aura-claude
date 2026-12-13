@@ -1,0 +1,5 @@
+83HMZrhL_Uw | AI & Music: How AI Is Changing Music Creation & Creativity | 17:18 | IBM Technology
+MHjLNIAxf8I | Perceiver models for Music Generation by Deepmind | 7:06 | Simon Lermen AI
+tlAizfule5I | Controlling Neural Language Models for Affective Music Composition | 56:24 | Prof. Lucas N. Ferreira
+5Dru2aYQnto | Music Generation using VQVAE and GPT models | 13:31 | MUIT Deep Learning for Acoustic Signal Processing
+NRmAXDWJVnU | Generative AI Explained In 5 Minutes | What Is GenAI? | Introduction To Generative AI | Simplilearn | 5:02 | Simplilearn

@@ -1,0 +1,126 @@
+001 | lOA-XyHRHAE | 01-01: Introduction | Based on The Dragon Book | 8:21 | Gate2Tech
+002 | bt26YlTG7gY | 01-02: Structure of a Compiler | Based on The Dragon Book | 13:53 | Gate2Tech
+003 | zIhEzzmtgjw | 01-03: The Economy of Programming Languages | Based on The Dragon Book | 19:51 | Gate2Tech
+004 | hOdZW00gAL4 | 02-01: Cool Overview | Based on The Dragon Book | 19:59 | Gate2Tech
+005 | p1ZbEMOHV_s | 02-02: Cool Example II | Based on The Dragon Book | 15:05 | Gate2Tech
+006 | xV7TOmjwJSQ | 02-03: Cool Example III | Based on The Dragon Book | 18:06 | Gate2Tech
+007 | n9LJAKJ8bTc | 03-01: Lexical Analysis Part 1 | Based on The Dragon Book | 11:24 | Gate2Tech
+008 | OVBqBFbed34 | 03-01: Lexical Analysis Part 2 | Based on The Dragon Book | 43 | Gate2Tech
+009 | HZsfmCeM8mo | 03 02 Lexical Analysis Examples | Based on The Dragon Book | 13:03 | Gate2Tech
+010 | pE9SfmSVhTI | 03-03: Regular Languages Part 1 | Based on The Dragon Book | 11:48 | Gate2Tech
+011 | drjhO-l_O9Q | 03-03: Regular Languages Part 2 | Based on The Dragon Book | 49 | Gate2Tech
+012 | Bsweq4V_OwY | 03-04: Formal Languages | Based on The Dragon Book | 13:40 | Gate2Tech
+013 | tRohAPnkL8s | 03-05: Lexical Specifications | Based on The Dragon Book | 16:20 | Gate2Tech
+014 | KlSzRSPquMY | 04-01: Lexical Specification | Based on The Dragon Book | 14:31 | Gate2Tech
+015 | u8FfxpQ4RfI | 04-02: Finite Automata Part 1 | Based on The Dragon Book | 13:01 | Gate2Tech
+016 | JCKYP6VXdaU | 04-02: Finite Automata Part 2 | Based on The Dragon Book | 10:28 | Gate2Tech
+017 | Zwh0MaJryMY | 04-03: Regular Expressions into NFAs | Based on The Dragon Book | 9:41 | Gate2Tech
+018 | MKIqxbZlnpQ | 04-04: NFA to DFA | Based on The Dragon Book | 15:12 | Gate2Tech
+019 | gBgyUg5THT8 | 04-05: Implementing Finite Automata | Based on The Dragon Book | 11:56 | Gate2Tech
+020 | -8CDq8KwQfo | 05-01: Introduction to Parsing | Based on The Dragon Book | 5:32 | Gate2Tech
+021 | eUVrastBd-8 | 05-02: Context Free Grammars Part 1 | Based on The Dragon Book | 12:38 | Gate2Tech
+022 | XqHy73g6klg | 05-02: Context Free Grammars Part 2 | Based on The Dragon Book | 1:30 | Gate2Tech
+023 | tyFXscIvR8A | 05-03: Derivations Part 1 | Based on The Dragon Book | 7:07 | Gate2Tech
+024 | sEeLcIeZV7c | 05-03: Derivations Part 2 | Based on The Dragon Book | 30 | Gate2Tech
+025 | BehM117iN60 | 05-04: Ambiguity Part 1 | Based on The Dragon Book | 3:38 | Gate2Tech
+026 | BonGRJGrVqw | 05-04: Ambiguity Part 2  | Based on The Dragon Book | 10:45 | Gate2Tech
+027 | LpJhHup2CDM | 05-04: Ambiguity Part 3 | Based on The Dragon Book | 3:14 | Gate2Tech
+028 | z4oQVfds6MY | 06-01: Error Handling | Based on The Dragon Book | 13:03 | Gate2Tech
+029 | NPOpukHJFFs | 06-02: Abstract Syntax Trees | Based on The Dragon Book | 3:50 | Gate2Tech
+030 | wMMWK4Ycnsg | 06-03: Recursive Descent Parsing | Based on The Dragon Book | 6:35 | Gate2Tech
+031 | yJHpBXa4WEE | 06-04: Recursive Descent Algorithm | Based on The Dragon Book | 13:29 | Gate2Tech
+032 | EXjuwqtCtwQ | 06-04-1: Recursive Descent Limitations  | Based on The Dragon Book | 6:57 | Gate2Tech
+033 | 35XsFxkogj8 | 06-05: Left Recursion Part 1 | Based on The Dragon Book | 8:05 | Gate2Tech
+034 | DXuAKqbakPs | 06-05: Left Recursion Part 2  | Based on The Dragon Book | 1:07 | Gate2Tech
+035 | 6Q5KjKD28nQ | 07 01 Predictive Parsing Part 1 | Based on The Dragon Book | 7:40 | Gate2Tech
+036 | HVXk8Nu9LM8 | 07 01 Predictive Parsing Part 2 | Based on The Dragon Book | 11:58 | Gate2Tech
+037 | bpjnIXKKLe0 | 07 02 First Sets | Based on The Dragon Book | 14:03 | Gate2Tech
+038 | fh2gd6Yuu0I | 07 03 Follow Sets | Based on The Dragon Book | 17:06 | Gate2Tech
+039 | _lXwlyDkQ_w | 07 04 LL1 Parsing Tables | Based on The Dragon Book | 14:41 | Gate2Tech
+040 | UeKEEmPH_DE | 07 05 Bottom Up Parsing Part 1 | Based on The Dragon Book | 7:06 | Gate2Tech
+041 | PW7zkfToL9s | 07 05 Bottom Up Parsing Part 2 | Based on The Dragon Book | 21 | Gate2Tech
+042 | wi6BDq5pc3A | 07 06 Shift Reduce Parsing Part 1 | Based on The Dragon Book | 5:40 | Gate2Tech
+043 | 8HDQ0QpGq-E | 07 06 Shift Reduce Parsing Part 2 | Based on The Dragon Book | 1:58 | Gate2Tech
+044 | oavIV_Z5stw | 08 01 Handles Part 1 | Based on The Dragon Book | 4:35 | Gate2Tech
+045 | 6eJErPpR3sY | 08 01 Handles Part 2 | Based on The Dragon Book | 2:15 | Gate2Tech
+046 | c32M-jaeVLU | 08-02: Recognizing Handles | Based on The Dragon Book | 13:12 | Gate2Tech
+047 | 7zmfAjJOIWM | 08 03 Recognizing Viable Prefixes | Based on The Dragon Book | 14:57 | Gate2Tech
+048 | th153JEeLwg | 08 04 Valid Items | Based on The Dragon Book | 3:32 | Gate2Tech
+049 | rY_0iQiRpY4 | 08 05 SLR Parsing | Based on The Dragon Book | 14:17 | Gate2Tech
+050 | F_TgSz_Q3DM | 08 06 SLR Parsing Example | Based on The Dragon Book | 6:42 | Gate2Tech
+051 | FeWQUc3R0OI | 08 07 SLR Improvements | Based on The Dragon Book | 11:49 | Gate2Tech
+052 | 37_SWI0eFuc | 08 08 SLR Examples | Based on The Dragon Book | 12:48 | Gate2Tech
+053 | jHOnnhT7vpM | 09 01 Introduction to Semantic Analysis | Based on The Dragon Book | 3:43 | Gate2Tech
+054 | mMb9JZ-JBPU | 09 02 Scope | Based on The Dragon Book | 8:10 | Gate2Tech
+055 | PxZspQes-gE | 09 03 Symbol Tables | Based on The Dragon Book | 11:06 | Gate2Tech
+056 | dpo6CCkSu6U | 09 04 Types | Based on The Dragon Book | 11:22 | Gate2Tech
+057 | NOUncj-Xmxg | 09 05 Type Checking Part 1 | Based on The Dragon Book | 7:02 | Gate2Tech
+058 | xX2tX9qvf68 | 09 05 Type Checking Part 2 | Based on The Dragon Book | 1:42 | Gate2Tech
+059 | HY-dWBziOAw | 09 06 Type Environments Part 1 | Based on The Dragon Book | 10:38 | Gate2Tech
+060 | CH1a4yOzVok | 09 06 Type Environments Part 2 | Based on The Dragon Book | 1:07 | Gate2Tech
+061 | q7FV53KgQds | 09 07 Subtyping Part 1 | Based on The Dragon Book | 7:59 | Gate2Tech
+062 | hIQ42io6t-w | 09 07 Subtyping Part 2 | Based on The Dragon Book | 3:37 | Gate2Tech
+063 | RdF-atNs1Lo | 09 08 Typing Methods Part 1 | Based on The Dragon Book | 5:41 | Gate2Tech
+064 | jA3G9uKlG4I | 09 08 Typing Methods Part 2 | Based on The Dragon Book | 2:32 | Gate2Tech
+065 | 3njbT8ft6Ko | 09 09 Implementing Type Checking | Based on The Dragon Book | 6:58 | Gate2Tech
+066 | WgDnIc7s65o | 10-01: Static vs. Dynamic Typing Part 2 | Based on The Dragon Book | 1:57 | Gate2Tech
+067 | LzQoJx1jhoM | 10-02: Self Type | Based on The Dragon Book | 7:37 | Gate2Tech
+068 | VP4AN1o3Qkc | 10-03: Self Type Operations Part 1 | Based on The Dragon Book | 11:16 | Gate2Tech
+069 | IfbsHf5ti_Y | 10-03: Self Type Operations Part 2 | Based on The Dragon Book | 57 | Gate2Tech
+070 | LwhiHZHjqI0 | 10-04: Self Type Usage | Based on The Dragon Book | 6:30 | Gate2Tech
+071 | -XI4yz8v9lc | 10-05: Self Type Checking Part 1 | Based on The Dragon Book | 7:40 | Gate2Tech
+072 | ZZoT4BXVOEI | 10-05: Self Type Checking Part 2 | Based on The Dragon Book | 2:22 | Gate2Tech
+073 | VlLn8ShX5ys | 10-06: Error Recovery | Based on The Dragon Book | 7:08 | Gate2Tech
+074 | S-A89dap8tE | 11-01: Runtime Organization | Based on The Dragon Book | 6:45 | Gate2Tech
+075 | tt6-qtj7VYI | 11-02: Activations Part 1 | Based on The Dragon Book | 9:34 | Gate2Tech
+076 | fzE23uAfGfs | 11-02: Activations Part 2 | Based on The Dragon Book | 4:18 | Gate2Tech
+077 | NuNjdlCZKZQ | 11 03 Activation Records | Based on The Dragon Book | 13:12 | Gate2Tech
+078 | Ab1WZc2JOjY | 11-04: Globals and Heap | Based on The Dragon Book | 6:56 | Gate2Tech
+079 | oGnryC0VnlE | 11-05: Alignment| Based on The Dragon Book | 6:04 | Gate2Tech
+080 | ReIsxq5w8do | 11-06: Stack Machines | Based on The Dragon Book | 16:23 | Gate2Tech
+081 | G4SCwuhKjs4 | 12-01: Introduction to Code Generation | Based on The Dragon Book | 7:58 | Gate2Tech
+082 | THnUOj3_1qQ | 12-02: Code Generation I Part 1 | Based on The Dragon Book | 14:35 | Gate2Tech
+083 | R18aaS4ZC-8 | 12-02: Code Generation I Part 2 | Based on The Dragon Book | 2:52 | Gate2Tech
+084 | JKOVZB3l82Q | 12-03: Code Generation II Part 1 | Based on The Dragon Book | 15:45 | Gate2Tech
+085 | gieRPr1MulM | 12-03: Code Generation II Part 2 | Based on The Dragon Book | 2:25 | Gate2Tech
+086 | ko5_UYsiF8g | 12-04: Code Generation Example | Based on The Dragon Book | 13:17 | Gate2Tech
+087 | ESwGKE8mATM | 12-05: Temporaries Part 1 | Based on The Dragon Book | 12:47 | Gate2Tech
+088 | CYtF_1dLcBk | 12-05: Temporaries Part 2 | Based on The Dragon Book | 3:28 | Gate2Tech
+089 | -J9kBd0pl24 | 12-06: Object Layout Part 1 | Based on The Dragon Book | 14:27 | Gate2Tech
+090 | qoMbtzB_0t0 | 12-06: Object Layout Part 2  | Based on The Dragon Book | 9:30 | Gate2Tech
+091 | hTxeRhYhJZw | 13-01: Semantics Overview | Based on The Dragon Book | 7:07 | Gate2Tech
+092 | qYSowjx3nFU | 13-02: Operational Semantics | Based on The Dragon Book | 12:21 | Gate2Tech
+093 | cIXtRm-7yd0 | 13 03 Cool Semantics I | Based on The Dragon Book | 21:10 | Gate2Tech
+094 | VQkWozmFU9Y | 13 04 Cool Semantics II Part 1 | Based on The Dragon Book | 20:25 | Gate2Tech
+095 | ialh87ZVkr0 | 13-04: Cool Semantics II Part 2 | Based on The Dragon Book | 5:50 | Gate2Tech
+096 | mnDQIbKzVcs | 14-01: Intermediate Code | Based on The Dragon Book | 9:04 | Gate2Tech
+097 | iUxQNg0lHaw | 14-02: Optimization Overview | Based on The Dragon Book | 13:38 | Gate2Tech
+098 | A515E6DX7eA | 14-03: Local Optimization | Based on The Dragon Book | 25:35 | Gate2Tech
+099 | KbjPfLUSb_k | 14-04: Peephole Optimization | Based on The Dragon Book | 4:30 | Gate2Tech
+100 | 5czgZfY9m5k | 15-01: Dataflow Analysis | Based on The Dragon Book | 8:03 | Gate2Tech
+101 | JQgSMJrY9sM | 15-02: Constant Propagation | Based on The Dragon Book | 21:12 | Gate2Tech
+102 | g4k_FjiOl1g | 15-03: Analysis of Loop | Based on The Dragon Book | 7:23 | Gate2Tech
+103 | 2aBW6eL86gc | 15-04: Orderings | Based on The Dragon Book | 6:34 | Gate2Tech
+104 | HQxF8y7qXhI | 15-05: Liveness Analysis Part 1 | Based on The Dragon Book | 11:42 | Gate2Tech
+105 | c1SCWLrNiqA | 15-05: Liveness Analysis Part 2 | Based on The Dragon Book | 1:58 | Gate2Tech
+106 | ijSoQrNnQ8g | 16-01: Register Allocation | Based on The Dragon Book | 9:57 | Gate2Tech
+107 | bep_DDwngDo | 16-02: Graph Coloring Part 1 | Based on The Dragon Book | 2:59 | Gate2Tech
+108 | EWCd9iR46_E | 16-02: Graph Coloring Part 2 | Based on The Dragon Book | 9:09 | Gate2Tech
+109 | IW45sdt2DCM | 16-03: Spilling Part 1 | Based on The Dragon Book | 13:08 | Gate2Tech
+110 | kPwAr6whxhQ | 16-03: Spilling Part 2 | Based on The Dragon Book | 1:43 | Gate2Tech
+111 | dXbkxz7FHtk | 16-04: Managing Caches | Based on The Dragon Book | 10:37 | Gate2Tech
+112 | hHtnUKD4yV8 | 17-01: Automatic Memory Management | Based on The Dragon Book | 14:54 | Gate2Tech
+113 | r6cQxrrY9YM | 17-02: Mark and Sweep Part 1 | Based on The Dragon Book | 4:47 | Gate2Tech
+114 | rzcfcavMReg | 17-02: Mark and Sweep Part 2 | Based on The Dragon Book | 8:19 | Gate2Tech
+115 | 0PG9-I5IbAA | 17-03: Stop and Copy Part 1 | Based on The Dragon Book | 15:20 | Gate2Tech
+116 | yKhrl3k8SZY | 17-03: Stop and Copy Part 2 | Based on The Dragon Book | 3:44 | Gate2Tech
+117 | gYzGlUIp2fQ | 17-04: Conservative Collection | Based on The Dragon Book | 3:31 | Gate2Tech
+118 | 9qDD04Xjocg | 17-05: Reference Counting Part 1 | Based on The Dragon Book | 8:58 | Gate2Tech
+119 | F5iDD9JJehg | 17-05: Reference Counting Part 2 | Based on The Dragon Book | 6:27 | Gate2Tech
+120 | QAnsP0lazfM | 18-01: Java | Based on The Dragon Book | 7:21 | Gate2Tech
+121 | NhZbtnDVj8E | 18-02: Java Arrays | Based on The Dragon Book | 8:15 | Gate2Tech
+122 | xm3U69bvlEc | 18-03: Java Exceptions | Based on The Dragon Book | 14:10 | Gate2Tech
+123 | fXPnzSMppkA | 18-04: Java Interfaces | Based on The Dragon Book | 8:39 | Gate2Tech
+124 | 3mLxIoH1gaM | 18-05: Java Coercions | Based on The Dragon Book | 7:52 | Gate2Tech
+125 | cdda1EMlM3E | 18-06: Java Threads | Based on The Dragon Book | 18:36 | Gate2Tech
+126 | sAxiAytsw34 | 18-07: Other Topics | Based on The Dragon Book | 14:28 | Gate2Tech

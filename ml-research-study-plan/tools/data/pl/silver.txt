@@ -1,0 +1,10 @@
+01 | 2pWv7GOvuf0 | RL Course by David Silver - Lecture 1: Introduction to Reinforcement Learning | 1:28:13 | NA
+02 | lfHX2hHRMVQ | RL Course by David Silver - Lecture 2: Markov Decision Process | 1:42:05 | NA
+03 | Nd1-UUMVfz4 | RL Course by David Silver - Lecture 3: Planning by Dynamic Programming | 1:39:09 | NA
+04 | PnHCvfgC_ZA | RL Course by David Silver - Lecture 4: Model-Free Prediction | 1:37:01 | NA
+05 | 0g4j2k_Ggc4 | RL Course by David Silver - Lecture 5: Model Free Control | 1:36:31 | NA
+06 | UoPei5o4fps | RL Course by David Silver - Lecture 6: Value Function Approximation | 1:36:45 | NA
+07 | KHZVXao4qXs | RL Course by David Silver - Lecture 7: Policy Gradient Methods | 1:33:58 | NA
+08 | ItMutbeOHtc | RL Course by David Silver - Lecture 8: Integrating Learning and Planning | 1:40:13 | NA
+09 | sGuiWX07sKw | RL Course by David Silver - Lecture 9: Exploration and Exploitation | 1:39:18 | NA
+10 | kZ_AUmFcZtk | RL Course by David Silver - Lecture 10: Classic Games | 1:51:24 | NA

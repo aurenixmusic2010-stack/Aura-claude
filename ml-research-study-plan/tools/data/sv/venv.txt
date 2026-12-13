@@ -1,0 +1,8 @@
+N5vscPTWKOk | Python Tutorial: virtualenv and why you should use virtual environments | 9:46 | Corey Schafer
+APOPm01BVrk | Python Tutorial: VENV (Windows) - How to Use Virtual Environments with the Built-In venv Module | 17:10 | Corey Schafer
+Kg1Yvry_Ydk | Python Tutorial: VENV (Mac & Linux) - How to Use Virtual Environments with the Built-In venv Module | 14:18 | Corey Schafer
+Y21OR1OPC9A | Python Virtual Environments - Full Tutorial for Beginners | 9:05 | Tech With Tim
+eDe-z2Qy9x4 | Python Virtual Environment and pip for Beginners | 30:39 | Dave Gray
+AMdG7IjgSPM | Python Tutorial: UV - A Faster, All-in-One Package Manager to Replace Pip and Venv | 27:02 | Corey Schafer
+cY2NXB_Tqq0 | Python Tutorial: How I Manage Multiple Projects, Virtual Environments, and Environment Variables | 20:49 | Corey Schafer
+zDYL22QNiWk | Python Tutorial: Pipenv - Easily Manage Packages and Virtual Environments | 32:29 | Corey Schafer

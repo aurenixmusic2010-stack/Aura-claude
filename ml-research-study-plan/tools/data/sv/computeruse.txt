@@ -1,0 +1,6 @@
+ODaHJzOyVCQ | Claude | Computer use for automating operations | 2:03 | Anthropic
+zr_DuUzFEd4 | Building Computer Use Agents (CUA) | 16:40 | Microsoft Developer
+FwOTs4UxQS4 | AI Agents, Clearly Explained | 10:09 | Jeff Su
+VDmU0jjklBo | Anthropic’s Claude Computer Use Is A Game Changer | YC Decoded | 7:54 | Y Combinator
+2YHa1vhnmK0 | Introducing the Agents API | 2:18 | OpenAI
+HzGOWq5UyjY | How AI Agents Actually Work (Every Piece Explained & Built) | 19:28 | Tech With Tim

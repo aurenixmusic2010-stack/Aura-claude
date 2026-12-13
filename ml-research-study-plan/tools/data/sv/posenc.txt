@@ -1,0 +1,6 @@
+T3OT8kqoqjc | How positional encoding works in transformers? | 5:36 | BrainDrain
+dWkm4nFikgM | Positional Encoding in Transformer | Sinusoidal Positional Encoding Explained | 20:34 | ExplainingAI
+42y3XeOnH78 | Why Transformers Need Positional Encoding | Sin & Cos Explained Visually | 27:25 | Visual AI
+1biZfFLPRSY | Positional embeddings in transformers EXPLAINED | Demystifying positional encodings. | 9:40 | AI Coffee Break with Letitia
+IHu3QehUmrQ | How do Transformer Models keep track of the order of words? Positional Encoding | 9:50 | Luis Serrano Academy
+ZMxVe-HK174 | Positional Encoding in Transformer Neural Networks Explained | 11:54 | CodeEmporium

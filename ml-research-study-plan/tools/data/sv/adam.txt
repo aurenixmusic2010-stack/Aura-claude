@@ -1,0 +1,8 @@
+JXQT_vxqwIs | Adam Optimization Algorithm (C2W2L08) | 7:08 | DeepLearningAI
+MD2fYip6QsQ | Who's Adam and What's He Optimizing? | Deep Dive into Optimizers for Machine Learning! | 23:20 | Sourish Kundu
+NE88eqLngkg | Optimization for Deep Learning (Momentum, RMSprop, AdaGrad, Adam) | 15:52 | DeepBean
+k8fTYJPd3_I | Gradient Descent With Momentum (C2W2L06) | 9:21 | DeepLearningAI
+0FXt_iIzvGU | Deep Learning Optimizers: SGD, Adam & the AdamW Fix | 15:44 | Sumantra Codes
+tnMIM87r_aY | DL Optimization Algorithms | 8:42 | Techiesss
+4qJaSmvhxi8 | Mini Batch Gradient Descent (C2W2L01) | 11:29 | DeepLearningAI
+_e-LFe_igno | RMSProp (C2W2L07) | 7:42 | DeepLearningAI

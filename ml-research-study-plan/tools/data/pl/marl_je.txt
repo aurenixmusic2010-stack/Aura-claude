@@ -1,0 +1,24 @@
+01 | FwFMa9pUdzQ | Multi-Agent  Learning Kickoff Meeting | 1:57:29 | Jason Eckstein
+02 | pL7DUr2KsHY | Multi-Agent Reinforcement Learning Chapter 4: Zero-Sum Games and Minimax Solutions | 1:42:06 | Jason Eckstein
+03 | cjJyvbnitLA | Multi-Agent Reinforcement Learning Chapter 4: Nash Equilibrium and Welfare/Fairness Criteria | 1:36:58 | Jason Eckstein
+04 | v2AswXCTOiE | Multi-Agent Reinforcement Learning Chapter 5: Reinforcement Learning in Games | 1:44:20 | Jason Eckstein
+05 | 1Ut0M3cPOnA | Multi-Agent Reinforcement Learning Chapter 6: Value Iteration for Zero-Sum Games | 1:25:44 | Jason Eckstein
+06 | rZNlCRFvVMY | Multi-Agent Reinforcement Learning Chapter 6: Joint-Action Learning with Game Theory | 1:26:16 | Jason Eckstein
+07 | HxpuwA5d4Xg | Multi-Agent Reinforcement Learning Chapter 6: Policy-Based Learning | 1:57:37 | Jason Eckstein
+08 | RsTq2rHwukg | Multi-Agent Reinforcement Learning Chapter 8: Deep Reinforcement Learning, Q-learning and DQN | 1:32:44 | Jason Eckstein
+09 | RFHf2FtxPc4 | Multi-Agent Reinforcement Learning Chapter 8: Deep Reinforcement Learning, Policy Gradient with Sync | 1:27:20 | Jason Eckstein
+10 | 0TE-wS-HRRI | Multi-Agent Reinforcement Learning Chapter 9: Independent Learning with Approximation | 1:33:34 | Jason Eckstein
+11 | ProHTI7tRxs | Multi-Agent Reinforcement Learning Chapter 9: Centralized and Action-Value Critics | 1:31:49 | Jason Eckstein
+12 | m3HkAAungg8 | Multi-Agent Reinforcement Learning Chapter 9: Value Decomposition Networks | 1:44:05 | Jason Eckstein
+13 | dkNzjndOAVE | Multi-Agent Reinforcement Learning Chapter 9: Deep Joint Action Learning | 1:25:58 | Jason Eckstein
+14 | b61OfePcVG0 | Multi-Agent Reinforcement Learning Chapter 9: Policy Representations and Homogeneous Agents | 1:20:32 | Jason Eckstein
+15 | KYSwb0PCtD8 | Multi-Agent Reinforcement Learning Chapter 9: Zero-Sum Games and MCTS Intro with Othello Example | 1:22:06 | Jason Eckstein
+16 | 5x0Iotkh5Wc | Multi-Agent Reinforcement Learning Chapter 9: AlphaZero Introduction | 1:18:18 | Jason Eckstein
+17 | D4epvG9p318 | AlphaZero Practical Example Part 1: Realtime Policy Improvement | 1:28:45 | NA
+18 | gvweb6VTMaY | AlphaZero Practical Example Part 2: Building a Training Pipeline | 1:30:44 | NA
+19 | ro3zpqEmGEc | AlphaZero Part 3: Self Play Training Pipeline | 1:13:38 | NA
+20 | _BAsCfs4Cr0 | Multi-Agent Reinforcement Learning Chapter 9: Population Training Part 1 | 1:22:00 | Jason Eckstein
+21 | Tt-8F6rcHEo | Multi-Agent Reinforcement Learning Chapter 9: Population Training with Tabular Methods | 1:19:46 | Jason Eckstein
+22 | JHDjhcLP4oc | Multi-Agent Reinforcement Learning Chapter 9: Population Training Convergence and Kuhn's Theorem | 1:29:54 | Jason Eckstein
+23 | LySuQBMNjl8 | Multi-Agent Reinforcement Learning: AlphaStar Introduction | 1:22:58 | Jason Eckstein
+24 | 6FmQnLzxRIE | Multi-Agent Reinforcement Learning: AlphaStar League Training | 1:00:02 | Jason Eckstein

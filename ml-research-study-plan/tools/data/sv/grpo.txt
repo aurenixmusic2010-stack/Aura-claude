@@ -1,0 +1,6 @@
+xT4jxQUl0X8 | DeepSeek's GRPO (Group Relative Policy Optimization) | Reinforcement Learning for LLMs | 23:16 | Julia Turc
+4XqexiQSx_Y | Reinforcement Learning with GRPO, Clearly Explained!!! | 26:31 | StatQuest with Josh Starmer
+mg-iU-WxiNs | GRPO: The RL Trick Behind DeepSeek-R1's Reasoning | 23:32 | Jia-Bin Huang
+wEa9CmWPWoU | GRPO Explained under 40 Minutes | 37:56 | Vizuara
+yGkJj_4bjpE | How to finetune LLMs to THINK with Reinforcement Learning (GRPO from scratch!) | 51:06 | Neural Breakdown with AVB
+k5Fh-UgTuCo | Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning | 1:47:10 | Stanford Online

@@ -1,0 +1,9 @@
+1 | MSgoeuMqUmU | Lecture 1: Course Overview + Introduction to the Shell | 1:14:44 | NA
+2 | ccBGsPedE9Q | Lecture 2: Command-line Environment | 1:06:20 | NA
+3 | QnM1nVzrkx8 | Lecture 3: Development Environment and Tools | 53:49 | NA
+4 | 8VYT9TcUmKs | Lecture 4: Debugging and Profiling | 1:13:10 | NA
+5 | 9K8lB61dl3Y | Lecture 5: Version Control and Git | 1:09:33 | NA
+6 | KBMiB-8P4Ns | Lecture 6: Packaging and Shipping Code | 1:03:35 | NA
+7 | sTdz6PZoAnw | Lecture 7: Agentic Coding | 1:00:35 | NA
+8 | 2DOEATfXT8k | Lecture 8: Beyond the Code | 1:05:38 | NA
+9 | XBiLUNx84CQ | Lecture 9: Code Quality | 1:15:14 | NA

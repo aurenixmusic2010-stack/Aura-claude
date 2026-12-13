@@ -1,0 +1,6 @@
+kLKBcPonMYw | Versioning Data with DVC (Hands-On Tutorial!) | 13:04 | DVCorg
+UbL7VUpv1Bs | Version Control for Data Science Explained in 5 Minutes (No Code!) | 5:03 | DVCorg
+A6jQiwre9HA | Data Version Control Tutorial: Step-by-Step Setup Guide for ML & Data Science Teams | 2:22 | Research Rocks
+D_Ha_bNviHk | Master MLOps: Getting Started with Data Version Control (DVC) | 23:23 | MLWorks
+QTRqbrntc0U | MLOps Training : Data Version Control with DVC & Git | 40:48 | Skillfyme
+efnw2QvlhZM | Hands-on with DVC | Data Versioning in MLOps | 17:13 | Jayesh Sharma

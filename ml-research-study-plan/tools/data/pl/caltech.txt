@@ -1,0 +1,18 @@
+01 | mbyG85GZ0PI | Lecture 01 - The Learning Problem | 1:21:28 | NA
+02 | MEG35RDD7RA | Lecture 02 - Is Learning Feasible? | 1:16:49 | NA
+03 | FIbVs5GbBlQ | Lecture 03 -The Linear Model I | 1:19:44 | NA
+04 | L_0efNkdGMc | Lecture 04 - Error and Noise | 1:18:22 | NA
+05 | SEYAnnLazMU | Lecture 05 - Training Versus Testing | 1:16:58 | NA
+06 | 6FWRijsmLtE | Lecture 06 - Theory of Generalization | 1:18:12 | NA
+07 | Dc0sr0kdBVI | Lecture 07 - The VC Dimension | 1:13:31 | NA
+08 | zrEyxfl2-a8 | Lecture 08 - Bias-Variance Tradeoff | 1:16:51 | NA
+09 | qSTHZvN8hzs | Lecture 09 - The Linear Model II | 1:27:14 | NA
+10 | Ih5Mr93E-2c | Lecture 10 - Neural Networks | 1:25:16 | NA
+11 | EQWr3GGCdzw | Lecture 11 - Overfitting | 1:19:49 | NA
+12 | I-VfYXzC5ro | Lecture 12 - Regularization | 1:15:14 | NA
+13 | o7zzaKd0Lkk | Lecture 13 - Validation | 1:26:12 | NA
+14 | eHsErlPJWUU | Lecture 14 - Support Vector Machines | 1:14:16 | NA
+15 | XUj5JbQihlU | Lecture 15 - Kernel Methods | 1:18:19 | NA
+16 | O8CfrnOPtLc | Lecture 16 - Radial Basis Functions | 1:22:08 | NA
+17 | EZBUDG12Nr0 | Lecture 17 - Three Learning Principles | 1:16:18 | NA
+18 | ihLwJPHkMRY | Lecture 18 - Epilogue | 1:09:28 | NA

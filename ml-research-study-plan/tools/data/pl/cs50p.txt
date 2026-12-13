@@ -1,0 +1,11 @@
+01 | OvKCESUCWII | CS50P - Introduction | 4:17 | NA
+02 | JP7ITIXGpHk | CS50P - Lecture 0 - Functions, Variables | 1:45:38 | NA
+03 | _b6NgY_pMdw | CS50P - Lecture 1 - Conditionals | 56:08 | NA
+04 | -7xg8pGcP6w | CS50P - Lecture 2 - Loops | 1:20:47 | NA
+05 | LW7g1169v7w | CS50P - Lecture 3 - Exceptions | 44:36 | NA
+06 | MztLZWibctI | CS50P - Lecture 4 - Libraries | 1:17:29 | NA
+07 | tIrcxwLqzjQ | CS50P - Lecture 5 - Unit Tests | 50:54 | NA
+08 | KD-Yoel6EVQ | CS50P - Lecture 6 - File I/O | 1:32:25 | NA
+09 | hy3sd9MOAcc | CS50P - Lecture 7 - Regular Expressions | 2:05:00 | NA
+10 | e4fwY9ZsxPw | CS50P - Lecture 8 - Object-Oriented Programming | 2:47:42 | NA
+11 | 6pgodt1mezg | CS50P - Lecture 9 - Et Cetera | 2:29:04 | NA

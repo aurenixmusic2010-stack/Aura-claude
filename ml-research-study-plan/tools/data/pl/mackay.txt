@@ -1,0 +1,16 @@
+01 | BCiZc0n6COY | Lecture 1: Introduction to Information Theory | 1:01:51 | Jakob Foerster
+02 | y5VdtQSqiAI | Lecture 2: Entropy and Data Compression (I): Introduction to Compression, Inf.Theory and Entropy | 51:09 | Jakob Foerster
+03 | 0SxJl5G2bp0 | Lecture 3: Entropy and Data Compression (II): Shannon's Source Coding Theorem, The Bent Coin Lottery | 51:01 | Jakob Foerster
+04 | eHGqNvkL4n4 | Lecture 4: Entropy and Data Compression (III): Shannon's Source Coding Theorem, Symbol Codes | 56:58 | Jakob Foerster
+05 | cJ_rhZ9DP9k | Lecture 5: Entropy and Data Compression (IV): Shannon's Source Coding Theorem, Symbol Codes | 1:02:48 | Jakob Foerster
+06 | 9w4LnXIip5A | Lecture 6: Noisy Channel Coding (I): Inference and Information Measures for Noisy Channels | 54:42 | Jakob Foerster
+07 | vVAsh5DAe10 | Lecture 7: Noisy Channel Coding (II): The Capacity of a Noisy Channel | 46:54 | Jakob Foerster
+08 | KSV8KnF38bs | Lecture 8: Noisy Channel Coding (III): The Noisy-Channel Coding Theorem | 1:08:59 | Jakob Foerster
+09 | HrRNqb5C-b0 | Lecture 9: A Noisy Channel Coding Gem, And An Introduction To Bayesian Inference (I) | 48:36 | Jakob Foerster
+10 | mDVE0M-xQlc | Lecture 10: An Introduction To Bayesian Inference (II): Inference Of Parameters And Models | 1:15:53 | Jakob Foerster
+11 | XJGfXuFQVNE | Lecture 11: Approximating Probability Distributions (I):  Clustering As An Example Inference Problem | 56:56 | Jakob Foerster
+12 | sN_0iGWcyLI | Lecture 12: Approximating Probability Distributions (II): Monte Carlo Methods (I) | 1:23:48 | Jakob Foerster
+13 | Qr6tg9oLGTA | Lecture 13: Approximating Probability Distributions (III): Monte Carlo Methods (II): Slice Sampling | 1:47:57 | Jakob Foerster
+14 | rkV6Wu30x4g | Lecture 14: Approximating Probability Distributions (IV): Variational Methods | 46:35 | Jakob Foerster
+15 | Z1pcTxvCOgw | Lecture 15: Data Modelling With Neural Networks (I): Feedforward Networks: The Capacity Of A Neuron | 1:27:16 | Jakob Foerster
+16 | OvMGPHpa_tM | Lecture 16: Data Modelling With Neural Networks (II): Content-Addressable Memories And State | 1:36:33 | Jakob Foerster

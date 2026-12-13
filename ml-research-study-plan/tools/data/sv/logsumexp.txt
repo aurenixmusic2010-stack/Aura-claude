@@ -1,0 +1,8 @@
+cTv3kEWoZPA | Log-Sum-Exp Trick: How to Merge Split Softmax Results Exactly | 9:24 | Deep Optimus
+E3rCSjDpTnE | #14 Numerical Stability in Python: Stable Softmax and Log-Sum-Exp, Derived | 29:23 | LetsLearn AI
+8xy4A32tGCg | Learn Deep Learning #14: Softmax, Classification, and the Log-Sum-Exp Trick | 21:03 | QED Realized
+QskSbZrvlNc | Log Sum Exp Trick — A Visual Walkthrough | 24:50 | Interview Clozo
+MZ2VM32h37g | The log-sum-exp trick (NLP817 5.12) | 8:33 | Herman Kamper
+x3qdrghXWII | Why Softmax Prints nan: Numerical Stability by Hand, Subtract the Max | 6:55 | Learn AI from Zero
+IVdBXA3tQbA | Why Your Model Turns to NaN: Numerical Stability Explained | 9:49 | Neural Nexus
+ftob7lsheX4 | Implementing Cross-Entropy Loss and Log-Sum-Exp in MicroTorch | 17:09 | Data Santa

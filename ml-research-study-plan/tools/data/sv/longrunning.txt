@@ -1,0 +1,6 @@
+5H-QTtD991A | Effective harnesses for long-running agents (feat. Anthropic) | 6:08 | AI Papers
+BwXremQ-i6I | Context Engineering for AI Agents: 4 Failure Modes to Avoid | 10:21 | IBM Technology
+efRIrLXoOVA | Anthropic Just Dropped a Masterclass on Building Agent Harnesses (for Large Codebases) | 28:10 | Cole Medin
+9d5bzxVsocw | Anthropic Just Dropped the New Blueprint for Long-Running AI Agents. | 16:59 | The AI Automators
+skut_4jdvzc | How AI Agents Work: Prompt, Context, Harness & Loop Explained | 12:25 | JetBrains
+XWp4k9K6oK8 | Anthropic Released A New Way To "Vibe Code" | 4:41 | AI LABS

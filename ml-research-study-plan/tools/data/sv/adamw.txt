@@ -1,0 +1,6 @@
+oWZbcq_figk | AdamW - L2 Regularization vs Weight Decay | 3:27 | DataMListic
+hhIbkF4JiRY | AdamW vs Adam Explained: Why Weight Decay Must Be Decoupled | 4:45 | LeepCast
+rwk7IZTDZ1I | AdamW: Decoupled Weight Decay vs. L2 Regularization | 3:48 | LearningB1t0
+gHhyFIe07gw | AdamW vs L2 in PyTorch: Fix Weight Decay in Python | 8:38 | Professor Py: AI Foundations
+0FXt_iIzvGU | Deep Learning Optimizers: SGD, Adam & the AdamW Fix | 15:44 | Sumantra Codes
+1_nujVNUsto | The Algorithm that Helps Machines Learn | AdamW | 7:20 | Jia-Bin Huang

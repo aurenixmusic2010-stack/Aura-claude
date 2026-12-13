@@ -1,0 +1,6 @@
+1 | 2GwBez0D20A | L1 MDPs, Exact Solution Methods, Max-ent RL (Foundations of Deep RL Series) | 1:16:10 | NA
+2 | Psrhxy88zww | L2 Deep Q-Learning (Foundations of Deep RL Series) | 34:09 | NA
+3 | AKbX1Zvo7r8 | L3 Policy Gradients and Advantage Estimation (Foundations of Deep RL Series) | 41:22 | NA
+4 | KjWF8VIMGiY | L4 TRPO and PPO (Foundations of Deep RL Series) | 25:21 | NA
+5 | pg-lKy7JIRk | L5 DDPG and SAC (Foundations of Deep RL Series) | 12:12 | NA
+6 | 2o1yrkbpcUk | L6 Model-based RL (Foundations of Deep RL Series) | 18:14 | NA

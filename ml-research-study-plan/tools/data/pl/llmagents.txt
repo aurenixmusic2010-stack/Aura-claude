@@ -1,0 +1,14 @@
+01 | QAgR4uQ15rc | LLM Agents MOOC | UC Berkeley Fall 2024 | Safe AI Agents + Evidence-based AI Policy by Dawn Song | 1:44:10 | Berkeley RDI
+02 | 6y2AnWol7oo | LLM Agents MOOC | UC Berkeley CS294-196 Fa24 | Measuring Agent Caps & RSP (Anthropic) by Ben Mann | 44:23 | Berkeley RDI
+03 | f3KKx9LWntQ | LLM Agents MOOC | UC Berkeley Fall 2024 | Open Source & Science w/ Foundation Models by Percy Liang | 52:50 | Berkeley RDI
+04 | Qhxr0uVT2zs | LLM Agents MOOC | UC Berkeley Fall 2024 | Project GR00T Generalist Robotics Blueprint by Jim Fan | 56:14 | Berkeley RDI
+05 | wm9-7VBpdEo | LLM Agents MOOC | UC Berkeley Fa24 | Neural & Symbolic Decision Making Framework by Yuandong Tian | 1:09:45 | Berkeley RDI
+06 | -yf-e-9FvOc | LLM Agents MOOC | UC Berkeley Fall 2024 | AI Agents for Enterprise Workflows by Nicolas Chapados | 1:10:56 | Berkeley RDI
+07 | f9L9Fkq-8K4 | LLM Agents MOOC | UC Berkeley CS294-196 Fall 2024 | Agents for Software Development by Graham Neubig | 1:00:42 | Berkeley RDI
+08 | JEMYuzrKLUw | LLM Agents MOOC | UC Berkeley CS294-196 Fall 2024 | Compound AI Sys & DSPy Framework by Omar Khattab | 1:04:58 | Berkeley RDI
+09 | Sy1psHS3w3I | LLM Agents MOOC | UC Berkeley Fall 2024 | Enterprise GenAI Trends & AI Agents by Burak Gokturk | 1:02:37 | Berkeley RDI
+10 | OOdtmCMSOo4 | LLM Agents MOOC | UC Berkeley CS294-196 Fa24 | Agentic AI Frameworks/AutoGen & Multimodal Assistant | 1:04:49 | Berkeley RDI
+11 | RM6ZArd2nVc | LLM Agents MOOC | UC Berkeley CS294-196 Fall 2024 | LLM Agents: History & Overview by Shunyu Yao | 1:08:44 | Berkeley RDI
+12 | QL-FS_Zcmyo | LLM Agents MOOC | UC Berkeley CS294-196 Fall 2024 | LLM Reasoning by Denny Zhou | 1:04:03 | Berkeley RDI
+13 | Ck66PiXXlFI | NA | NA | NA
+14 | XULFEKugmm4 | NA | NA | NA

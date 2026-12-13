@@ -1,0 +1,6 @@
+1 | 9eJQQVrUUoI | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 01 - Flow and Diffusion Models (2026) | 1:18:03 | Peter Holderrieth
+2 | PNkMKWW8Khw | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 02: Flow Matching (2026) | 1:23:24 | Peter Holderrieth
+3 | ngC3QnYSVNM | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03A - Score Functions (2026) | 45:44 | Peter Holderrieth
+4 | 8oWZ1bHwyRI | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026) | 39:12 | Peter Holderrieth
+5 | g0MB1CCBmsI | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Latent Spaces, Neural networks (2026) | 1:20:56 | Peter Holderrieth
+6 | d0kmyEJN2hI | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 05 - Discrete Diffusion Models (2026) | 1:21:11 | Peter Holderrieth

@@ -1,0 +1,33 @@
+01 | zxagGtF9MeU | Happy Halloween (Neural Networks Are Not Scary) | 59 | StatQuest with Josh Starmer
+02 | CqOfi41LfDw | The Essential Main Ideas of Neural Networks | 18:54 | StatQuest with Josh Starmer
+03 | wl1myxrtQHQ | The Chain Rule, Clearly Explained!!! | 18:24 | StatQuest with Josh Starmer
+04 | sDv4f4s2SB8 | Gradient Descent, Step-by-Step | 23:54 | StatQuest with Josh Starmer
+05 | IN2XmBhILt4 | Neural Networks Pt. 2: Backpropagation Main Ideas | 17:34 | StatQuest with Josh Starmer
+06 | iyn2zdALii8 | Backpropagation Details Pt. 1: Optimizing 3 parameters simultaneously. | 18:32 | StatQuest with Josh Starmer
+07 | GKZoOHXGcLo | Backpropagation Details Pt. 2: Going bonkers with The Chain Rule | 13:09 | StatQuest with Josh Starmer
+08 | 68BZ5f7P94E | Neural Networks Pt. 3: ReLU In Action!!! | 8:58 | StatQuest with Josh Starmer
+09 | 83LYR-1IcjA | Neural Networks Pt. 4: Multiple Inputs and Outputs | 13:50 | StatQuest with Josh Starmer
+10 | KpKog-L9veg | Neural Networks Part 5: ArgMax and SoftMax | 14:03 | StatQuest with Josh Starmer
+11 | M59JElEPgIg | The SoftMax Derivative, Step-by-Step!!! | 7:13 | StatQuest with Josh Starmer
+12 | 6ArSys5qHAU | Neural Networks Part 6: Cross Entropy | 9:31 | StatQuest with Josh Starmer
+13 | xBEh66V9gZo | Neural Networks Part 7: Cross Entropy Derivatives and Backpropagation | 22:08 | StatQuest with Josh Starmer
+14 | HGwBXDKFk9I | Neural Networks Part 8: Image Classification with Convolutional Neural Networks (CNNs) | 15:24 | StatQuest with Josh Starmer
+15 | AsNTP8Kwu80 | Recurrent Neural Networks (RNNs), Clearly Explained!!! | 16:37 | StatQuest with Josh Starmer
+16 | YCzL96nL7j0 | Long Short-Term Memory (LSTM), Clearly Explained | 20:45 | StatQuest with Josh Starmer
+17 | viZrOnJclY0 | Word Embedding and Word2Vec, Clearly Explained!!! | 16:12 | StatQuest with Josh Starmer
+18 | L8HKweZIOmg | Sequence-to-Sequence (seq2seq) Encoder-Decoder Neural Networks, Clearly Explained!!! | 16:50 | StatQuest with Josh Starmer
+19 | PSs6nxngL6k | Attention for Neural Networks, Clearly Explained!!! | 15:51 | StatQuest with Josh Starmer
+20 | zxQyTK8quyY | Transformer Neural Networks, ChatGPT's foundation, Clearly Explained!!! | 36:15 | StatQuest with Josh Starmer
+21 | bQ5BoolX9Ag | Decoder-Only Transformers, ChatGPTs specific Transformer, Clearly Explained!!! | 36:45 | StatQuest with Josh Starmer
+22 | GDN649X_acE | Encoder-Only Transformers (like BERT) for RAG, Clearly Explained!!! | 18:52 | StatQuest with Josh Starmer
+23 | 9hbQieQh7-o | Reinforcement Learning with Neural Networks: Essential Concepts | 24:00 | StatQuest with Josh Starmer
+24 | DVGmsnxB2UQ | Reinforcement Learning with Neural Networks: Mathematical Details | 25:01 | StatQuest with Josh Starmer
+25 | qPN_XZcJf_s | Reinforcement Learning with Human Feedback (RLHF), Clearly Explained!!! | 18:02 | StatQuest with Josh Starmer
+26 | L35fFDpwIM4 | Tensors for Neural Networks, Clearly Explained!!! | 9:40 | StatQuest with Josh Starmer
+27 | ZTt9gsGcdDo | Essential Matrix Algebra for Neural Networks, Clearly Explained!!! | 30:01 | StatQuest with Josh Starmer
+28 | KphmOJnLAdI | The matrix math behind transformer neural networks, one step at a time!!! | 23:43 | StatQuest with Josh Starmer
+29 | FHdlXe1bSe4 | The StatQuest Introduction to PyTorch | 23:22 | StatQuest with Josh Starmer
+30 | khMzi6xPbuM | Introduction to Coding Neural Networks with PyTorch and Lightning | 20:43 | StatQuest with Josh Starmer
+31 | RHGiXPuo_pI | Long Short-Term Memory with PyTorch + Lightning | 33:24 | StatQuest with Josh Starmer
+32 | Qf06XDYXCXI | Word Embedding in PyTorch + Lightning | 32:02 | StatQuest with Josh Starmer
+33 | C9QSpl5nmrY | Coding a ChatGPT Like Transformer From Scratch in PyTorch | 31:11 | StatQuest with Josh Starmer

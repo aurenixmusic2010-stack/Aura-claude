@@ -1,0 +1,5 @@
+8Q_tqwpTpVU | Mamba and S4 Explained: Architecture, Parallel Scan, Kernel Fusion, Recurrent, Convolution, Math | 1:14:29 | Umar Jamil
+9dSkvxS2EB0 | Mamba: Linear-Time Sequence Modeling with Selective State Spaces (Paper Explained) | 40:40 | Yannic Kilcher
+vrF3MtGwD0Y | MAMBA and State Space Models explained | SSM explained | 22:27 | AI Coffee Break with Letitia
+L3BTG8ETY_Y | CLIP - Paper explanation (training and inference) | 14:01 | Umar Jamil
+XoGvCBRnwLs | Building a distributed training framework from first principles | 19:34:45 | Umar Jamil

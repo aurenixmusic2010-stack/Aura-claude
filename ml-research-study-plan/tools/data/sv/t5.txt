@@ -1,0 +1,6 @@
+tOSShQDDD24 | T5 Explained | Text-to-Text Transformer Model in NLP | 7:07 | Tech Pulse Labs
+w7FWv726feE | T5 Explained: One Model That Turns Every NLP Task Into Text | 15:35 | Bidirectional AI
+w07mO0IsQZA | How T5 Transformers Work | Simple NLP Guide | 4:26 | Coursesteach
+fVc24ATpnzg | Transformer Architecture Explained: Encoder, Decoder, and Encoder-Decoder (BERT, GPT, T5) | 15:48 | PhyLosophy
+d_ixlCubqQw | Transformer models: Decoders | 4:27 | Hugging Face
+SZorAJ4I-sA | Transformers, explained: Understand the model behind GPT, BERT, and T5 | 9:11 | Google Cloud Tech

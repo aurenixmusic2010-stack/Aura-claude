@@ -1,0 +1,6 @@
+g6HUSNTTvsM | WaveNet - The Foundation of Modern Text-to-Speech | Deep Autoregressive Models - Part 2 | 14:08 | HallOfNN
+m2A9g6Xu91I | Toward WaveNet speech synthesis | 35:15 | NAVER D2
+4Lbox-d0UcE | Text-to-Speech & Voice Cloning Course: Neural TTS Revolution | 40:49 | Valerio Velardo - The Sound of AI
+oYpuFbfkM3U | Current state of text to speech with small input data | 10:50 | Daniel Persson
+RNKrq26Z0ZQ | End-to-End Text-to-Speech Synthesis, Part 1 | 32:14 | NII Yamagishi Lab
+enWBo9B6pXw | D4L3 Speech Synthesis with WaveNet (by Antonio Bonafonte) | 20:49 | TALP_UPC Research Center

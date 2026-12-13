@@ -1,0 +1,15 @@
+01 | T647CGsuOVU | Imaginary Numbers Are Real [Part 1: Introduction] | 5:47 | Welch Labs
+02 | 2HrSG0fdxLY | Imaginary Numbers Are Real [Part 2: A Little History] | 5:16 | Welch Labs
+03 | N9QOLrfcKNc | Imaginary Numbers Are Real [Part 3: Cardan's Problem] | 4:42 | Welch Labs
+04 | DThAoT3q2V4 | Imaginary Numbers Are Real [Part 4: Bombelli's Solution] | 2:57 | Welch Labs
+05 | 65wYmy8Pf-Y | Imaginary Numbers Are Real [Part 5: Numbers are Two Dimensional] | 4:38 | Welch Labs
+06 | z5IG_6_zPDo | Imaginary Numbers Are Real [Part 6: The Complex Plane] | 3:38 | Welch Labs
+07 | YHvR8siIiD0 | Imaginary Numbers Are Real [Part 7: Complex Multiplication] | 4:25 | Welch Labs
+08 | iecUL8_OxrU | Imaginary Numbers Are Real [Part 8: Math Wizardry] | 4:40 | Welch Labs
+09 | dLn5H69lS0w | Imaginary Numbers Are Real [Part 9: Closure] | 5:41 | Welch Labs
+10 | pNp8Qf20-sA | Imaginary Numbers Are Real [Part 10: Complex Functions] | 7:29 | Welch Labs
+11 | 0hiWbdc8QEk | Imaginary Numbers Are Real [Part 11: Wandering in 4 Dimensions] | 7:47 | Welch Labs
+12 | DpUmrKOQhAM | Imaginary Numbers Are Real [Part 12: Riemann's Solution] | 3:58 | Welch Labs
+13 | 4MmSZrAlqKc | Imaginary Numbers Are Real [Part 13: Riemann Surfaces] | 13:49 | Welch Labs
+14 | f8CXG7dS-D0 | The most beautiful equation in math, explained visually [Euler’s Formula] | 26:57 | Welch Labs
+15 | uVKMY-WTrVo | What is the i really doing in Schrödinger's equation? | 25:06 | Welch Labs

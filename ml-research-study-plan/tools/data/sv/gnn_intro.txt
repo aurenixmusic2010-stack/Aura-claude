@@ -1,0 +1,6 @@
+aFnHYEv71U4 | An Introduction to Graph Neural Networks | 5:44 | DataMListic
+ICtL_tfcw7M | A Gentle Introduction to Graph Neural Networks | 12:11 | ritvikmath
+GXhBEj1ZtE8 | Graph Neural Networks - a perspective from the ground up | 14:28 | Alex Foo
+a75Q6dtg1_s | Introduction To Graph Neural Network | What Are Graph Neural Networks ? | GNN | Simplilearn | 9:39 | Simplilearn
+1DmNdMUbDkg | Message Passing: How Graph Neural Networks Actually Work | 7:39 | The Synthetic Mind
+zCEYiCxrL_0 | An Introduction to Graph Neural Networks: Models and Applications | 59:00 | Microsoft Research

@@ -1,0 +1,6 @@
+ISNdQcPhsts | Coding a Transformer from scratch on PyTorch, with full explanation, training and inference. | 2:59:24 | Umar Jamil
+vAmKB7iPkWw | Coding a Multimodal (Vision) Language Model from scratch in PyTorch with full explanation | 5:46:05 | Umar Jamil
+ZBKpAp_6TGI | Coding Stable Diffusion from scratch in PyTorch | 5:03:32 | Umar Jamil
+oM4VmoabDAI | Coding LLaMA 2 from scratch in PyTorch - KV Cache, Grouped Query Attention, Rotary PE, RMSNorm | 3:04:11 | Umar Jamil
+bCz4OMemCcA | Attention is all you need (Transformer) - Model explanation (including math), Inference and Training | 58:04 | Umar Jamil
+PXWYUTMt-AU | LoRA: Low-Rank Adaptation of Large Language Models - Explained visually + PyTorch code from scratch | 26:55 | Umar Jamil

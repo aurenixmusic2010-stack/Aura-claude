@@ -1,0 +1,6 @@
+-mN3VyJuCjM | What Is REST API? Examples And How To Use It: Crash Course System Design #3 | 5:21 | ByteByteGo
+_gQaygjm_hg | Good APIs Vs Bad APIs: 7 Tips for API Design | 5:48 | ByteByteGo
+hltLrjabkiY | APIs Explained in 6 Minutes! | 6:41 | ByteByteGo
+HV5u-HjEFvY | Master REST APIs: The Backbone of Modern Web Applications | 7:32 | ByteMonk
+4vLxWqE94l4 | Top 6 Most Popular API Architecture Styles | 4:21 | ByteByteGo
+6ULyxuHKxg8 | What is API Gateway? | 3:26 | ByteByteGo

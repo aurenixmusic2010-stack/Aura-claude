@@ -1,0 +1,6 @@
+or8AcS6y1xg | Optical Character Recognition (OCR) | 6:16 | IBM Technology
+jO-1rztr4O0 | How Does Optical Character Recognition (OCR) Work? | 5:48 | Techquickie
+cAkklvGE5io | How Does Optical Character Recognition (OCR) Work? | 1:31 | Aryaman Sharda
+rn8CkSJ3Lbk | What Is OCR? Optical Character Recognition Explained Simply | 1:42 | Uplift AI
+00zR9rJnecA | Best OCR Models to Extract Text from Images (EasyOCR, PyTesseract, Idefics2, Claude, GPT-4, Gemini) | 6:23 | Kevin Wood | Robotics & AI
+FLUdChdQ4gc | docTR OCR Python Tutorial | Deep Learning OCR for Text Detection & Recognition | 29:07 | Vivek Pol

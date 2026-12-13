@@ -1,0 +1,22 @@
+01 | dJYGatp4SvA | Lecture 1: Introduction to Deep Learning for Computer Vision | 57:56 | NA
+02 | 0nqvO3AM2Vw | Lecture 2: Image Classification | 1:02:15 | NA
+03 | qcSEP17uKKY | Lecture 3: Linear Classifiers | 1:02:06 | NA
+04 | YnQJTfbwBM8 | Lecture 4: Optimization | 1:03:07 | NA
+05 | g6InpdhUblE | Lecture 5: Neural Networks | 1:02:07 | NA
+06 | dB-u77Y5a6A | Lecture 6: Backpropagation | 1:11:16 | NA
+07 | ANyxBVxmdZ0 | Lecture 7: Convolutional Networks | 1:08:53 | NA
+08 | XaZIlVrIO-Q | Lecture 8: CNN Architectures | 1:12:03 | NA
+09 | oXPX8GIOiU4 | Lecture 9: Hardware and Software | 1:12:22 | NA
+10 | lGbQlr1Ts7w | Lecture 10: Training Neural Networks I | 1:12:14 | NA
+11 | WUazOtlti0g | Lecture 11: Training Neural Networks II | 1:19:14 | NA
+12 | dUzLD91Sj-o | Lecture 12: Recurrent Networks | 1:13:27 | NA
+13 | YAgjfMR9R_M | Lecture 13: Attention | 1:11:53 | NA
+14 | G1hGwHVykDU | Lecture 14: Visualizing and Understanding | 1:12:04 | NA
+15 | TB-fdISzpHQ | Lecture 15: Object Detection | 1:12:32 | NA
+16 | 9AyMR4IhSWQ | Lecture 16: Detection and Segmentation | 1:10:07 | NA
+17 | S1_nCdLUQQ8 | Lecture 17: 3D Vision | 1:12:34 | NA
+18 | A9D6NXBJdwU | Lecture 18: Videos | 1:15:21 | NA
+19 | Q3HU2vEhD5Y | Lecture 19: Generative Models I | 1:11:13 | NA
+20 | igP03FXZqgo | Lecture 20: Generative Models II | 1:12:47 | NA
+21 | Qex3XzcFKP4 | Lecture 21: Reinforcement Learning | 1:11:45 | NA
+22 | s3Ky_Ls4YSY | Lecture 22: Conclusion | 1:13:28 | NA

@@ -1,0 +1,50 @@
+01 | P127jhj-8-Y | Stanford CS25: V1 I Transformers United: DL Models that have revolutionized NLP, CV, RL | 22:44 | Stanford Online
+02 | qGkzHFllWDY | Stanford CS25: V1 I Transformers in Language: The development of GPT Models, GPT3 | 48:39 | Stanford Online
+03 | BP5CM0YxbP8 | Stanford CS25: V1 I Transformers in Vision: Tackling problems in Computer Vision | 1:08:37 | Stanford Online
+04 | w4Bw8WYL8Ps | Stanford CS25: V1 I Decision Transformer: Reinforcement Learning via Sequence Modeling | 1:20:43 | Stanford Online
+05 | U8J32Z3qV8s | Stanford CS25: V1 I Mixture of Experts (MoE) paradigm and the Switch Transformer | 1:05:44 | Stanford Online
+06 | wTZ3o36lXoQ | Stanford CS25: V1 I DeepMind's Perceiver and Perceiver IO: new data family architecture | 58:59 | Stanford Online
+07 | zejXBg-2Vpk | Stanford CS25: V1 I Self Attention and Non-parametric transformers (NPTs) | 1:05:43 | Stanford Online
+08 | pC4zRb_5noQ | Stanford CS25: V1 I Transformer Circuits, Induction Heads, In-Context Learning | 59:34 | Stanford Online
+09 | wvE2n8u3drA | Stanford CS25: V1 I Audio Research: Transformers for Applications in Audio, Speech, Music | 48:19 | Stanford Online
+10 | CYaju6aCMoQ | Stanford CS25: V2 I Represent part-whole hierarchies in a neural network, Geoff Hinton | 52:48 | Stanford Online
+11 | XfpMkf4rD6E | Stanford CS25: V2 I Introduction to Transformers w/ Andrej Karpathy | 1:11:41 | Stanford Online
+12 | DJ1Yy6Aquug | Stanford CS25: V2 I Language and Human Alignment | 1:06:21 | Stanford Online
+13 | tVtOevLrt5U | Stanford CS25: V2 I Emergent Abilities and Scaling in LLMs | 1:07:49 | Stanford Online
+14 | phWxl0nkgKk | Stanford CS25: V2 I Strategic Games | 53:21 | Stanford Online
+15 | ct4tdyyNDY4 | Stanford CS25: V2 I Robotics and Imitation Learning | 1:16:08 | Stanford Online
+16 | sTQaJyrI-zg | Stanford CS25: V2 I Common Sense Reasoning | 1:15:06 | Stanford Online
+17 | nz7_wg5iOlA | Stanford CS25: V2 I Biomedical Transformers | 1:08:10 | Stanford Online
+18 | L4DC7e6g2iI | Stanford CS25: V2 I Neuroscience-Inspired Artificial Intelligence | 1:22:14 | Stanford Online
+19 | fz8wf9hN20c | Stanford CS25: V3 I Low-level Embodied Intelligence w/ Foundation Models | 1:18:14 | Stanford Online
+20 | wwQ1LQA3RCU | Stanford CS25: V3 I Generalist Agents in Open-Ended Worlds | 47:48 | Stanford Online
+21 | 1GbDTTK3aR4 | Stanford CS25: V3 I How I Learned to Stop Worrying and Love the Transformer | 1:20:38 | Stanford Online
+22 | mcep6W8oB1I | Stanford CS25: V3 I Recipe for Training Helpful Chatbots | 1:08:49 | Stanford Online
+23 | ckNMsUuLryM | Stanford CS25: V3 I No Language Left Behind: Scaling Human-Centered Machine Translation | 52:28 | Stanford Online
+24 | ylEk1TE1uBo | Stanford CS25: V3 I Beyond LLMs: Agents, Emergent Abilities, Intermediate-Guided Reasoning, BabyLM | 1:00:14 | Stanford Online
+25 | mE7IDf2SmJg | Stanford CS25: V3 I Retrieval Augmented Language Models | 1:19:27 | Stanford Online
+26 | fKMB5UlVY1E | Stanford CS25: V4 I Overview of Transformers | 1:17:29 | Stanford Online
+27 | 3gb-ZkVRemQ | Stanford CS25: V4 I Jason Wei & Hyung Won Chung of OpenAI | 1:17:07 | Stanford Online
+28 | AdLgPmcrXwQ | Stanford CS25: V4 I Aligning Open Language Models | 1:16:21 | Stanford Online
+29 | RcJ1YXHLv5o | Stanford CS25: V4 I Demystifying Mixtral of Experts | 1:04:32 | Stanford Online
+30 | zL9B3eXq0gY | Stanford CS25: V4 I Transformers that Transform Well Enough to Support Near-Shallow Architectures | 1:19:56 | Stanford Online
+31 | cYfKQ6YG9Qo | Stanford CS25: V4 I From Large Language Models to Large Multimodal Models | 1:20:04 | Stanford Online
+32 | jm2hyJLFfN8 | Stanford CS25: V4 I Behind the Scenes of LLM Pre-training: StarCoder Use Case | 1:01:37 | Stanford Online
+33 | orDKvo8h71o | Stanford CS25: V4 I Hyung Won Chung of OpenAI | 36:31 | Stanford Online
+34 | JKbtWimlzAE | Stanford CS25: V5 I Overview of Transformers | 1:01:28 | Stanford Online
+35 | gLwiPrwUDJ8 | Stanford CS25: V5 I RL as a Co-Design of Product and Research, Karina Nguyen | 1:12:11 | Stanford Online
+36 | nEHNwdrbfGA | Stanford CS25: V5 I The Advent of AGI, Div Garg | 1:01:01 | Stanford Online
+37 | ebnX5Ur1hBk | Stanford CS25: V5 I Large Language Model Reasoning, Denny Zhou of Google Deepmind | 1:06:07 | Stanford Online
+38 | vRQs7qfIDaU | Stanford CS25: V5 I On the Biology of a Large Language Model, Josh Batson of Anthropic | 1:12:32 | Stanford Online
+39 | 8kXIaUM3h1E | Stanford CS25: V5 I Multimodal World Models for Drug Discovery,  Eshed Margalit of Noetik.ai | 1:11:02 | Stanford Online
+40 | vXtapCFctTI | Stanford CS25: V5 I Transformers in Diffusion Models for Image Generation and Beyond | 1:14:32 | Stanford Online
+41 | YGHF8_tf--g | Stanford CS25: V5 I Transformers for Video Generation, Andrew Brown of Meta | 1:13:35 | Stanford Online
+42 | bHSDPgZYie0 | Stanford CS25: Transformers United V6 I Overview of Transformers | 1:16:46 | Stanford Online
+43 | GBd7iuJkW08 | Stanford CS25: Transformers United V6 I From Representation Learning to World Modeling | 1:11:03 | Stanford Online
+44 | OyimE74UMF8 | Stanford CS25: Transformers United V6 I On the Tradeoffs of State Space Models and Transformers | 1:17:08 | Stanford Online
+45 | I5BKi32IEa8 | Stanford CS25: Transformers United V6 I The Ultra-Scale Talk: Scaling Training to Thousands of GPUs | 1:01:48 | Stanford Online
+46 | e_H_tkpCAK4 | Stanford CS25: Transformers United V6 I From Next-Token Prediction to Next-Generation Intelligence | 57:57 | Stanford Online
+47 | jFdH7n6BAl0 | Stanford CS25: Transformers United V6 I Advancing Science and Medicine with Collaborative AI Agents | 1:06:33 | Stanford Online
+48 | dJtHauhRasc | Stanford CS25: Transformers United V6 I Distinct Modes of Generalization from Parameters and Context | 1:12:30 | Stanford Online
+49 | ZUdIsRZhWXI | Stanford CS25: Transformers United V6 I Serving Transformers: Lessons from the Trenches | 1:22:31 | Stanford Online
+50 | NDdc39KYqDU | Stanford CS25: Transformers United V6 I From Language Models to Native Multimodal Intelligence | 1:04:40 | Stanford Online

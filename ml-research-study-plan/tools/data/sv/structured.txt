@@ -1,0 +1,4 @@
+yj-wSRJwrrc | Pydantic is all you need: Jason Liu | 17:55 | AI Engineer
+CllLqPwCjD4 | Getting Structured Output in JSON format | 9:15 | Telusko
+uiKiHL3XGHU | High Agency Pydantic over VC Backed Frameworks — with Jason Liu of Instructor | 1:02:59 | Latent Space
+-WB0T0XmDrY | Build Production-Ready AI Agents in Python with Pydantic AI | 15:50 | ArjanCodes

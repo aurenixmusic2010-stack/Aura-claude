@@ -1,0 +1,8 @@
+jTYiNjvnHZY | Python Tutorial: Iterators and Iterables - What Are They and How Do They Work? | 23:08 | Corey Schafer
+C3Z9lJXI6Qw | Python Coding Problem: Creating Your Own Iterators | 13:47 | Corey Schafer
+bD05uGo_sVI | Python Tutorial: Generators - How to use them and the benefits you receive | 11:14 | Corey Schafer
+Qu3dThVy6KQ | Python Tutorial: Itertools Module - Iterator Functions for Efficient Looping | 45:49 | Corey Schafer
+6iF8Xb7Z3wQ | Python Tutorial for Beginners 7: Loops and Iterations - For/While Loops | 10:14 | Corey Schafer
+QVdf0LgmICw | Python Tutorial: Variable Scope - Understanding the LEGB rule and global/nonlocal statements | 20:59 | Corey Schafer
+KUMgilCQEUI | Iterators, Iterables and Itertools - Python | 11:12 | Robin Horn
+N5vscPTWKOk | Python Tutorial: virtualenv and why you should use virtual environments | 9:46 | Corey Schafer

@@ -1,0 +1,6 @@
+btcbNARavUM | What's the Difference Between Block, Object, and File Storage in AWS? | 4:13 | CloudWolf AWS
+PmxWTTpXNLI | Block vs. File Storage | 10:52 | IBM Technology
+KhHr4chx_ZM | Data Storage Types: File,  Block, & Object | 5:21 | Sunny Classroom
+EqC2-lB5Xck | File vs. Object vs. Block Storage | 2:51 | Tech Guy Greg “TG2”
+ZfTOQJlLsAs | What is Object Storage? | 10:28 | IBM Technology
+sswLpKeAoxs | Block vs Object vs File Storage | Cloud Storage Types Explained | 7:31 | Learn with Whiteboard

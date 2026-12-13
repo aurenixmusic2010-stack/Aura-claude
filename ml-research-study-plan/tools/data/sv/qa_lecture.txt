@@ -1,0 +1,6 @@
+NcqfHa0_YmU | Stanford CS224N NLP with Deep Learning | Winter 2021 | Lecture 12 - Question Answering | 1:51:53 | Stanford Online
+1RN88O9C13U | Danqi Chen: From Reading Comprehension to Open-Domain Question Answering | 52:45 | Ai2
+7u6Ys7I0z2E | [DSBA]CS224N-09.Question Answering | 18:51 | 서울대학교 산업공학과 DSBA 연구실
+1MGhwl0tPII | [DeepNLP]11. Question Answering-장명준 | 30:03 | 서울대학교 산업공학과 DSBA 연구실
+MLAcBv5dLEs | Danqi Chen | 25:03 | emnlp acl
+Kzi6tE4JaGo | Lecture 52 — Question Answering Systems (1/2) | NLP | University of Michigan | 14:08 | Artificial Intelligence - All in One

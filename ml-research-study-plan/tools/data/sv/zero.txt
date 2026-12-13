@@ -1,0 +1,6 @@
+ODn02OVIy-0 | Why Your GPUs Are Still Running Out of Memory (ZeRO & FSDP Explained) | 12:32 | Softmaxedd
+4pIpM0QvEtg | How to Train Billion-Parameter Models: DeepSpeed ZeRO vs. PyTorch FSDP | 23:20 | SH AI Academy
+hc0u4avAkuM | Ultimate Guide To Scaling ML Models - Megatron-LM | ZeRO | DeepSpeed | Mixed Precision | 1:22:58 | Aleksa Gordić - The AI Epiphany
+OM-DJuwweE0 | How Big Models Fit on Small GPUs (DeepSpeed) | 4:24 | Better Stack
+Zj4KiBdvK6s | DeepSpeed ZeRO Tutorial: Fine-Tune LLMs Across Multiple GPUs | 7:55 | Ready Tensor
+BvM0j-4-quY | DeepSpeed Is Not Just ZeRO: Tensor, Sequence, and Expert Parallelism with... - Masahiro Tanaka | 25:48 | PyTorch Foundation

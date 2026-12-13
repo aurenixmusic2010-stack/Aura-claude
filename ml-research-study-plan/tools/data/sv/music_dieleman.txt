@@ -1,0 +1,6 @@
+uUGL1tKIK2Y | Speech & Sound - WaveNet A Generative Model for Raw Audio | 4:57 | PaperLedge
+EhndHhIvWWw | Diffusion Models: DDPM | Generative AI Animated | 32:06 | Deepia
+plGXXOXfXb4 | BMVA DL 02 SanderDieleman QA | 7:26 | BMVA: British Machine Vision Association
+jADIVqTut5E | Adam Roberts - Exploring the Creative Potential of Deep Learning through the Magenta Project | 44:28 | Algorithmic Art Assembly
+zc5NTeJbk-k | Why Does Diffusion Work Better than Auto-Regression? | 20:18 | Algorithmic Simplicity
+XKnqWq6pK3E | WaveNet explained: dilated causal convolutions, mu-law, and why it was so slow (29 min) | 30:24 | speech world

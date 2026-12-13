@@ -1,0 +1,5 @@
+B_0TNuYi56w | Hierarchical multi-agent systems with LangGraph | 11:55 | LangChain
+vxKT6fplduQ | Multi-Agent Architectures: LangGraph Supervisor vs. Swarm Explained | 5:25 | Nikhil Tech
+_qMwucBc-B4 | Multi-Agent Supervisor Pattern: LangGraph Routing, Tracing & Evaluation (Notebook 1.10) | 31:13 | MLflow
+KAwiykWkQ5Q | Build a Supervisor Multi-agent Architecture with LangGraph | 5:24 | DATAJARVIS
+nHXGtT8IGqs | Easily Build Hierarchical Multi-Agent systems: LangGraph Supervisor | 13:46 | Hands-on AI 

@@ -1,0 +1,42 @@
+01 | ArPaAX_PhIs | C4W1L01 Computer Vision | 5:44 | NA
+02 | XuD4C8vJzEQ | C4W1L02 Edge Detection Examples | 11:31 | NA
+03 | am36dePheDc | C4W1L03 More Edge Detection | 7:58 | NA
+04 | smHa2442Ah4 | C4W1L04 Padding | 9:50 | NA
+05 | tQYZaDn_kSg | C4W1L05 Strided Convolutions | 9:02 | NA
+06 | KTB_OFoAQcc | C4W1L06 Convolutions Over Volumes | 10:45 | NA
+07 | jPOAS7uCODQ | C4W1L07 One Layer of a Convolutional Net | 16:11 | NA
+08 | 3PyJA9AfwSk | C4W1L08 Simple Convolutional Network Example | 8:35 | NA
+09 | 8oOgPUO-TBY | C4W1L09 Pooling Layers | 10:30 | NA
+10 | bXJx7y51cl0 | C4W1L10 CNN Example | 11:40 | NA
+11 | ay3zYUeuyhU | C4W1L11 Why Convolutions | 9:41 | NA
+12 | -bvTzZCEOdM | C4W2L01 Why look at case studies? | 3:08 | NA
+13 | dZVkygnKh1M | C4W2L02 Classic Network | 18:19 | NA
+14 | ZILIbUvp5lk | C4W2L03 Resnets | 7:08 | NA
+15 | RYth6EbBUqM | C4W2L04 Why ResNets Work | 9:13 | NA
+16 | c1RBQzKsDCk | C4W2L05 Network In Network | 6:40 | NA
+17 | C86ZXvgpejM | C4W2L06 Inception Network Motivation | 10:15 | NA
+18 | KfV8CJh7hE0 | C4W2L07 Inception Network | 8:46 | NA
+19 | cFFu__mcoIw | C4W2L08 Using Open Source Implementation | 4:57 | NA
+20 | FQM13HkEfBk | C4W2L09 Transfer Learning | 8:48 | NA
+21 | JI8saFjK84o | C4W2L10 Data Augmentation | 9:32 | NA
+22 | c3zw6KI6dLc | C4W2L11 State of Computer Vision | 12:38 | NA
+23 | GSwYGkTfOKk | C4W3L01 Object Localization | 11:54 | NA
+24 | rRB9iymNy1w | C4W3L02 Landmark Detection | 5:57 | NA
+25 | 5e5pjeojznk | C4W3L03 Object Detection | 5:49 | NA
+26 | XdsmlBGOK-k | C4W3L04 Convolutional Implementation Sliding Windows | 11:09 | NA
+27 | ANIzQ5G-XPE | C4W3L06 Intersection Over Union | 4:19 | NA
+28 | VAo84c1hQX8 | C4W3L07 Nonmax Suppression | 8:02 | NA
+29 | RTlwl2bv0Tg | C4W3L08 Anchor Boxes | 9:43 | NA
+30 | 9s_FpMpdYW8 | C4W3L09 YOLO Algorithm | 7:02 | NA
+31 | 6ykvU9WuIws | C4W3L10 Region Proposals | 6:28 | NA
+32 | -FfMVnwXrZ0 | C4W4L01 What is face recognition | 4:38 | NA
+33 | 96b_weTZb2w | C4W4L02 One Shot Learning | 4:45 | NA
+34 | 6jfw8MuKwpI | C4W4L03 Siamese Network | 4:52 | NA
+35 | d2XB5-tuCWU | C4W4L04 Triplet loss | 15:30 | NA
+36 | 0NSLgoEtdnw | C4W4L05 Face Verification | 6:06 | NA
+37 | R39tWYYKNcI | C4W4L06 What is neural style transfer? | 2:13 | NA
+38 | ChoV5h7tw5A | C4W4L07 What are deep CNs learning? | 8:05 | NA
+39 | xY-DMAJpIP4 | C4W4L08 Cost Function | 4:00 | NA
+40 | b1I5X3UfEYI | C4W4L09 Content Cost Function | 3:38 | NA
+41 | QgkLfjfGul8 | C4W4L10 Style Cost Function | 17:01 | NA
+42 | Cn8AtS-9Nwc | C4W4L11 1D and 3D Generalizations | 9:09 | NA

@@ -1,0 +1,6 @@
+vNpxWaVzky8 | Build a RAG pipeline in LlamaIndex (simple) | 9:40 | AWS Developers
+cCyYGYyCka4 | Introduction to LlamaIndex with Python (2025) | 39:57 | Alejandro AO
+IWyUUrvmb2A | LlamaIndex tutorial in less than 15 mins  | 15:44 | AI Bites
+MQXCtSuW1_s | Evolution from RAG to Agentic RAG: Complete Tutorial with LlamaIndex | 4:32 | BK'sTechStack
+Ynbok1nbn5c | LlamaIndex Tutorial for Beginners: Build Your First RAG Pipeline | 4:49 | Works On First Try
+hH4WkgILUD4 | End to end RAG LLM App Using Llamaindex and OpenAI- Indexing and Querying Multiple pdf's | 27:21 | Krish Naik

@@ -1,0 +1,8 @@
+GHctcSBd6Z4 | Matrix Multiplication Deep Dive || Cache Blocking, SIMD & Parallelization - Aliaksei Sala - CppCon | 59:03 | CppCon
+qejTqnxQRcw | Adventures in SIMD-Thinking (part 1 of 2) - Bob Steagall - CppCon 2020 | 56:32 | CppCon
+Imj4ROIiMw0 | 4x Code Performance with SIMD | 11:59 | Keifer
+LAJ_hywLtMA | std::simd: How to Express Inherent Parallelism Efficiently Via Data-parallel Types - Matthias Kretz | 1:04:57 | CppCon
+AT5nuQQO96o | SIMD and vectorization using AVX intrinsic functions (Tutorial) | 1:06:15 | Joel Carpenter
+qXleSwCCEvY | Adventures in SIMD-Thinking (part 2 of 2) - Bob Steagall - CppCon 2020 | 1:01:10 | CppCon
+ee932A3iJwc | C++ Crash Course: Intro to SIMD Intrinsics | 9:21 | Nick
+vIRjSdTCIEU | The Art of SIMD Programming by Sergey Slotin | 52:06 | Performance Summit

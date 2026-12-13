@@ -1,0 +1,32 @@
+01 | ZA-tUyM_y7s | 1. Algorithms and Computation | 45:39 | NA
+02 | CHhwJjR0mZA | 2. Data Structures and Dynamic Arrays | 50:18 | NA
+03 | IPSaG9RRc-k | Introduction to Algorithms - Problem Session 1: Asymptotic Behavior of Functions and Double-ended... | 1:26:38 | NA
+04 | oS9aPzUNG-s | 3. Sets and Sorting | 52:56 | NA
+05 | Nu8YGneFCWE | 4. Hashing | 52:55 | NA
+06 | KlQiwkhLBg0 | Problem Session 2 (MIT 6.006 Introduction to Algorithms, Spring 2020) | 1:27:40 | NA
+07 | yndgIDO0zQQ | 5. Linear Sorting | 51:57 | NA
+08 | g0bXSXuLVb0 | Problem Session 3 | 1:26:29 | NA
+09 | 76dhtgZt38A | 6. Binary Trees, Part 1 | 50:59 | NA
+10 | U1JYwHcFfso | 7. Binary Trees, Part 2: AVL | 54:09 | NA
+11 | MAyraVVYB64 | Problem Session 4 | 1:29:47 | NA
+12 | Xnpo1atN-Iw | 8. Binary Heaps | 50:52 | NA
+13 | oFVYVzlvk9c | 9. Breadth-First Search | 52:53 | NA
+14 | e98MPnMHLxE | Quiz 1 review | 1:25:33 | NA
+15 | IBfWDYSffUU | 10. Depth-First Search | 52:23 | NA
+16 | 5cF5Bgv59Sc | 11. Weighted Shortest Paths | 57:33 | NA
+17 | ZLdooNwP7Pw | Problem Session 5 | 1:28:21 | NA
+18 | f9cVS_URPc0 | 12. Bellman-Ford | 57:40 | NA
+19 | NSHizBK9JD8 | 13. Dijkstra | 57:22 | NA
+20 | Md9QOXomxFs | Problem Session 7 | 1:26:29 | NA
+21 | EmSmaW-ud6A | 14. APSP and Johnson | 56:53 | NA
+22 | vCIa2h1C9UQ | Quiz 2 Review | 1:22:35 | NA
+23 | r4-cftqTcdI | 15. Dynamic Programming, Part 1: SRTBOT, Fib, DAGs, Bowling | 57:18 | NA
+24 | KLBCUx1is2c | 16. Dynamic Programming, Part 2: LCS, LIS, Coins | 58:44 | NA
+25 | UuxR0NCkg0k | Problem Session 8 | 1:34:42 | NA
+26 | TDo3r5M1LNo | 17. Dynamic Programming, Part 3: APSP, Parens, Piano | 1:03:45 | NA
+27 | i9OAOk0CUQE | 18. Dynamic Programming, Part 4: Rods, Subset Sum, Pseudopolynomial | 1:03:45 | NA
+28 | JbafQJx1CIA | 19. Complexity | 59:09 | NA
+29 | KPkOkiwAlbY | Problem Session 9 | 1:25:29 | NA
+30 | wEKFGdo4Sck | Quiz 3 Review | 1:24:01 | NA
+31 | 2NMtS1ecb3o | 20. Course Review | 55:35 | NA
+32 | 4nXw-f6NJ9s | 21. Algorithms—Next Steps | 59:26 | NA

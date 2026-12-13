@@ -1,0 +1,60 @@
+01 | JAB_plj2rbA | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 1.1 - Why Graphs | 11:55 | NA
+02 | aBHC6xzx9YI | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 1.2 - Applications of Graph ML | 20:27 | NA
+03 | P-m1Qv6-8cI | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 1.3 - Choice of Graph Representation​ | 20:27 | NA
+04 | 3IS7UhNMQ3U | Stanford CS224W: ML with Graphs | 2021 | Lecture 2.1 - Traditional Feature-based Methods: Node | 27:30 | NA
+05 | 4dVwlE9jYxY | Stanford CS224W: ML with Graphs | 2021 | Lecture 2.2 - Traditional Feature-based Methods: Link | 16:47 | NA
+06 | buzsHTa4Hgs | Stanford CS224W: ML with Graphs | 2021 | Lecture 2.3 - Traditional Feature-based Methods: Graph | 20:10 | NA
+07 | rMq21iY61SE | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 3.1 - Node Embeddings | 14:44 | NA
+08 | Xv0wRy66Big | Stanford CS224W: ML with Graphs | 2021 | Lecture 3.2-Random Walk Approaches for Node Embeddings | 27:07 | NA
+09 | eliMLfJeu7A | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 3.3 - Embedding Entire Graphs | 18:04 | NA
+10 | TU0ankRcHmo | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 4.1 - PageRank | 27:10 | NA
+11 | rK2ZBmQHVVs | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 4.2 - PageRank: How to Solve? | 20:41 | NA
+12 | HbzQzUaJ_9I | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 4.3 - Random Walk with Restarts | 13:31 | NA
+13 | r12qJZZVtqc | Stanford CS224W: ML with Graphs | 2021 | Lecture 4.4 - Matrix Factorization and Node Embeddings | 12:48 | NA
+14 | 6g9vtxUmfwM | Stanford CS224W: ML with Graphs | 2021 | Lecture 5.1 - Message passing and Node Classification | 18:34 | NA
+15 | QUO-HQ44EDc | Stanford CS224W: ML with Graphs | 2021 | Lecture 5.2 - Relational and Iterative Classification | 29:20 | NA
+16 | kh3I_UTtUOo | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 5.3 - Collective Classification | 24:26 | NA
+17 | F3PgltDzllc | Stanford CS224W: ML with Graphs | 2021 | Lecture 6.1 - Introduction to Graph Neural Networks | 10:31 | NA
+18 | tutlI9YzJ2g | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 6.2 - Basics of Deep Learning | 29:31 | NA
+19 | MH4yvtgAR-4 | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 6.3 - Deep Learning for Graphs | 35:41 | NA
+20 | RU9uTa_-ZOw | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 7.1 - A general Perspective on GNNs | 5:51 | NA
+21 | 247Mkqj_wRM | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 7.2 - A Single Layer of a GNN | 40:09 | NA
+22 | ew1cnUjRgl4 | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 7.3 - Stacking layers of a GNN | 18:11 | NA
+23 | 1A6VoEkQnhQ | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 8.1 - Graph Augmentation for GNNs | 27:50 | NA
+24 | eXIIH8YVxKI | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 8.2 - Training Graph Neural Networks | 40:19 | NA
+25 | ewEW_EMzRuo | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 8.3 - Setting up GNN Prediction Tasks | 17:49 | NA
+26 | 5vMEgYbka0A | Stanford CS224W: ML with Graphs | 2021 | Lecture 9.1 - How Expressive are Graph Neural Networks | 25:21 | NA
+27 | B5y47gWt3co | Stanford CS224W: ML with Graphs | 2021 | Lecture 9.2 - Designing the Most Powerful GNNs | 31:52 | NA
+28 | Rfkntma6ZUI | Stanford CS224W: ML with Graphs | 2021 | Lecture 10.1-Heterogeneous & Knowledge Graph Embedding | 34:57 | NA
+29 | xop5tC9T5xM | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 10.2 - Knowledge Graph Completion | 7:16 | NA
+30 | Xm5VrxZYhu4 | Stanford CS224W: ML with Graphs | 2021 | Lecture 10.3 - Knowledge Graph Completion Algorithms | 34:31 | NA
+31 | X9yl0pTP9fY | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 11.1 - Reasoning in Knowledge Graphs | 16:53 | NA
+32 | qaRIBNE-4Ho | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 11.2 - Answering Predictive Queries | 12:39 | NA
+33 | Nt66M2OsbCw | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 11.3 - Query2box: Reasoning over KGs | 38:20 | NA
+34 | lRCDpfJoMiE | Stanford CS224W: ML with Graphs | 2021 | Lecture 12.1-Fast Neural Subgraph Matching & Counting | 35:40 | NA
+35 | 4Ia5QzQ_QNI | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 12.2 - Neural Subgraph Matching | 24:54 | NA
+36 | kUv4gY5e0hg | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 12.3 - Finding Frequent Subgraphs | 25:54 | NA
+37 | KXi4ha79o3s | Stanford CS224W: ML with Graphs | 2021 | Lecture 13.1 - Community Detection in Networks | 22:14 | NA
+38 | mJQrtXZT5pw | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 13.2 - Network Communities | 17:41 | NA
+39 | 0zuiLBOIcsw | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 13.3 - Louvain Algorithm | 15:20 | NA
+40 | SHcVHrsgj8w | Stanford CS224W: ML with Graphs | 2021 | Lecture 13.4 - Detecting Overlapping Communities | 23:57 | NA
+41 | OhjXpYIo9h4 | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 14.1 - Generative Models for Graphs | 20:28 | NA
+42 | VC43S6Thwg0 | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 14.2 - Erdos Renyi Random Graphs | 20:00 | NA
+43 | ZrDpzzVWwFs | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 14.3 - The Small World Model | 10:29 | NA
+44 | Xnpt8US31cQ | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 14.4 - Kronecker Graph Model | 18:03 | NA
+45 | IMpkHvQ0LA4 | Stanford CS224W: ML with Graphs | 2021 | Lecture 15.1 - Deep Generative Models for Graphs | 15:44 | NA
+46 | xGDUYQGvRac | Stanford CS224W: ML with Graphs | 2021 | Lecture 15.2 - Graph RNN: Generating Realistic Graphs | 24:52 | NA
+47 | kDu5YY9d1TM | Stanford CS224W: ML with Graphs | 2021 | Lecture 15.3 - Scaling Up & Evaluating Graph Gen | 15:29 | NA
+48 | SdBk8fMmwUU | Stanford CS224W: ML with Graphs | 2021 | Lecture 15.4 - Applications of Deep Graph Generation | 13:35 | NA
+49 | yT5PziOXxQg | Stanford CS224W: ML with Graphs | 2021 | Lecture 16.1 - Limitations of Graph Neural Networks | 11:10 | NA
+50 | 6ZFvToZUjGA | Stanford CS224W: ML with Graphs | 2021 | Lecture 16.2 - Position-Aware Graph Neural Networks | 12:41 | NA
+51 | SJqWQGh__N8 | Stanford CS224W: ML with Graphs | 2021 | Lecture 16.3 - Identity-Aware Graph Neural Networks | 20:01 | NA
+52 | uBmtTL3EitI | Stanford CS224W: ML with Graphs | 2021 | Lecture 16.4 - Robustness of Graph Neural Networks | 22:39 | NA
+53 | 2nPCw3yHlnI | Stanford CS224W: ML with Graphs | 2021 | Lecture 17.1 - Scaling up Graph Neural Networks | 14:51 | NA
+54 | LLUxwHc7O4A | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 17.2 - GraphSAGE Neighbor Sampling | 16:50 | NA
+55 | RJkR8Ig6dXI | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 17.3 - Cluster GCN: Scaling up GNNs | 19:18 | NA
+56 | iTRW9Gh7yKI | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 17.4 - Scaling up by Simplifying GNNs | 18:40 | NA
+57 | _hy9AgZXhbQ | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 18 - GNNs in Computational Biology | 1:21:19 | NA
+58 | JDW82csukhE | Stanford CS224W: ML with Graphs | 2021 | Lecture 19.1 - Pre-Training Graph Neural Networks | 20:07 | NA
+59 | m2zoddmgvd0 | Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 19.2 - Hyperbolic Graph Embeddings | 31:47 | NA
+60 | 8OhnwzT9ypg | Stanford CS224W: ML with Graphs | 2021 | Lecture 19.3 - Design Space of Graph Neural Networks | 18:10 | NA

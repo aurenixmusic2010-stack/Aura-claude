@@ -1,0 +1,6 @@
+8jtAzxUwDj0 | Proximal Policy Optimization (PPO) for LLMs Explained Intuitively | 22:03 | Julia Turc
+5VHLd9eCZ-w | Simply Explaining Proximal Policy Optimization (PPO) | Deep Reinforcement Learning | 31:15 | Johnny Code
+wu5zQ6rOp5s | PPO - Proximal Policy Optimization | by OpenAI Paper explained | 3:10 | Paper in a Pod
+MVXdncpCbYE | Proximal Policy Optimization | ChatGPT uses this | 13:26 | CodeEmporium
+5P7I-xPq8u8 | An introduction to Policy Gradient methods - Deep Reinforcement Learning | 19:50 | Arxiv Insights
+hlv79rcHws0 | Proximal Policy Optimization (PPO) is Easy With PyTorch | Full PPO Tutorial | 1:02:47 | Machine Learning with Phil

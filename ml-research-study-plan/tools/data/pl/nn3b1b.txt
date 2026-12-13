@@ -1,0 +1,10 @@
+01 | aircAruvnKk | But what is a neural network? | Deep learning chapter 1 | 18:40 | NA
+02 | IHZwWFHWa-w | Gradient descent, how neural networks learn | Deep Learning Chapter 2 | 20:33 | NA
+03 | Ilg3gGewQ5U | Backpropagation, intuitively | Deep Learning Chapter 3 | 12:47 | NA
+04 | tIeHLnjs5U8 | Backpropagation calculus | Deep Learning Chapter 4 | 10:18 | NA
+05 | LPZh9BOjkQs | Large Language Models explained briefly | 7:58 | NA
+06 | wjZofJX0v4M | Transformers, the tech behind LLMs | Deep Learning Chapter 5 | 27:14 | NA
+07 | eMlx5fFNoYc | Attention in transformers, step-by-step | Deep Learning Chapter 6 | 26:10 | NA
+08 | 9-Jl0dxWQs8 | How might LLMs store facts | Deep Learning Chapter 7 | 22:43 | NA
+09 | GlYgs6v2YfU | Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2 | 33:51 | NA
+10 | iv-5mZ_9CPY | But how do AI images and videos actually work? | Guest video by Welch Labs | 37:20 | 3Blue1Brown

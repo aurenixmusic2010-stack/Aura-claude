@@ -1,0 +1,80 @@
+01 | 00GKzGyWFEs | Welcome to the Hugging Face course | 4:33 | Hugging Face
+02 | tiZFewofSLM | The pipeline function | 4:36 | Hugging Face
+03 | ftWlj4FBHTg | The carbon footprint of Transformers | 5:24 | Hugging Face
+04 | BqqfQnyjmgg | What is Transfer Learning? | 4:06 | Hugging Face
+05 | H39Z_720T5s | The Transformer architecture | 2:45 | Hugging Face
+06 | MUqNwgPjJvQ | Transformer models: Encoders | 4:46 | Hugging Face
+07 | d_ixlCubqQw | Transformer models: Decoders | 4:27 | Hugging Face
+08 | 0_4KEb08xrE | Transformer models: Encoder-Decoders | 6:47 | Hugging Face
+09 | 1pedAIvTWXk | What happens inside the pipeline function? (PyTorch) | 4:53 | NA
+10 | wVN12smEvqg | What happens inside the pipeline function? (TensorFlow) | 5:00 | NA
+11 | AhChOFRegn4 | Instantiate a Transformers model (PyTorch) | 3:20 | NA
+12 | d3JVgghSOew | Instantiate a Transformers model (TensorFlow) | 3:15 | NA
+13 | VFp38yj8h3A | Tokenizers Overview | 56 | NA
+14 | nhJxYji1aho | Word-based tokenizers | 2:53 | NA
+15 | ssLq_EK2jLE | Character-based tokenizers | 3:01 | NA
+16 | zHvTiHr506c | Subword-based tokenizers | 3:29 | NA
+17 | Yffk5aydLzg | The tokenization pipeline | 3:23 | NA
+18 | M6adb1j2jPI | Batching inputs together (PyTorch) | 2:52 | NA
+19 | ROxrFOEbsQE | Batching inputs together (TensorFlow) | 2:51 | NA
+20 | _BZearw7f0w | Hugging Face Datasets overview (Pytorch) | 3:25 | NA
+21 | W_gMJF0xomE | Hugging Face Datasets overview (Tensorflow) | 3:28 | NA
+22 | 0u3ioSwev3s | Preprocessing sentence pairs (PyTorch) | 3:04 | NA
+23 | P-rZWqcB6CE | Preprocessing sentence pairs (TensorFlow) | 3:09 | NA
+24 | 7q5NyFT8REg | What is dynamic padding? | 3:02 | NA
+25 | nvBXf7s7vTI | The Trainer API | 3:31 | NA
+26 | rnTGBy2ax1c | Keras introduction | 2:51 | NA
+27 | AUozVp78dhk | Fine-tuning with TensorFlow | 5:05 | NA
+28 | cpzq6ESSM5c | Learning rate scheduling with TensorFlow | 4:14 | NA
+29 | nx10eh4CoOs | TensorFlow Predictions and metrics | 4:11 | NA
+30 | Dh9CL8fyG80 | Write your training loop in PyTorch | 4:52 | NA
+31 | s7dy8QRgjJ0 | Supercharge your PyTorch training loop with Accelerate | 3:20 | NA
+32 | XvSGPZFEjDY | Navigating the Model Hub | 3:55 | Hugging Face
+33 | 9yY3RB_GSPM | Managing a repo on the Model Hub | 7:55 | Hugging Face
+34 | Zh0FfmVrKX0 | The Push to Hub API (PyTorch) | 5:06 | Hugging Face
+35 | pUh5cGmNV8Y | The Push to Hub API (TensorFlow) | 8:38 | Hugging Face
+36 | HyQgpJTkRdE | Loading a custom dataset | 3:12 | NA
+37 | tqfSFcPMgOI | Slice and dice a dataset 🔪 | 3:35 | NA
+38 | tfcY1067A5Q | Datasets + DataFrames = ❤️ | 2:33 | NA
+39 | blF9uxYcKHo | Saving and reloading a dataset | 3:27 | NA
+40 | JwISwTCPPWo | Memory mapping & streaming | 3:28 | NA
+41 | HaN6qCr_Afc | Uploading a dataset to the Hub | 2:05 | NA
+42 | OATCgQtNX2o | Text embeddings & semantic search | 3:30 | NA
+43 | DJimQynXZsQ | Training a new tokenizer | 6:25 | NA
+44 | g8quOxoqhHQ | Why are fast tokenizers called fast? | 1:49 | NA
+45 | 3umI3tm27Vw | Fast tokenizer superpowers | 3:11 | NA
+46 | 0E7ltQB7fM8 | Inside the Token classification pipeline (PyTorch) | 3:02 | NA
+47 | PrX4CjrVnNc | Inside the Token classification pipeline (TensorFlow) | 3:08 | NA
+48 | _wxyB3j3mk4 | Inside the Question answering pipeline (PyTorch) | 3:23 | NA
+49 | b3u8RzBCX9Y | Inside the Question answering pipeline (TensorFlow) | 3:28 | NA
+50 | 4IIC2jI9CaU | What is normalization? | 5:18 | NA
+51 | grlLV8AIXug | What is pre-tokenization? | 2:50 | NA
+52 | HEikzVL-lZU | Byte Pair Encoding Tokenization | 5:23 | NA
+53 | qpv6ms_t_1A | WordPiece Tokenization | 3:50 | NA
+54 | TGZfZVuF9Yc | Unigram Tokenization | 8:20 | NA
+55 | MR8tZm5ViWU | Building a new tokenizer | 5:18 | NA
+56 | iY2AZYdZAr0 | Data processing for Token Classification | 3:22 | NA
+57 | 8PmhEIXhBvI | Data processing for Masked Language Modeling | 2:30 | NA
+58 | NURcDHhYe98 | What is perplexity? | 2:14 | NA
+59 | 0Oxphw4Q9fo | What is domain adaptation? | 1:51 | NA
+60 | XAR8jnZZuUs | Data processing for Translation | 2:26 | NA
+61 | M05L1DhFqcw | What is the BLEU metric? | 4:42 | NA
+62 | 1m7BerpSq8A | Data processing for Summarization | 2:04 | NA
+63 | TMshhnrEXlg | What is the ROUGE metric? | 4:09 | NA
+64 | ma1TrR7gE7I | Data processing for Causal Language Modeling | 4:34 | NA
+65 | Hm8_PgVTFuc | Using a custom loss function | 3:36 | NA
+66 | qgaM0weJHpA | Data processing for Question Answering | 2:51 | NA
+67 | BNy08iIWVJM | The Post processing step in Question Answering (PyTorch) | 3:16 | NA
+68 | VN67ZpN33Ss | The Post processing step in Question Answering (TensorFlow) | 3:09 | NA
+69 | -RPeakdlHYo | Data Collators: A Tour | 6:17 | NA
+70 | DQ-CpJn6Rc4 | What to do when you get an error? | 2:40 | Hugging Face
+71 | rSPyvPw0p9k | Using a debugger in a notebook | 3:33 | Hugging Face
+72 | 5PkZ4rbHL6c | Using a debugger in a terminal | 4:00 | Hugging Face
+73 | S2EEG3JIt2A | Asking for help on the forums | 3:07 | Hugging Face
+74 | L-WSwUWde1U | Debugging the Training Pipeline (PyTorch) | 4:16 | Hugging Face
+75 | N9kO52itd0Q | Debugging the Training Pipeline (TensorFlow) | 7:45 | Hugging Face
+76 | _PAli-V4wj0 | Writing a good issue | 3:11 | Hugging Face
+77 | 6NTHvcXAl90 | Hugging Face Course Event Day 1 | 4:43:53 | Hugging Face
+78 | tMwZlbMJggA | Hugging Face Course Event Day 2 | 1:59:35 | Hugging Face
+79 | qNUjhpn4V5s | Hugging Face Course Event Day 2 - Part 2 | 1:52:44 | Hugging Face
+80 | iNzlxWUAjd4 | LLM Course - Chapter 1 Unit 2 - Why is Language Processing Challenging | 3:31 | Hugging Face

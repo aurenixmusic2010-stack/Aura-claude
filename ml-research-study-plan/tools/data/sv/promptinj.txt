@@ -1,0 +1,6 @@
+FgxwCaL6UTA | Prompt Injection, explained | 12:17 | Simon Willison
+_bW58o8l0os | Generationship - Ep. #39, Simon Willison: I Coined Prompt Injection | 52:23 | Heavybit
+tWp77I-L2KY | A RMC: Simon Willison on Industry’s Tardy Response to the AI Prompt Injection Vulnerability | 33:35 | RedMonk
+9RKrSF9d2SE | 2026 in LLMs — Simon Willison | 19:38 | AI Engineer
+s-rOBuZWbQE | Indirect Prompt Injection | How Hackers Hijack AI | 22:57 | Seven Seas Security
+dW71pXfFurI | AI Security & Safety Explained: Prompt Injection & Defenses | 11:32 | Just-Known 

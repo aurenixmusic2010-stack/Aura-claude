@@ -1,0 +1,6 @@
+jgpVdJB2sKQ | Redis Crash Course | 27:31 | Web Dev Simplified
+OqCK95AS-YE | Redis Crash Course - the What, Why and How to use Redis as your primary database | 23:37 | TechWorld with Nana
+G1rOthIU-uo | Redis in 100 Seconds | 2:26 | Fireship
+z_NbVtbgBJw | What Is Redis Really About? Why Is It So Popular? | 9:01 | ByteByteGo
+Hbt56gFj998 | Redis Crash Course Tutorial | 39:35 | Traversy Media
+Vx2zPMPvmug | Redis Crash Course | 1:23:37 | Piyush Garg

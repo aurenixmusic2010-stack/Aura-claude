@@ -1,0 +1,12 @@
+01 | 3LPJfIKxwWc | CS50x 2024 - Lecture 0 - Scratch | 2:04:55 | NA
+02 | cwtpLIWylAw | CS50x 2024 - Lecture 1 - C | 2:27:41 | NA
+03 | 4vU4aEFmTSo | CS50x 2024 - Lecture 2 - Arrays | 2:12:04 | NA
+04 | jZzyERW7h1A | CS50x 2024 - Lecture 3 - Algorithms | 2:02:12 | NA
+05 | F9-yqoS7b8w | CS50x 2024 - Lecture 4 - Memory | 2:17:23 | NA
+06 | 0euvEdPwQnQ | CS50x 2024 - Lecture 5 - Data Structures | 2:02:49 | NA
+07 | EHi0RDZ31VA | CS50x 2024 - Lecture 6 - Python | 2:09:03 | NA
+08 | 6X58aP7yXC4 | CS50x 2024 - Artificial Intelligence | 55:57 | NA
+09 | 1RCMYG8RUSE | CS50x 2024 - Lecture 7 - SQL | 2:14:05 | NA
+10 | ciz2UaifaNM | CS50x 2024 - Lecture 8 - HTML, CSS, JavaScript | 2:29:29 | NA
+11 | -aqUek49iL8 | CS50x 2024 - Lecture 9 - Flask | 2:28:37 | NA
+12 | EKof-cJiTG8 | CS50x 2024 - Cybersecurity | 1:31:17 | NA

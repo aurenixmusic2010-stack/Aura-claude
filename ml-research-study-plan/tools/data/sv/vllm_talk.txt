@@ -1,0 +1,6 @@
+t5pyT1OxPhQ | [vLLM Office Hours #46] Intro to vLLM-Omni - April 9, 2026 | 1:16:49 | Red Hat
+icrWIlo4QKc | [vLLM Office Hours #58] - Intro to llm-d Semantic Classifier - October 1, 2026 | 48:32 | Red Hat
+2ISAr_JVGLs | [vLLM Office Hours #40] Intro to Speculators - January 15, 2026 | 56:59 | Red Hat
+McLdlg5Gc9s | What is vLLM? Efficient AI Inference for Large Language Models | 4:58 | IBM Technology
+RFyeBEy1AP8 | [vLLM Office Hours #55] - Mooncake + vLLM/llm-d Deep Dive - August 6, 2026 | 1:18:50 | Red Hat
+jmzIvQZCLZM | vLLM Office Hours #22 - Intro to vLLM V1 - March 27, 2025 | 59:07 | Neural Magic

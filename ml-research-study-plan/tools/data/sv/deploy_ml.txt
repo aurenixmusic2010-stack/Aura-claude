@@ -1,0 +1,6 @@
+h5wLuVDr0oc | Deploy ML models with FastAPI, Docker, and Heroku | Tutorial | 18:45 | AssemblyAI
+pJ_nCklQ65w | How to Deploy ML Solutions with FastAPI, Docker, & AWS | 28:48 | Shaw Talebi
+vA0C0k72-b4 | Deploy ML model in 10 minutes. Explained | 12:41 | Daniel
+jzGzw98Eikk | How to Deploy Machine Learning Models with FastAPI, Docker, and Fly.io | End-to-End Tutorial | 1:41:24 | DataTalksClub ⬛
+c_CzCsCnWoU | Kubernetes Tutorial: Deploy Machine Learning Models with Docker and FastAPI | 1:24:54 | DataTalksClub ⬛
+b5F667g1yCk | How To Deploy Machine Learning Models Using FastAPI-Deployment Of ML Models As API’s | 18:58 | Krish Naik

@@ -1,0 +1,6 @@
+2iPMgPkgaD0 | Benchmark Contamination Explained Simply | LLMs for Beginners | 3:51 | Data Science Lovers
+9LDaSDLJB0Q | AI Benchmark Contamination & Leaderboard Reliability | LLM Evaluation & Data Leakage | Uplatz | 7:49 | Uplatz
+qIiU3lyjrhM | What is LLM Benchmarking | Benchmark Saturation vs. Contamination | CampusX | 51:20 | CampusX
+mpYmwK-PNyE | AI Security Lesson 103: Benchmark Contamination Explained for Teams | 10:08 | SecureTechIn
+kDY4TodQwbg | What are Large Language Model (LLM) Benchmarks? | 6:21 | IBM Technology
+O4cWIVPPhR4 | Eval-UA-tion 1.0: Benchmark for Evaluating Ukrainian (Large) Language Models @ UNLP 2024 | 15:24 | Faculty of Applied Sciences UCU

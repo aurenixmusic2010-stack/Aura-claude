@@ -1,0 +1,10 @@
+01 | 8iGzBMboA0I | Computational Linear Algebra 1: Matrix Math, Accuracy, Memory, Speed, & Parallelization | 1:42:57 | NA
+02 | kgd40iDT8yY | Computational Linear Algebra 2: Topic Modelling with SVD & NMF | 1:40:44 | NA
+03 | C8KEtrWjjyo | Computational Linear Algebra 3: Review, New Perspective on NMF, & Randomized SVD | 1:41:14 | NA
+04 | Ys8R2nUTOAk | Computational Linear Algebra 4: Randomized SVD & Robust PCA | 1:31:16 | NA
+05 | O2x5KPJr5ag | Computational Linear Algebra 5: Robust PCA & LU Factorization | 1:40:59 | NA
+06 | YY9_EYNj5TY | Computational Linear Algebra 6: Block Matrix Mult, Broadcasting, & Sparse Storage | 1:45:58 | NA
+07 | ZUGkvIM6ehM | Computational Linear Algebra 7: Compressed Sensing for CT Scans | 1:37:03 | NA
+08 | SjX55V8zDXI | Computational Linear Algebra 8: Numba, Polynomial Features, How to Implement Linear Regression | 1:35:49 | NA
+09 | AbB-w77yxD0 | Computational Linear Algebra 9: PageRank with Eigen Decompositions | 1:39:59 | NA
+10 | 1kw8bpA9QmQ | Computational Linear Algebra 10: QR Algorithm to find Eigenvalues, Implementing QR Decomposition | 1:36:31 | NA

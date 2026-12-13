@@ -1,0 +1,11 @@
+01 | Z56Jmr9Z34Q | Lecture 1: Course Overview + The Shell (2020) | 48:17 | NA
+02 | kgII-YWo3Zw | Lecture 2: Shell Tools and Scripting (2020) | 48:56 | NA
+03 | a6Q8Na575qc | Lecture 3: Editors (Vim) (2020) | 48:27 | NA
+04 | sz_dsktIjt4 | Lecture 4: Data Wrangling (2020) | 50:04 | NA
+05 | e8BO_dYxk5c | Lecture 5: Command-line Environment (2020) | 56:07 | NA
+06 | 2sjqTHE0zok | Lecture 6: Version Control (git) (2020) | 1:25:00 | NA
+07 | l812pUnKxME | Lecture 7: Debugging and Profiling (2020) | 54:14 | NA
+08 | _Ms1Z4xfqv4 | Lecture 8: Metaprogramming (2020) | 49:53 | NA
+09 | tjwobAmnKTo | Lecture 9: Security and Cryptography (2020) | 1:01:00 | NA
+10 | JZDt-PRq0uo | Lecture 10: Potpourri (2020) | 57:55 | NA
+11 | Wz50FvGG6xU | Lecture 11: Q&A (2020) | 53:53 | NA

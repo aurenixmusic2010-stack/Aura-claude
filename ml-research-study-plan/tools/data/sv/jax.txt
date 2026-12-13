@@ -1,0 +1,6 @@
+SstuvS-tVc0 | Machine Learning with JAX - From Zero to Hero | Tutorial #1 | 1:17:57 | Aleksa Gordić - The AI Epiphany
+5eUSmJvK8WA | Machine Learning with Flax - From Zero to Hero | 1:18:16 | Aleksa Gordić - The AI Epiphany
+CQQaifxuFcs | Machine Learning with JAX - From Hero to HeroPro+ | Tutorial #2 | 1:08:59 | Aleksa Gordić - The AI Epiphany
+6_PqUPxRmjY | Coding a Neural Network from Scratch in Pure JAX | Machine Learning with JAX | Tutorial #3 | 1:25:47 | Aleksa Gordić - The AI Epiphany
+GdxE-gZ3Vks | Jax Hands-on I | 33:09 | Sajjad Pakdamansavoji
+k0Q-U9U0EQs | Fake It Till You Make It (Microsoft) | Paper Explained | 24:36 | Aleksa Gordić - The AI Epiphany

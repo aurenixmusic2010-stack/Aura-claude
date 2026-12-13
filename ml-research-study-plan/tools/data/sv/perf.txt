@@ -1,0 +1,8 @@
+WDIkqP4JbkE | code::dive conference 2014 - Scott Meyers: Cpu Caches and Why You Care | 1:16:58 | NOKIA Technology Center Wrocław
+SAk-6gVkio0 | How CPU Memory & Caches Work - Computerphile | 34:54 | Computerphile
+7yrK_9PderQ | Cache Hierarchy: How Modern CPU Caches Are Organized (L1, L2 and L3) | 6:53 | BitLemon
+bc2kjxFj2Ho | How CPU caches work - SIMPLY Explained | 7:03 | ML Guy
+VhKq0nzPTh0 | Cache Me Maybe: The Performance Secret Every C++ Developer Needs - Michelle D'Souza - CppCon 2025 | 45:42 | CppCon
+g_X5g3xw43Q | Cache-Friendly C++ - Jonathan Müller - CppCon 2025 | 1:01:40 | CppCon
+BP6NxVxDQIs | CppCon 2016: Timur Doumler “Want fast C++? Know your hardware!" | 59:44 | CppCon
+-HNpim5x-IE | What Every Programmer Should Know about How CPUs Work • Matt Godbolt • GOTO 2024 | 43:28 | GOTO Conferences and Matt Godbolt

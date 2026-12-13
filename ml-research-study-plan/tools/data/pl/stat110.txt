@@ -1,0 +1,35 @@
+01 | KbB0FjPg0mw | Lecture 1: Probability and Counting | Statistics 110 | 46:29 | NA
+02 | FJd_1H3rZGg | Lecture 2: Story Proofs, Axioms of Probability | Statistics 110 | 45:40 | NA
+03 | LZ5Wergp_PA | Lecture 3: Birthday Problem, Properties of Probability | Statistics 110 | 48:55 | NA
+04 | P7NE4WF8j-Q | Lecture 4: Conditional Probability | Statistics 110 | 49:45 | NA
+05 | JzDvVgNDxo8 | Lecture 5: Conditioning Continued, Law of Total Probability | Statistics 110 | 50:02 | NA
+06 | fDcjhAKuhqQ | Lecture 6: Monty Hall, Simpson's Paradox | Statistics 110 | 49:01 | NA
+07 | PNrqCdslGi4 | Lecture 7: Gambler's Ruin and Random Variables | Statistics 110 | 51:46 | NA
+08 | k2BB0p8byGA | Lecture 8: Random Variables and Their Distributions | Statistics 110 | 50:24 | NA
+09 | LX2q356N2rU | Lecture 9: Expectation, Indicator Random Variables, Linearity | Statistics 110 | 50:23 | NA
+10 | P1fSFvhPf7Q | Lecture 10: Expectation Continued | Statistics 110 | 50:10 | NA
+11 | TD1N4hxqMzY | Lecture 11: The Poisson distribution | Statistics 110 | 42:46 | NA
+12 | Tci---bVs60 | Lecture 12: Discrete vs. Continuous, the Uniform | Statistics 110 | 49:56 | NA
+13 | 72QjzHnYvL0 | Lecture 13: Normal distribution | Statistics 110 | 51:10 | NA
+14 | 9vp1Ll2NpRw | Lecture 14: Location, Scale, and LOTUS | Statistics 110 | 48:55 | NA
+15 | yFRZf81sB5k | Lecture 15: Midterm Review | Statistics 110 | 38:12 | NA
+16 | bM6nFDjvEns | Lecture 16: Exponential Distribution | Statistics 110 | 18:19 | NA
+17 | N8O6zd6vTZ8 | Lecture 17: Moment Generating Functions | Statistics 110 | 50:45 | NA
+18 | tVDdx6xUOcs | Lecture 18: MGFs Continued | Statistics 110 | 49:41 | NA
+19 | J70dP_AECzQ | Lecture 19: Joint, Conditional, and Marginal Distributions | Statistics 110 | 50:09 | NA
+20 | xiVWNkQUqKk | Lecture 20: Multinomial and Cauchy | Statistics 110 | 49:00 | NA
+21 | IujCYxtpszU | Lecture 21: Covariance and Correlation | Statistics 110 | 49:26 | NA
+22 | yXwPUAIvFyg | Lecture 22: Transformations and Convolutions | Statistics 110 | 47:46 | NA
+23 | UZjlBQbV1KU | Lecture 23: Beta distribution | Statistics 110 | 49:48 | NA
+24 | Qjeswpm0cWY | Lecture 24: Gamma distribution and Poisson process | Statistics 110 | 48:49 | NA
+25 | 2LR5JYbhyjg | Lecture 25: Order Statistics and Conditional Expectation | Statistics 110 | 48:15 | NA
+26 | PgawcWisb0I | Lecture 26: Conditional Expectation Continued | Statistics 110 | 49:53 | NA
+27 | gjBvCiRt8QA | Lecture 27: Conditional Expectation given an R.V. | Statistics 110 | 50:34 | NA
+28 | UtXK_EQ3Pow | Lecture 28: Inequalities | Statistics 110 | 47:29 | NA
+29 | OprNqnHsVIA | Lecture 29: Law of Large Numbers and Central Limit Theorem | Statistics 110 | 49:48 | NA
+30 | MF-XSJOsGqw | Lecture 30: Chi-Square, Student-t, Multivariate Normal | Statistics 110 | 47:28 | NA
+31 | 8AJPs3gvNlY | Lecture 31: Markov Chains | Statistics 110 | 46:38 | NA
+32 | aBGOyZv2pZE | Lecture 32: Markov Chains Continued | Statistics 110 | 48:24 | NA
+33 | Q-pCzTpwPBU | Lecture 33: Markov Chains Continued Further | Statistics 110 | 47:01 | NA
+34 | ChS3K2O-h7o | Lecture 34: A Look Ahead | Statistics 110 | 36:59 | NA
+35 | dzFf3r1yph8 | Joseph Blitzstein: "The Soul of Statistics" | Harvard Thinks Big 4 | 14:47 | NA

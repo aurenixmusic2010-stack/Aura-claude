@@ -1,0 +1,24 @@
+01 | 6FkRvTtUc-o | Lec 01. Introduction to Deep Learning | 1:00:51 | NA
+02 | vidCX_dMCu0 | Lec 02. How to Train a Neural Net | 1:19:34 | NA
+03 | ySaoWrv3T_Q | Lec 03. Approximation Theory | 1:22:42 | NA
+04 | bxVkZ4M-hIE | Lec 04. Architectures: Grids | 1:23:57 | NA
+05 | 0niIwb37nF0 | Lec 05. Architectures: Graphs | 1:21:14 | NA
+06 | EiO8BBa-xdc | Lec 06. Generalization Theory | 1:20:31 | NA
+07 | VcGPE4s_oNw | Lec 07. Scaling Rules for Optimization | 1:20:56 | NA
+08 | Q1HOKrNeh2M | Lec 08. Architectures: Transformers | 1:14:35 | NA
+09 | DC2Hw9DiLCg | Lec 09. Hacker's Guide to Deep Learning | 1:15:51 | NA
+10 | IiHknRHA-Gk | Lec 10. Architectures: Memory | 1:13:28 | NA
+11 | QxOzQRtd440 | Lec 11. Representation Learning: Reconstruction-Based | 1:21:04 | NA
+12 | yUh1fEGGdl4 | Lec 12. Representation Learning: Similarity-Based | 1:16:20 | NA
+13 | -eC0-5mXHQg | Lec 13. Representation Learning: Theory | 1:15:21 | NA
+14 | hJlrAHqGOS8 | Lec 14. Generative Models: Basics | 1:21:18 | NA
+15 | 8zzfcYIELdo | Lec 15. Generative Models: Representation Learning Meets Generative Modeling | 1:20:40 | NA
+16 | zaMcHuJwe1w | Lec 16. Generative Models: Conditional Models | 1:21:32 | NA
+17 | tjD9LIzIIek | Lec 17. Generalization: Out-of-Distribution (OOD) | 1:04:41 | NA
+18 | tNfuZ9Imt3M | Lec 18. Transfer Learning: Models | 1:25:42 | NA
+19 | RUdQMHV-7KM | Lec 19. Transfer Learning: Data | 1:15:44 | NA
+20 | 7hbf4klU3ks | Lec 20. Scaling Laws | 38:23 | NA
+21 | 9GWd3SAWLbA | Lec 21. Language Models | 1:17:23 | NA
+22 | zBvsoxC6tAo | Lec 23. Metrized Deep Learning | 1:07:50 | NA
+23 | mbgFTqKxR7A | Lec 24. Inference Methods for Deep Learning | 1:23:13 | NA
+24 | o5gPABcGZwc | PyTorch Tutorial | 29:00 | NA

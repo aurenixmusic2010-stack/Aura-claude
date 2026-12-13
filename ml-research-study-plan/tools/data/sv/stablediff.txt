@@ -1,0 +1,6 @@
+1CIpzeNxIhU | How AI Image Generators Work (Stable Diffusion / Dall-E) - Computerphile | 17:50 | Computerphile
+J87hffSMB60 | How does Stable Diffusion work? – Latent Diffusion Models EXPLAINED | 13:16 | AI Coffee Break with Letitia
+iv-5mZ_9CPY | But how do AI images and videos actually work? | Guest video by Welch Labs | 37:20 | 3Blue1Brown and Welch Labs
+QdRP9pO89MY | Stable Diffusion explained (in less than 10 minutes) | 9:56 | Render Realm
+1BkzNb3ejK4 | Stable Diffusion from Scratch in PyTorch | Unconditional Latent Diffusion Models | 42:29 | ExplainingAI
+-lz30by8-sU | Stable Diffusion in Code (AI Image Generation) - Computerphile | 16:56 | Computerphile

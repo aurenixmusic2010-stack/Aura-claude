@@ -1,0 +1,90 @@
+01 | II4giR4vOOo | MIT Introduction to Deep Learning | 6.S191 | 56:16 | NA
+02 | d02VkQ9MP44 | MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention | 57:34 | NA
+03 | pqIcoskUuWs | MIT 6.S191: Convolutional Neural Networks | 56:46 | NA
+04 | R8V8CbuxryI | MIT 6.S191: Deep Generative Modeling | 49:36 | NA
+05 | 1ij3dweHu-0 | MIT 6.S191: Reinforcement Learning | 59:19 | NA
+06 | ev7cLSd-ySE | MIT 6.S191: Language Models and New Frontiers | 56:17 | NA
+07 | XKOpA7iaJvg | MIT 6.S191: The Three Laws of AI | 51:49 | NA
+08 | rZACoZD8AG8 | MIT 6.S191: AI for Science | 59:10 | NA
+09 | UZZD9d9YqnQ | MIT 6.S191: Secrets of Massively Parallel Training | 52:40 | NA
+10 | alfdI7S6wCY | MIT Introduction to Deep Learning (2025) | 6.S191 | 1:09:26 | NA
+11 | GvezxUdLrEk | MIT 6.S191 (2025): Recurrent Neural Networks, Transformers, and Attention | 1:01:34 | NA
+12 | oGpzWAlP5p0 | MIT 6.S191 (2025): Convolutional Neural Networks | 1:01:04 | NA
+13 | SdTZAMDKrNY | MIT 6.S191 (2025): Deep Generative Modeling | 48:57 | NA
+14 | to-lHJfK4pw | MIT 6.S191 (2025): Reinforcement Learning | 1:02:00 | NA
+15 | HLKo4fJx_7k | MIT 6.S191 (2025): Language Models and New Frontiers | 47:36 | NA
+16 | ZNodOsz94cc | MIT 6.S191 (2025): Large Language Models (Google) | 55:52 | NA
+17 | _HfdncCbMOE | MIT 6.S191 (2025): Large Language Models (Liquid AI) | 1:08:18 | NA
+18 | CyCUZAf8xSU | MIT 6.S191 (2025): A Hipocratic Oath, for *your* AI (Comet ML) | 51:26 | NA
+19 | SSzSOeGP87I | MIT 6.S191 (2025): AI for Biology (Microsoft) | 57:13 | NA
+20 | ErnWZxJovaM | MIT Introduction to Deep Learning (2024) | 6.S191 | 1:09:58 | NA
+21 | dqoEU9Ac3ek | MIT 6.S191 (2024): Recurrent Neural Networks, Transformers, and Attention | 1:01:31 | NA
+22 | 2xqkSUhmmXU | MIT 6.S191 (2024): Convolutional Neural Networks | 1:07:58 | NA
+23 | Dmm4UG-6jxA | MIT 6.S191 (2024): Deep Generative Modeling | 56:19 | NA
+24 | 8JVRbHAVCws | MIT 6.S191 (2024): Reinforcement Learning | 1:00:19 | NA
+25 | N1fbskTpwZ0 | MIT 6.S191 (2024): Language Models and New Frontiers | 56:15 | NA
+26 | P7Hkh2zOGQ0 | MIT 6.S191 (2024): Google - Generative AI for Media | 1:08:19 | NA
+27 | ZAGiinWiFsE | MIT 6.S191 (2024): Building AI Models in the Wild | 54:57 | NA
+28 | QDX-1M5Nj7s | MIT Introduction to Deep Learning (2023) | 6.S191 | 58:12 | NA
+29 | ySEx_Bqxvvo | MIT 6.S191 (2023): Recurrent Neural Networks, Transformers, and Attention | 1:02:50 | NA
+30 | NmLK_WQBxB4 | MIT 6.S191 (2023): Convolutional Neural Networks | 55:15 | NA
+31 | 3G5hWM6jqPk | MIT 6.S191 (2023): Deep Generative Modeling | 59:52 | NA
+32 | kIiO4VSrivU | MIT 6.S191 (2023): Robust and Trustworthy Deep Learning | 53:50 | NA
+33 | AhyznRSDjw8 | MIT 6.S191 (2023): Reinforcement Learning | 57:33 | NA
+34 | FHeCmnNe0P8 | MIT 6.S191 (2023): Deep Learning New Frontiers | 1:08:47 | NA
+35 | SA-v6Op2kL4 | MIT 6.S191 (2023): Text-to-Image Generation | 44:36 | NA
+36 | p1NpGC8K-vs | MIT 6.S191 (2023): The Modern Era of Statistics | 53:10 | NA
+37 | WHvWSYKGMDQ | MIT 6.S191 (2023): The Future of Robot Learning | 1:02:42 | NA
+38 | 7sB052Pz0sQ | MIT Introduction to Deep Learning (2022) | 6.S191 | 49:01 | NA
+39 | QvkQ1B3FBqA | MIT 6.S191 (2022): Recurrent Neural Networks and Transformers | 58:18 | NA
+40 | uapdILWYTzE | MIT 6.S191 (2022): Convolutional Neural Networks | 49:23 | NA
+41 | QcLlc9lj2hk | MIT 6.S191 (2022): Deep Generative Modeling | 54:46 | NA
+42 | -WbN61qtTGQ | MIT 6.S191 (2022): Reinforcement Learning | 54:53 | NA
+43 | wySXLRTxAGQ | MIT 6.S191 (2022): Deep Learning New Frontiers | 53:29 | NA
+44 | NHZMfSMAHlo | MIT 6.S191: LiDAR for Autonomous Driving | 49:04 | NA
+45 | sR6_bZ6VkAg | MIT 6.S191: Automatic Speech Recognition | 41:44 | NA
+46 | QZxcTZj0L-M | MIT 6.S191: AI for Science | 44:43 | NA
+47 | veYq6EWZyVc | MIT 6.S191: Uncertainty in Deep Learning | 50:08 | NA
+48 | 5tvmMX8r_OM | MIT 6.S191 (2021): Introduction to Deep Learning | 56:36 | NA
+49 | qjrad0V0uJE | MIT 6.S191 (2021): Recurrent Neural Networks | 1:00:31 | NA
+50 | AjtX1N_VT9E | MIT 6.S191 (2021): Convolutional Neural Networks | 55:57 | NA
+51 | BUNl0To1IVw | MIT 6.S191 (2021): Deep Generative Modeling | 1:01:54 | NA
+52 | 93M1l_nrhpQ | MIT 6.S191 (2021): Reinforcement Learning | 57:08 | NA
+53 | -boCMDouF2g | MIT 6.S191 (2021): Deep Learning New Frontiers | 50:46 | NA
+54 | toTcf7tZK8c | MIT 6.S191: Evidential Deep Learning and Uncertainty | 48:52 | NA
+55 | wmyVODy_WD8 | MIT 6.S191: AI Bias and Fairness | 43:22 | NA
+56 | WkUYsVC3hKI | MIT 6.S191: Deep CPCFG for Information Extraction | 40:58 | NA
+57 | eS-OHAHOqU0 | MIT 6.S191: Taming Dataset Bias via Domain Adaptation | 42:51 | NA
+58 | lkkFcg9k9ho | MIT 6.S191: Towards AI for 3D Content Creation | 47:59 | NA
+59 | cvXVK8oqU4Q | MIT 6.S191: AI in Healthcare | 33:31 | NA
+60 | njKP3FqW3Sk | MIT 6.S191 (2020): Introduction to Deep Learning | 52:52 | NA
+61 | SEnXr6v2ifU | MIT 6.S191 (2020): Recurrent Neural Networks | 45:28 | NA
+62 | iaSUYvmCekI | MIT 6.S191 (2020): Convolutional Neural Networks | 37:20 | NA
+63 | rZufA635dq4 | MIT 6.S191 (2020): Deep Generative Modeling | 40:40 | NA
+64 | nZfaHIxDD5w | MIT 6.S191 (2020): Reinforcement Learning | 44:11 | NA
+65 | tfM_DdbGTLs | MIT 6.S191 (2020): Deep Learning New Frontiers | 38:10 | NA
+66 | 4PuuziOgSU4 | MIT 6.S191 (2020): Neurosymbolic AI | 41:10 | NA
+67 | 8Kn4Gi8iSYQ | MIT 6.S191 (2020): Generalizable Autonomy for Robot Manipulation | 47:00 | NA
+68 | BCZ56MU-KhQ | MIT 6.S191 (2020): Neural Rendering | 36:44 | NA
+69 | Z5Pw5eWItiw | MIT 6.S191 (2020): Machine Learning for Scent | 38:52 | NA
+70 | l82PxsKHxYc | Barack Obama: Intro to Deep Learning | MIT 6.S191 | 1:50 | NA
+71 | 5v1JnYv_yWs | MIT 6.S191 (2019): Introduction to Deep Learning | 45:28 | NA
+72 | _h66BW-xNgk | MIT 6.S191 (2019): Recurrent Neural Networks | 36:31 | NA
+73 | H-HVZJ7kGI0 | MIT 6.S191 (2019): Convolutional Neural Networks | 41:17 | NA
+74 | yFBFl1cLYx8 | MIT 6.S191 (2019): Deep Generative Modeling | 43:44 | NA
+75 | i6Mi2_QM3rA | MIT 6.S191 (2019): Deep Reinforcement Learning | 44:53 | NA
+76 | INja7C5_vqk | MIT 6.S191 (2019): Deep Learning Limitations and New Frontiers | 36:21 | NA
+77 | ulLx2iPTIcs | MIT 6.S191 (2019): Visualization for Machine Learning (Google Brain) | 37:40 | NA
+78 | 4lY-oAY0aQU | MIT 6.S191 (2019): Biologically Inspired Neural Networks (IBM) | 31:30 | NA
+79 | _MzaThb_jno | MIT 6.S191 (2019): Image Domain Transfer (NVIDIA) | 46:33 | NA
+80 | JN6H4rQvwgY | MIT 6.S191 (2018): Introduction to Deep Learning | 42:40 | NA
+81 | CznICCPa63Q | MIT 6.S191 (2018): Sequence Modeling with Neural Networks | 27:13 | NA
+82 | NVH8EYPHi30 | MIT 6.S191 (2018): Convolutional Neural Networks | 35:10 | NA
+83 | JVb54xhEw6Y | MIT 6.S191 (2018): Deep Generative Modeling | 44:07 | NA
+84 | s5qqjyGiBdc | MIT 6.S191 (2018): Deep Reinforcement Learning | 32:49 | NA
+85 | l_yWLAQg7LU | MIT 6.S191 (2018): Deep Learning Limitations and New Frontiers | 31:37 | NA
+86 | QYwESy6isuc | MIT 6.S191 (2018): Issues in Image Classification | 17:19 | NA
+87 | FkHWKq86tSw | MIT 6.S191 (2018): Faster ML Development with TensorFlow | 19:20 | NA
+88 | Z7YMDwzUTds | MIT 6.S191 (2018): Deep Learning - A Personal Perspective | 32:56 | NA
+89 | mNqVGB2HkXg | MIT 6.S191 (2018): Beyond Deep Learning: Learning+Reasoning | 32:21 | NA
+90 | aFEnWHxUd7s | MIT 6.S191 (2018): Computer Vision Meets Social Networks | 33:58 | NA

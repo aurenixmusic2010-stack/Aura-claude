@@ -1,0 +1,6 @@
+4i76hmmnJEo | How LLMs use multiple GPUs | 12:02 | Simon Oz
+ITZuqvYY1Qk | Tensor Parallelism: Slicing the Weight Matrix, Not the Data | Training LLMs at Scale #3 | 14:46 | Papers by Hand
+LBDOHforHQU | AI Parallelism Explained: Data vs Pipeline vs Tensor vs Expert (3D Visualizer) | 1:39 | Parzival of Algorithmic Progress
+gBa-wdLlo4s | 52. Pipeline Parallelism: Split an LLM by Layers | 3:41 | Hitesh C.
+1t7kIy3ls7I | Distributed Training Explained: DDP, Tensor Parallelism, Pipeline Parallelism & FSDP #genai #AI #LLM | 6:24 | AI Learning Hub
+VRUCD4cwPqk | 51. Tensor Parallelism: Split One LLM Across GPUs | 3:54 | Hitesh C.

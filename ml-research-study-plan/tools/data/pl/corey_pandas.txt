@@ -1,0 +1,11 @@
+01 | ZyhVh-qRZPA | Python Pandas Tutorial (Part 1): Getting Started with Data Analysis - Installation and Loading Data | 23:01 | NA
+02 | zmdjNSmRXF4 | Python Pandas Tutorial (Part 2): DataFrame and Series Basics - Selecting Rows and Columns | 33:35 | NA
+03 | W9XjRYFkkyw | Python Pandas Tutorial (Part 3): Indexes - How to Set, Reset, and Use Indexes | 17:27 | NA
+04 | Lw2rlcxScZY | Python Pandas Tutorial (Part 4): Filtering - Using Conditionals to Filter Rows and Columns | 23:04 | NA
+05 | DCDe29sIKcE | Python Pandas Tutorial (Part 5): Updating Rows and Columns - Modifying Data Within DataFrames | 40:03 | NA
+06 | HQ6XO9eT-fc | Python Pandas Tutorial (Part 6): Add/Remove Rows and Columns From DataFrames | 16:55 | NA
+07 | T11QYVfZoD0 | Python Pandas Tutorial (Part 7): Sorting Data | 15:40 | NA
+08 | txMdrV1Ut64 | Python Pandas Tutorial (Part 8): Grouping and Aggregating - Analyzing and Exploring Your Data | 49:06 | NA
+09 | KdmPHEnPJPs | Python Pandas Tutorial (Part 9): Cleaning Data - Casting Datatypes and Handling Missing Values | 31:54 | NA
+10 | UFuo7EHI8zc | Python Pandas Tutorial (Part 10): Working with Dates and Time Series Data | 35:41 | NA
+11 | N6hyN6BW6ao | Python Pandas Tutorial (Part 11): Reading/Writing Data to Different Sources - Excel, JSON, SQL, Etc | 32:45 | NA

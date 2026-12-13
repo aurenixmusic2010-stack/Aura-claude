@@ -1,0 +1,6 @@
+hvGa5Mba4c8 | Direct Preference Optimization (DPO) explained: Bradley-Terry model, log probabilities, math | 48:46 | Umar Jamil
+qGyFrqc34yc | Reinforcement Learning from Human Feedback explained with math derivations and the PyTorch code. | 2:15:13 | Umar Jamil
+hXWU1q09cgo | DPO - Direct Preference Optimization | How DPO saves computation explained | 3:58 | Paper in a Pod
+xT4jxQUl0X8 | DeepSeek's GRPO (Group Relative Policy Optimization) | Reinforcement Learning for LLMs | 23:16 | Julia Turc
+Mn_9W1nCFLo | LLaMA explained: KV-Cache, Rotary Positional Embedding, RMS Norm, Grouped Query Attention, SwiGLU | 1:10:55 | Umar Jamil
+UiX8K-xBUpE | Mistral / Mixtral Explained: Sliding Window Attention, Sparse Mixture of Experts, Rolling Buffer | 1:26:21 | Umar Jamil

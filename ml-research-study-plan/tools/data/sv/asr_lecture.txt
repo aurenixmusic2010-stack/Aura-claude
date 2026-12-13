@@ -1,0 +1,6 @@
+veCkQ_bPR3k | 02: Task of Automatic Speech Recognition (ASR) System | 3:56 | Mahaveer Jain
+dJQOL4sl_nw | Coding a Speech-to-Text Model from Scratch in PyTorch (Transformer + RVQ + CTC) | 6:58 | Mayank Pratap Singh
+725Og6eyWCc | Automatic Speech Recognition (ASR) From Scratch w/ DeepSpeech2 | 1:41:02 | Priyam Mazumdar
+q67z7PTGRi8 | Automatic Speech Recognition - An Overview | 1:24:41 | Microsoft Research
+AmIJCfp9d7Y | Automatic Speech Recognition & Big Data | 27:46 | Tjeerd Andringa
+qvTDRUDDK30 | Connectionist Temporal Classification (CTC) From Scratch | 1:25:26 | Priyam Mazumdar

@@ -1,0 +1,8 @@
+9fGaTU1-f-0 | Numerical Differentiation with Finite Difference Derivatives | 36:57 | Steve Brunton
+dKyqCPjhv0I | Numerical Differentiation: Second Derivatives and Differentiating Data | 42:16 | Steve Brunton
+W-wxKgjBDnc | Why we can't take "dt" to 0 in a computer: Sources of error in numerical differentiation | 19:00 | Steve Brunton
+_mLqvBpb94k | ME564 Lecture 14: Numerical differentiation using finite difference | 49:30 | Steve Brunton
+HOWJp8NV5xU | Runge-Kutta Integrator Overview:  All Purpose Numerical Integration of Differential Equations | 30:22 | Steve Brunton
+mpkfYmnCZJw | ME564 Lecture 15: Numerical differentiation and numerical integration | 48:37 | Steve Brunton
+QBeNXHrAYns | Numerical Simulation of Ordinary Differential Equations: Integrating ODEs | 23:49 | Steve Brunton
+kkiVU--r9pI | Finite Differences Method for Differentiation | Numerical Computing with Python | 30:29 | mechtutor com

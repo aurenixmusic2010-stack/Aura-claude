@@ -1,0 +1,20 @@
+01 | W0acduQHHjY | EfficientML.ai Lecture 19 - Distributed-Training (Part II) (MIT 6.5940 Fall 2026) | 1:00:21 | MIT HAN Lab
+02 | pU6l6sDQ_SA | EfficientML.ai Lecture 19 - Distributed-Training (Part I) (MIT 6.5940 Fall 2026) | 52:40 | MIT HAN Lab
+03 | 211AhMi_Yds | EfficientML.ai Lecture 18 - Diffusion Model (Part II) (MIT 6.5940 Fall 2026) | 1:06:03 | MIT HAN Lab
+04 | Vpztdp3O0cg | EfficientML.ai Lecture 17 - Diffusion Model (Part I) (MIT 6.5940 Fall 2026) | 1:06:10 | MIT HAN Lab
+05 | 6nVaH8cZDqU | EfficientML.ai Lecture 16 - Vision Transformer (MIT 6.5940 Fall 2026) | 1:18:13 | MIT HAN Lab
+06 | q0WQyW1inqk | EfficientML.ai Lecture 15 - Long-Context LLM (MIT 6.5940 Fall 2026) | 1:08:41 | MIT HAN Lab
+07 | hd2vvVN4EO8 | EfficientML.ai Lecture 14 - LLM Post-Training (MIT 6.5940 Fall 2026) | 1:16:08 | MIT HAN Lab
+08 | 8TbTEyeQd8I | EfficientML.ai Lecture 13 - LLM Deployment Techniques (MIT 6.5940 Fall 2026) | 1:09:20 | MIT HAN Lab
+09 | vQ6YFJ2FlM4 | EfficientML.ai Lecture 12 - Transformer and LLM (MIT 6.5940 Fall 2026) | 1:16:34 | MIT HAN Lab
+10 | EHsWS2OYk0g | EfficientML.ai Lecture 11 - TinyEngine and Parallel Processing (MIT 6.5940 Fall 2026) | 1:15:33 | MIT HAN Lab
+11 | vyd1bFxPjL8 | EfficientML.ai Lecture 10 - MCUNet and TinyML (MIT 6.5940 Fall 2026) | 1:02:36 | MIT HAN Lab
+12 | JIPaWplqj_A | EfficientML.ai Lecture 9 - Knowledge-Distillation (MIT 6.5940 Fall 2026) | 58:30 | MIT HAN Lab
+13 | IlPSXPrchrM | EfficientML.ai Lecture 8 - Neural Architecture Search (Part II) (MIT 6.5940 Fall 2026) | 1:09:16 | MIT HAN Lab
+14 | lPKZZyQxQXY | EfficientML.ai Lecture 7 - Neural Architecture Search (Part I) (MIT 6.5940 Fall 2026) | 1:00:45 | MIT HAN Lab
+15 | _sHTMuOQY5A | EfficientML.ai Lecture 6 - Quantization (Part II) (MIT 6.5940 Fall 2026) | 1:01:48 | MIT HAN Lab
+16 | Qg_3N8pdK9s | EfficientML.ai Lecture 5 - Quantization (Part I) (MIT 6.5940 Fall 2026) | 1:07:41 | MIT HAN Lab
+17 | y-WU7PVj0cg | EfficientML.ai Lecture 4 - Pruning and Sparsity (Part II) (MIT 6.5940 Fall 2026) | 1:14:06 | MIT HAN Lab
+18 | 47nNIPj3B98 | EfficientML.ai Lecture 3 - Pruning and Sparsity (Part I) (MIT 6.5940 Fall 2026) | 41:58 | MIT HAN Lab
+19 | CzGTQseaM38 | EfficientML.ai Lecture 2 - Basics of Neural Networks (MIT 6.5940 Fall 2026) | 57:51 | MIT HAN Lab
+20 | tY75czj43_4 | EfficientML.ai Lecture 1 - Introduction (MIT 6.5940 Fall 2026) | 1:03:16 | MIT HAN Lab

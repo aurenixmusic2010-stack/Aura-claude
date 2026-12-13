@@ -1,0 +1,6 @@
+luCBXCErkCs | MedAI #41: Efficiently Modeling Long Sequences with Structured State Spaces | Albert Gu | 1:06:35 | Stanford MedAI
+ksRp_DIHWj4 | On the Tradeoffs of State Space Models | 49:05 | Simons Institute for the Theory of Computing
+iUfUFKQLGBQ | State Space Models w/ Albert Gu & Karan Goel (Cartesia AI) | 1:03:40 | Aleksa Gordić - The AI Epiphany
+OpJMn8T7Z34 | Structured State Space Models for Deep Sequence Modeling (Albert Gu, CMU) | 1:04:28 | Yingzhen Li
+WC9tqkCpq4s | Talk: Structured State Space Models for Deep Sequence Modeling (Albert Gu) | 1:34:13 | LxMLS Lisbon Machine Learning School
+HbZD0XoN5fc | What are State Space Models? Redefining AI & Machine Learning with Data | 11:40 | IBM Technology

@@ -1,0 +1,6 @@
+Qwfsj-oM_CE | Gemma 3 architecture and design | 9:36 | Google for Developers
+FagNt06rSBk | Deepdive into Gemma 3 | 26:48 | Google for Developers
+QHLUB7ve9pg | Gemma 3 by Google beats all | All you need to know in one video | 6:13 | Paper in a Pod
+30Pme6UdUe0 | What is multimodality? A deep dive on multimodality in Gemma 3 | 6:19 | Google for Developers
+8RXlFpPL9JU | NEW Google Gemini and Gemma 3 FEATURES You Must See! | 22:19 | Kanał od AI
+r1w1JMsnqNo | Google DeepMind MedGemma 1.5: Gemma 3 backbone,  MedSigLIP image encoder, Multi-Modal. Open Sourced. | 19:34 | Byte Goose AI.

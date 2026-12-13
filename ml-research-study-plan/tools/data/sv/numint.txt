@@ -1,0 +1,8 @@
+Xw6W3Ph3Wzc | Numerical Integration: Discrete Riemann Integrals and Trapezoid Rule | 29:43 | Steve Brunton
+HOWJp8NV5xU | Runge-Kutta Integrator Overview:  All Purpose Numerical Integration of Differential Equations | 30:22 | Steve Brunton
+MstPeOTCVzQ | Deriving Forward Euler and Backward/Implicit Euler Integration Schemes for Differential Equations | 23:28 | Steve Brunton
+RdXCGnTT6UY | Stability of Forward Euler and Backward Euler Integration Schemes for Differential Equations | 33:26 | Steve Brunton
+9fGaTU1-f-0 | Numerical Differentiation with Finite Difference Derivatives | 36:57 | Steve Brunton
+dKyqCPjhv0I | Numerical Differentiation: Second Derivatives and Differentiating Data | 42:16 | Steve Brunton
+h2i550iaEv0 | Error Analysis of Euler Integration Scheme for Differential Equations Using Taylor Series | 12:06 | Steve Brunton
+mpkfYmnCZJw | ME564 Lecture 15: Numerical differentiation and numerical integration | 48:37 | Steve Brunton

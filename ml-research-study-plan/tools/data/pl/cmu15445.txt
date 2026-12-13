@@ -1,0 +1,26 @@
+01 | otE2WvX3XdQ | #00 - Course Overview & Logistics (CMU Intro to Database Systems) | 21:20 | NA
+02 | APqWIjtzNGE | #01 - Relational Model & Algebra (CMU Intro to Database Systems) | 1:23:38 | NA
+03 | MzigBKf84aY | #02 - Modern SQL (CMU Intro to Database Systems) | 1:18:45 | NA
+04 | dSxV5Sob5V8 | #03 - Database Storage: Files & Pages ✸ Neon Database Talk (CMU Intro to Database Systems) | 1:22:28 | NA
+05 | IHtVWGhG0Xg | #04 - Database Storage: Log-Structured Merge Trees & Tuples (CMU Intro to Database Systems) | 1:22:41 | NA
+06 | nhlpwmOBEiE | #05 - Row vs. Column Storage + Compression ✸ StarTree Database Talk (CMU Intro to Database Systems) | 1:28:00 | NA
+07 | aoewwZwVmv4 | #06 - Memory & Disk I/O Management (CMU Intro to Database Systems) | 1:23:57 | NA
+08 | VkP_yLM5KBU | #07 - Hash Tables ✸ RelationalAI Database Talk (CMU Intro to Database Systems) | 1:23:44 | NA
+09 | scUtG_6M_lU | #08 - Tree Indexes: B+Trees (CMU Intro to Database Systems) | 1:22:15 | NA
+10 | foMMYyycRgk | #09 - Vector Indexes, Inverted Indexes, Filters, Tries ✸ TiDB Talk (CMU Intro to Database Systems) | 1:21:11 | NA
+11 | lgUNTj0Q54M | #10 - Index Concurrency Control (CMU Intro to Database Systems) | 1:16:42 | NA
+12 | mM3sFwSuGNY | #11 - Sorting & Aggregation Algorithms ✸ dbt Database Talk (CMU Intro to Database Systems) | 1:17:57 | NA
+13 | MFazkaZKs1s | #12 - Join Algorithms: Hash, Sort-Merge, Nested Loop Joins (CMU Intro to Database Systems) | 1:14:23 | NA
+14 | HNtlew7mCc4 | #13 - Query Execution Part 1 (CMU Intro to Database Systems) | 1:23:19 | NA
+15 | Vy2t_wZx4Is | #14 - Query Execution Part 2 ✸ ClickHouse Database Talk (CMU Intro to Database Systems) | 1:02:50 | NA
+16 | X8EHO8VLeG0 | #15 - Query Planning & Optimization (CMU Intro to Database Systems) | 1:21:18 | NA
+17 | 4y656idl8ZU | #16 - Concurrency Control Theory ✸ Firebolt Database Talk (CMU Intro to Database Systems) | 1:27:09 | NA
+18 | bXpkEt5P_Js | #17 - Two-Phase Locking Concurrency Control (CMU Intro to Database Systems) | 1:05:22 | NA
+19 | -TA0QIwFUnU | #18 - Optimistic Concurrency Control ✸ Weaviate Database Talk (CMU Intro to Database Systems) | 1:20:53 | NA
+20 | niLwbfE3V9Q | #19 - Multi-Version Concurrency Control (CMU Intro to Database Systems) | 1:27:07 | NA
+21 | mbelzgz-97s | #20 - Database Logging ✸ Confluent Database Talk (CMU Intro to Database Systems) | 1:19:21 | NA
+22 | yVpzHdAP0TY | #21 - Database Recovery with ARIES (CMU Intro to Database Systems) | 1:12:55 | NA
+23 | o7bjRUcDMx0 | #22 - Distributed Database Architectures ✸ DataStax Database Talk (CMU Intro to Database Systems) | 1:23:02 | NA
+24 | 3wNmpE6DsSs | #23 - Distributed Transactional Databases (CMU Intro to Database Systems) | 1:24:54 | NA
+25 | L6E75IyBgpk | #24 - Distributed Analytical Databases (CMU Intro to Database Systems) | 1:22:55 | NA
+26 | fr5lIchF6pw | #25 - BigQuery + Snowflake + Redshift + Databricks + DuckDB (CMU Intro to Database Systems) | 1:25:57 | NA

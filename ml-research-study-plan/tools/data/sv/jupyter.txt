@@ -1,0 +1,8 @@
+HW29067qVWk | Jupyter Notebook Tutorial: Introduction, Setup, and Walkthrough | 30:21 | Corey Schafer
+6iF8Xb7Z3wQ | Python Tutorial for Beginners 7: Loops and Iterations - For/While Loops | 10:14 | Corey Schafer
+ZDa-Z5JzLYM | Python OOP Tutorial 1: Classes and Instances | 15:24 | Corey Schafer
+bD05uGo_sVI | Python Tutorial: Generators - How to use them and the benefits you receive | 11:14 | Corey Schafer
+suAkMeWJ1yE | Getting Started with Jupyter Notebooks in VS Code | 6:28 | Visual Studio Code
+Ou-7G9VQugg | Jupyter Notebook Tutorial for Beginners | Learn Python Jupyter in 40 Minutes | Amit Thinks | 2023 | 38:10 | Amit Thinks
+uclhm_l1cSc | Jupyter notebook complete beginner guide | Introduction to jupyter notebook | Jupyter notebook 2025 | 30:18 | Learning Vibes
+W8KRzm-HUcc | Python Tutorial for Beginners 4: Lists, Tuples, and Sets | 29:05 | Corey Schafer

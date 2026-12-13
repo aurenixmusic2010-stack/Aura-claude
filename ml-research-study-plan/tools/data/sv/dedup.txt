@@ -1,0 +1,6 @@
+8b6kRk-iQxE | Learn LLMs & Agents #14: Pretraining Data: Deduplication, Mixtures, and the Data Wall | 22:32 | QED Realized
+7XV-iWEv1-I | How LLMs Actually Work – Behind the Pretraining Data  Episode 1 | 9:14 | Ali Ibrahim
+zb3T0pY4K4M | Data Quality, Dedup & Decontamination - Generative AI for Developers | 5:24 | Edukator(dot)AI
+gIHav8okbHQ | Deep Dive into LLM Pre-Training Data: How the Internet Becomes AI Knowledge Explained in 10 minutes | 8:57 | How Tech Actually Works - Tech Ninja
+WQC_owQrlAE | LLM Training Data Explained: Where It Comes From | 13:38 | SKILLii
+c1pd5AWtwpo | AI, Built: Part 18, Pretraining at Scale | 53:27 | Teo Zeng

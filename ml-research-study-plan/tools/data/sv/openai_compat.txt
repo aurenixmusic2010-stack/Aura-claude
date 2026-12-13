@@ -1,0 +1,6 @@
+1GlQJnwzDJw | Serve LLMs Locally in Python: vLLM with an OpenAI-Compatible API | 8:03 | Professor Py: AI Engineering
+r4K4Ikzfp9M | Run Any LLM Locally with vLLM | Full Setup + API + App | 23:47 | AI Research
+0GZD1_ql1Sc | vLLM vs Ollama on Google Cloud Run GPU | Load Testing 1–32 Users, KV Cache & Cost | 33:15 | TechTrapture
+0uZpuZQi7Zs | Coding Agent with a Self-Hosted LLM using OpenCode and vLLM | 13:21 | The Cef Experience
+SF0-p_VjLok | Run a 7B Model as Your Own OpenAI API (vLLM Tutorial) | 9:32 | LocalLayer
+QmY_7ePR1hM | Running a High Throughput OpenAI-Compatible vLLM Inference Server on Modal | 44:31 | Modal

@@ -1,0 +1,6 @@
+IwrtbDl9XX0 | What Can a 500MB LLM Actually Do? You'll Be Surprised! | 14:27 | Gary Explains
+E6E_KrfyWFQ | I Ran a Local LLM on the ESP32 – Here's What Happened | 2:23 | Dave Bennett
+-TiET_K-E_g | From 46% to 90%: Fine-Tuning Tiny LLMs for On-Device Agents — Cormac Brick, Google | 21:01 | AI Engineer
+EXB8HokGVMI | Small Language Models (SLMs) Are the Future: Fine-Tuning AI That Runs on Your iPhone | 1:04:42 | Daniel Bourke
+cjTDhQjQndM | Small Language Models Under 4GB: What Actually Works? | 5:51 | Next Tech and AI
+OTTut7UpuKU | What are SMALL Language Models (And Why They're BETTER Than LLMs) | 11:14 | Veronica - Hey AI 

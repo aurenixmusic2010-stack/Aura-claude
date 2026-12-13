@@ -1,0 +1,8 @@
+ftmdDlwMwwQ | Intro to async Python | Writing a Web Crawler | 14:23 | mCoding
+Qb9s3UiMSTA | Asyncio in Python - Full Tutorial | 24:59 | Tech With Tim
+oYrnTQAFH1Q | Asynchronous Web Apps in Python | 15:30 | mCoding
+tmeKsb2Fras | Python Generators | 15:32 | mCoding
+oAkLSJNr5zY | Python Tutorial: AsyncIO - Complete Guide to Asynchronous Programming with Animations | 1:42:41 | Corey Schafer
+dEZKySL3M9c | Async for loops in Python | 16:36 | mCoding
+GpqAQxH1Afc | Next-Level Concurrent Programming In Python With Asyncio | 19:19 | ArjanCodes
+N56Jrqc7SBk | Watch out for this (async) generator cleanup pitfall in Python | 11:32 | mCoding

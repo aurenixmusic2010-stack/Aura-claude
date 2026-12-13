@@ -1,0 +1,6 @@
+cjXI-yxqGTI | Containers vs VMs: What's the difference? | 8:08 | IBM Technology
+a1M_thDTqmU | Virtual Machine (VM) vs Docker | 8:52 | IBM Technology
+0qotVMX-J5s | Containerization Explained | 8:09 | IBM Technology
+eyNBf1sqdBQ | Virtual Machines vs Containers | 8:57 | PowerCert Animated Videos
+FZR0rG3HKIk | Virtualization Explained | 5:20 | IBM Technology
+LMAEbB2a50M | What is a Hypervisor? | 6:32 | IBM Technology

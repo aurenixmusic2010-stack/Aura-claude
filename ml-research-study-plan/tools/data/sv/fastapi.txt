@@ -1,0 +1,6 @@
+rvFsGRvj9jo | FastAPI Full Crash Course - Python’s Fastest Web Framework | 58:29 | NeuralNine
+tLKKmouUams | FastAPI Course for Beginners | 1:04:33 | freeCodeCamp.org
+Lu8lXXlstvM | FastAPI for Beginners - Python Web Framework | 2:02:41 | Telusko
+iWS9ogMPOI0 | Python FastAPI Tutorial: Build a REST API in 15 Minutes | 15:16 | pixegami
+umbU5Pk03CM | FastAPI explained in 2 minutes | 2:05 | CodeHead
+0sOvCWFmrtA | Python API Development - Comprehensive Course for Beginners | 19:00:27 | freeCodeCamp.org

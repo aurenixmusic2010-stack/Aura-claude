@@ -1,0 +1,23 @@
+01 | UEAMfLPZZhE | Distributed Systems 1.1: Introduction | 14:36 | NA
+02 | 1F3DEq8ML1U | Distributed Systems 1.2: Computer networking | 13:07 | NA
+03 | S2osKiqQG9s | Distributed Systems 1.3: RPC (Remote Procedure Call) | 19:45 | NA
+04 | MDuWnzVnfpI | Distributed Systems 2.1: The two generals problem | 11:35 | NA
+05 | LoGx_ldRBU0 | Distributed Systems 2.2: The Byzantine generals problem | 10:42 | NA
+06 | y8f7ZG_UnGI | Distributed Systems 2.3: System models | 20:45 | NA
+07 | 43TDfUNsM3E | Distributed Systems 2.4: Fault tolerance | 8:19 | NA
+08 | FQ_2N3AQu0M | Distributed Systems 3.1: Physical time | 20:48 | NA
+09 | mAyW-4LeXZo | Distributed Systems 3.2: Clock synchronisation | 15:58 | NA
+10 | OKHIdpOAxto | Distributed Systems 3.3: Causality and happens-before | 16:25 | NA
+11 | x-D8iFU1d-o | Distributed Systems 4.1: Logical time | 24:02 | NA
+12 | A8oamrHf_cQ | Distributed Systems 4.2: Broadcast ordering | 16:19 | NA
+13 | 77qpCahU3fo | Distributed Systems 4.3: Broadcast algorithms | 13:45 | NA
+14 | mBUCF1WGI_I | Distributed Systems 5.1: Replication | 25:21 | NA
+15 | uNxl3BFcKSA | Distributed Systems 5.2: Quorums | 9:37 | NA
+16 | mlWOQuO55PE | Distributed Systems 5.3: State machine replication | 10:15 | NA
+17 | rN6ma561tak | Distributed Systems 6.1: Consensus | 18:15 | NA
+18 | uXEYuDwm7e4 | Distributed Systems 6.2: Raft | 38:09 | NA
+19 | -_rdWB9hN1c | Distributed Systems 7.1: Two-phase commit | 18:45 | NA
+20 | noUNH3jDLC0 | Distributed Systems 7.2: Linearizability | 18:44 | NA
+21 | 9uCP3qHNbWw | Distributed Systems 7.3: Eventual consistency | 14:59 | NA
+22 | OqqliwwG0SM | Distributed Systems 8.1: Collaboration software | 36:26 | NA
+23 | oeycOVX70aE | Distributed Systems 8.2: Google's Spanner | 18:41 | NA

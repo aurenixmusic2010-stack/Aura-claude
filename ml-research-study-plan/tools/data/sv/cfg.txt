@@ -1,0 +1,6 @@
+90GlJcpMrm8 | Classifier and Classifier-Free Diffusion Guidance | 15:28 | NPTEL-NOC IITM
+XJ6UeJTNxIE | Classifier-Free Guidance (CFG) - Enhancing the performance of Conditional Diffusion Models. | 16:49 | Byte Goose AI.
+yjIEeiKeMbo | Guidance in Diffusion Models: Classifier-Free & Beyond | 24:10 | DeepBean
+8oWZ1bHwyRI | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03B - Classifier-free Guidance (2026) | 39:12 | Peter Holderrieth
+gFfP90ByTO0 | [Zundamon's AI Paper Explained #81] Rethinking Classifier-Free Guidance in On-Policy Diffusion... | 5:49 | Zundamon's AI Paper Explained
+0BIG-x3I6X8 | Diffusion models explained in 12 minutes | 12:26 | Kind of Burgundy

@@ -1,0 +1,6 @@
+Juo_mb3otJ0 | Slurm Job Scheduler Basics | 9:30 | Building Intuition
+hhIlmi_6E7U | Slurm Introduction (Jobs, Partitions, Nodes, and Concepts) | 14:06 | Nodematic Tutorials
+vys_K0_txvg | 04_The Slurm job scheduling system_Introduction to HPC | 7:54 | Narodowe Centrum Kompetencji Obliczeniowych
+49DzPT9HFJM | Slurm Basics | 14:53 | Center for High Performance Computing
+51SyuTBk72k | Three ways to use slurm on a high performance computer (HPC) (CC130) | 28:46 | Riffomonas Project
+CaPJprP6YwA | Introduction to HPC | SLURM Cluster, Linux Introduction and Single and array job submission. | 3:07:05 | BioCode Diaries

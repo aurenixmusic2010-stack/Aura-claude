@@ -1,0 +1,6 @@
+uh1Dk68cfWs | The Karush–Kuhn–Tucker (KKT)  Conditions and the Interior Point Method for Convex Optimization | 21:58 | Visually Explained
+1U9cTWBWeZI | Deriving the KKT conditions for Inequality-Constrained Optimization | Introduction to Duality | 29:39 | Machine Learning & Simulation
+d0CF3d5aEGc | Convexity and The Principle of Duality | 10:04 | Visually Explained
+iGb8xJOwFnI | The KKT Conditions – Lagrange Multipliers for Inequalities | 10:56 | DataMListic
+JTTiELgMyuM | KKT Conditions with Inequality Constraints | 5:00 | APMonitor.com
+maJVgRuuz_c | How KKT Conditions Find the Optimum | 13:50 | The Synthetic Mind

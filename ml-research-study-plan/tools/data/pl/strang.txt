@@ -1,0 +1,36 @@
+01 | 7UJ4CFRGd-U | An Interview with Gilbert Strang on Teaching Linear Algebra | 7:34 | NA
+02 | J7DzL2_Na80 | 1. The Geometry of Linear Equations | 39:49 | NA
+03 | QVKj3LADCnA | 2. Elimination with Matrices. | 47:42 | NA
+04 | FX4C-JpTFgY | 3. Multiplication and Inverse Matrices | 46:49 | NA
+05 | MsIvs_6vC38 | 4. Factorization into A = LU | 48:05 | NA
+06 | JibVXBElKL0 | 5. Transposes, Permutations, Spaces R^n | 47:42 | NA
+07 | 8o5Cmfpeo6g | 6. Column Space and Nullspace | 46:01 | NA
+08 | VqP2tREMvt0 | 7. Solving Ax = 0: Pivot Variables, Special Solutions | 43:20 | NA
+09 | 9Q1q7s1jTzU | 8. Solving Ax = b: Row Reduced Form R | 47:20 | NA
+10 | yjBerM5jWsc | 9. Independence, Basis, and Dimension | 50:14 | NA
+11 | nHlE7EgJFds | 10. The Four Fundamental Subspaces | 49:20 | NA
+12 | 2IdtqGM6KWU | 11. Matrix Spaces; Rank 1; Small World Graphs | 45:56 | NA
+13 | 6-wh6yvk6uc | 12. Graphs, Networks, Incidence Matrices | 47:57 | NA
+14 | l88D4r74gtM | 13. Quiz 1 Review | 47:40 | NA
+15 | YzZUIYRCE38 | 14. Orthogonal Vectors and Subspaces | 49:48 | NA
+16 | Y_Ac6KiQ1t0 | 15. Projections onto Subspaces | 48:51 | NA
+17 | osh80YCg_GM | 16. Projection Matrices and Least Squares | 48:05 | NA
+18 | 0MtwqhIwdrI | 17. Orthogonal Matrices and Gram-Schmidt | 49:10 | NA
+19 | srxexLishgY | 18. Properties of Determinants | 49:12 | NA
+20 | 23LLB9mNJvc | 19. Determinant Formulas and Cofactors | 53:17 | NA
+21 | QNpj-gOXW9M | 20. Cramer's Rule, Inverse Matrix, and Volume | 51:01 | NA
+22 | cdZnhQjJu4I | 21. Eigenvalues and Eigenvectors | 51:23 | NA
+23 | 13r9QY6cmjc | 22. Diagonalization and Powers of A | 51:50 | NA
+24 | IZqwi0wJovM | 23. Differential Equations and exp(At) | 51:03 | NA
+25 | lGGDIGizcQ0 | 24. Markov Matrices; Fourier Series | 51:12 | NA
+26 | QuZL5IKpO_U | 24b. Quiz 2 Review | 48:20 | NA
+27 | UCc9q_cAhho | 25. Symmetric Matrices and Positive Definiteness | 43:52 | NA
+28 | M0Sa8fLOajA | 26. Complex Matrices; Fast Fourier Transform | 47:52 | NA
+29 | vF7eyJ2g3kU | 27. Positive Definite Matrices and Minima | 50:40 | NA
+30 | TSdXJw83kyA | 28. Similar Matrices and Jordan Form | 45:56 | NA
+31 | TX_vooSnhm8 | 29. Singular Value Decomposition | 40:29 | NA
+32 | Ts3o2I8_Mxc | 30. Linear Transformations and Their Matrices | 49:27 | NA
+33 | 0h43aV4aH7I | 31. Change of Basis; Image Compression | 50:14 | NA
+34 | HgC1l_6ySkc | 32. Quiz 3 Review | 47:06 | NA
+35 | Go2aLo7ZOlU | 33. Left and Right Inverses; Pseudoinverse | 41:53 | NA
+36 | RWvi4Vx4CDc | 34. Final Course Review | 43:26 | NA

@@ -1,0 +1,11 @@
+01 | elojMnjn4kk | What is machine learning, and how does it work? | 10:21 | NA
+02 | IsXXlYVBt1M | Setting up Python for machine learning: scikit-learn and Jupyter Notebook | 14:38 | NA
+03 | hd1W4CyPX58 | Getting started in scikit-learn with the famous iris dataset | 15:26 | NA
+04 | RlQuVL6-qe8 | Training a machine learning model with scikit-learn | 19:49 | NA
+05 | 0pP4EwWJgIU | Comparing machine learning models in scikit-learn | 26:42 | NA
+06 | 3ZWuPVWq7p4 | Data science in Python: pandas, seaborn, scikit-learn | 34:30 | NA
+07 | 6dbrR-WymjI | Selecting the best model in scikit-learn using cross-validation | 35:54 | NA
+08 | Gol_qOgRqfA | How to find the best model parameters in scikit-learn | 27:46 | NA
+09 | 85dtiMz9tSo | How to evaluate a classifier in scikit-learn | 54:47 | NA
+10 | irHhDMbw3xo | How do I encode categorical features using scikit-learn? | 27:59 | NA
+11 | ZiKMIuYidY0 | Machine Learning with Text in scikit-learn (PyCon 2016) | 2:40:15 | NA

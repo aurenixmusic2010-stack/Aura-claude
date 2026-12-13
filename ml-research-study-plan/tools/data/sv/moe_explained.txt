@@ -1,0 +1,6 @@
+sYDlVVyJYn4 | What is Mixture of Experts? | 7:58 | IBM Technology
+sOPDGQjFcuM | A Visual Guide to Mixture of Experts (MoE) in LLMs | 19:44 | Maarten Grootendorst
+0QQlYR1r6pQ | Mixture of Experts (MoE), Visually Explained | 31:46 | Jia-Bin Huang
+LPv1KfUXLCo | Stanford CS336 Language Modeling from Scratch | Spring 2025 | Lecture 4: Mixture of experts | 1:22:04 | Stanford Online
+X-gfpWG6XDU | Mixture of Experts (MoE) - More Parameters, Same Compute | 3:35 | DataMListic
+7yR5ScbK1qk | Mixture of Experts: How LLMs get bigger without getting slower | 26:42 | Julia Turc

@@ -1,0 +1,6 @@
+L8HKweZIOmg | Sequence-to-Sequence (seq2seq) Encoder-Decoder Neural Networks, Clearly Explained!!! | 16:50 | StatQuest with Josh Starmer
+BrdQ9YPCT48 | Machine Translation: Neural Models | 12:49 | Jordan Boyd-Graber
+wzfWHP6SXxY | Stanford CS224N NLP with Deep Learning | Winter 2021 | Lecture 7 - Translation, Seq2Seq, Attention | 1:18:55 | Stanford Online
+IxQtK2SjWWM | Lecture 10: Neural Machine Translation and Models with Attention | 1:21:24 | Stanford University School of Engineering
+kEJgU4fqJ5c | Seq2Seq to Attention: How Neural Machine Translation Works (Beginner-Friendly NLP Guide) | 7:16 | Coursesteach
+XXtpJxZBa2c | Stanford CS224N: NLP with Deep Learning | Winter 2019 | Lecture 8 – Translation, Seq2Seq, Attention | 1:16:57 | Stanford Online

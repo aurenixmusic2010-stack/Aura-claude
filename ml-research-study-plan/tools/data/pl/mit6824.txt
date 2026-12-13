@@ -1,0 +1,20 @@
+01 | cQP8WApzIQQ | Lecture 1: Introduction | 1:19:35 | NA
+02 | gA4YXUJX7t8 | Lecture 2: RPC and Threads | 1:20:22 | NA
+03 | EpIgvowZr00 | Lecture 3: GFS | 1:22:22 | NA
+04 | M_teob23ZzY | Lecture 4: Primary-Backup Replication | 1:19:20 | NA
+05 | UzzcUS2OHqo | Lecture 5: Go, Threads, and Raft | 1:22:28 | NA
+06 | 64Zp3tzNbpE | Lecture 6: Fault Tolerance: Raft (1) | 1:20:01 | NA
+07 | 4r8Mz3MMivY | Lecture 7: Fault Tolerance: Raft (2) | 1:17:37 | NA
+08 | pbmyrNjzdDk | Lecture 8: Zookeeper | 1:20:32 | NA
+09 | IXHzbCuADt0 | Lecture 9: More Replication, CRAQ | 1:18:34 | NA
+10 | jJSh54J1s5o | Lecture 10: Cloud Replicated DB, Aurora | 1:19:38 | NA
+11 | -pKNCjUhPjQ | Lecture 11: Cache Consistency: Frangipani | 1:20:03 | NA
+12 | aDp99WDIM_4 | Lecture 12: Distributed Transactions | 1:17:24 | NA
+13 | 4eW5SWBi7vs | Lecture 13: Spanner | 1:19:07 | NA
+14 | Cw6Nj2evjSs | Lecture 14: Optimistic Concurrency Control | 1:22:37 | NA
+15 | mzIoSW-cInA | Lecture 15: Big Data: Spark | 1:08:13 | NA
+16 | Myp8z0ybdzM | Lecture 16: Cache Consistency: Memcached at Facebook | 1:18:01 | NA
+17 | fR_NB714EAI | Lecture 17: COPS, Causal Consistency | 1:23:29 | NA
+18 | UKdLJ7-0iFM | Lecture 18: Fork Consistency, Certificate Transparency | 1:13:40 | NA
+19 | K_euhRou98Y | Lecture 19: Bitcoin | 56:54 | NA
+20 | XvXK_vZ0BNw | Lecture 20: Blockstack | 1:19:01 | NA

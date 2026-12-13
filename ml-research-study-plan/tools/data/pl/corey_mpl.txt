@@ -1,0 +1,10 @@
+01 | UO98lJQ3QGI | Matplotlib Tutorial (Part 1): Creating and Customizing Our First Plots | 35:01 | NA
+02 | nKxLfUrkLE8 | Matplotlib Tutorial (Part 2): Bar Charts and Analyzing Data from CSVs | 34:26 | NA
+03 | MPiz50TsyF0 | Matplotlib Tutorial (Part 3): Pie Charts | 17:02 | NA
+04 | xN-Supd4H38 | Matplotlib Tutorial (Part 4): Stack Plots | 14:49 | NA
+05 | x0Uguu7gqgk | Matplotlib Tutorial (Part 5): Filling Area on Line Plots | 15:18 | NA
+06 | XDv6T4a0RNc | Matplotlib Tutorial (Part 6): Histograms | 16:36 | NA
+07 | zZZ_RCwp49g | Matplotlib Tutorial (Part 7): Scatter Plots | 21:24 | NA
+08 | _LWjaAiKaf8 | Matplotlib Tutorial (Part 8): Plotting Time Series Data | 17:09 | NA
+09 | Ercd-Ip5PfQ | Matplotlib Tutorial (Part 9): Plotting Live Data in Real-Time | 20:34 | NA
+10 | XFZRVnP-MTU | Matplotlib Tutorial (Part 10): Subplots | 21:22 | NA

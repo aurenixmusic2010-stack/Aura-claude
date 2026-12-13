@@ -1,0 +1,6 @@
+oOYUS56pcwA | Data Types Explained: FP32 vs FP16 vs BF16 in Deep Learning | 8:55 | Ready Tensor
+I1u6oAzjKdM | BF16 | Brain Floating Point | Why LLM use BF16 instead of FP16? | 6:11 | LearnQuest
+anhLHBi1pP4 | Model Memory Requirements Explained: How FP32, FP16, BF16, INT8, and INT4 Impact LLM Size | 4:23 | Ready Tensor
+Fx2sLT-84V4 | Why LLMs Use Weird Numbers: FP8, BF16, INT4 | 7:00 | ML Guy
+Avj9mGcXF2s | FP32 vs BF16 vs FP16 vs FP8 vs FP4: number formats for AI, explained | 4:47 | AI Infra Interviews
+pAJHTxBxK4Y | Number Formats: From FP32 to FP4 | LLM Systems, Explained #9 | 19:16 | Open Study

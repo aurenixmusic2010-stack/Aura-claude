@@ -1,0 +1,6 @@
+Y1x51i1936M | Isolation Forests: Identify Outliers in Data | 4:41 | Elder Research, a MANTECH company
+s0Y5PaVnAWU | Anomaly Detection with Isolation Forests using Python and Scikit-learn | 3:43 | Alister Luiz
+kN--TRv1UDY | Outlier & Anomaly Detection using Isolation Forest | What are Anomalies? | What is Isolation Forest? | 10:51 | Six Sigma Pro SMART
+3YN4487laXo | #146 - Anomaly Detection Algorithms | Isolation Forest | 6:09 | Mario Favaits
+ucgR0E_LXCk | Explaining Anomalies with Isolation Forest and SHAP | Python Tutorial | 26:19 | A Data Odyssey
+O9VvmWj-JAk | Isolation Forest for Outlier Detection within Python | 14:40 | Andy McDonald

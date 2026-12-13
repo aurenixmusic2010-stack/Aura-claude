@@ -1,0 +1,11 @@
+01 | 8_k76AHu__s | PyTorch FSDP Tutorials: introducing our 10 part video series | 46 | NA
+02 | HQeKwCsnH4k | Part 1: Accelerate your training speed with the FSDP Transformer wrapper | 4:39 | NA
+03 | 5B4d0FuxSQc | Part 2: Increase your training throughput with FSDP activation checkpointing | 4:21 | NA
+04 | -caN92JtKqA | Part 3: FSDP Mixed Precision training | 7:07 | NA
+05 | a3iW6Cggccw | Part 4: FSDP Sharding Strategies | 6:30 | NA
+06 | 3HeGBJamfAs | Part 5: Loading and saving models with FSDP full state dictionary | 10:58 | NA
+07 | uBLgprhJn_8 | Part 6: Loading and saving models with FSDP local state dictionary | 5:12 | NA
+08 | sDM56HOziE4 | Part 7: FSDP Backwards Prefetching | 6:13 | NA
+09 | NfZeeR7bISk | Part 8: Maximizing GPU Throughput with FSDP | 6:08 | NA
+10 | BCGP9UtWWzk | Part 9: Fine tuning models with FSDP | 6:18 | NA
+11 | PjEwLgyzuzQ | Part 10: PyTorch FSDP, End to End Walkthrough | 13:50 | NA

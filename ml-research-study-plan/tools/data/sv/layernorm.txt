@@ -1,0 +1,6 @@
+o4chPk_S5C0 | Batch Norm vs Layer Norm - Explained | 4:43 | DataMListic
+G45TuC6zRf4 | Layer Normalization - EXPLAINED (in Transformer Neural Networks) | 13:34 | CodeEmporium
+2V3Uduw1zwQ | What is Layer Normalization? | Deep Learning Fundamentals | 5:18 | AssemblyAI
+W9g7j22MO-Q | Simplest explanation of Layer Normalization in Transformers | 16:41 | Learn With Jay
+jrtBK4tMNsQ | Why Transformers Use Layer Normalization | Layer Norm Explained | 7:49 | The Computer Layer
+uOAeMVx3VHo | Layer Normalization EXPLAINED with Animation | 1:23 | Deep knowledge

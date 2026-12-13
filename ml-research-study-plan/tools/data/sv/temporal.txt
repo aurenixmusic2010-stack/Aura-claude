@@ -1,0 +1,6 @@
+D_MRh0lJIR4 | Durable Execution meets Durable Sessions: Resilient AI Agents with Temporal and Ably | 6:49 | Ably Realtime
+GEXllEH2XiQ | Build an AI Agent with Temporal | 4:54 | Temporal
+oUZd8tWr6zw | Temporal: Open Source Durable Workflows for Apps & AI Agents | 8:23 | Elestio
+89WOM-kV7Ws | AI and the Mechanics of Durable Execution | 42:07 | Temporal
+w4spcXq5uCw | Why Every AI Agent Needs Durable Execution | Temporal, Samar Abbas | 45:52 | Lightspeed
+PCZghg9ySrY | What is Temporal? Durable Execution Explained | 14:08 | The Data and AI Guy

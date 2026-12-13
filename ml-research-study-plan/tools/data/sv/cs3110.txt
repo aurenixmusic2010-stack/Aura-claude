@@ -1,0 +1,6 @@
+u6P5XdRta04 | Variants | OCaml Programming | Chapter 3 Video 13 | 5:08 | Michael Ryan Clarkson
+bUJg1vEJXDc | Calculator: Parse Integers | OCaml Programming | Chapter 9 Video 4 | 8:48 | Michael Ryan Clarkson
+WV9DGpRTAE0 | Binary Trees | OCaml Programming | Chapter 3 Video 23 | 2:50 | Michael Ryan Clarkson
+MUcka_SvhLw | Introduction | OCaml Programming | Chapter 1 Video 1 | 2:26 | Michael Ryan Clarkson
+lByoIw5wpao | Options | OCaml Programming | Chapter 3 Video 20 | 9:31 | Michael Ryan Clarkson
+yySh6WLCn7A | Calculator: Intro | OCaml Programming | Chapter 9 Video 3 | 2:24 | Michael Ryan Clarkson

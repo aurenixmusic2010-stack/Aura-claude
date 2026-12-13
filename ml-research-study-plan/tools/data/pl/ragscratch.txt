@@ -1,0 +1,15 @@
+01 | wd7TZ4w1mSw | RAG From Scratch: Part 1 (Overview) | 5:13 | NA
+02 | bjb_EMsTDKI | RAG From Scratch: Part 2 (Indexing) | 4:52 | NA
+03 | LxNVgdIz9sU | RAG From Scratch: Part 3 (Retrieval) | 5:14 | NA
+04 | Vw52xyyFsB8 | RAG From Scratch: Part 4 (Generation) | 6:25 | NA
+05 | JChPi0CRnDY | RAG from scratch: Part 5 (Query Translation -- Multi Query) | 6:09 | NA
+06 | 77qELPbNgxA | RAG from scratch: Part 6 (Query Translation -- RAG Fusion) | 5:42 | NA
+07 | h0OPWlEOank | RAG from scratch: Part 7 (Query Translation -- Decomposition) | 6:37 | NA
+08 | xn1jEjRyJ2U | RAG from scratch: Part 8 (Query Translation -- Step Back) | 6:59 | NA
+09 | SaDzIVkYqyY | RAG from scratch: Part 9 (Query Translation -- HyDE) | 4:47 | NA
+10 | pfpIndq7Fi8 | RAG from scratch: Part 10 (Routing) | 7:03 | NA
+11 | ktRb17mAwYc | NA | NA | NA
+12 | kl6NwWYxvbM | RAG from scratch: Part 11 (Query Structuring) | 5:59 | NA
+13 | gTCU9I6QqCE | RAG from scratch: Part 12 (Multi-Representation Indexing) | 6:35 | NA
+14 | z_6EeA2LDSw | RAG From Scratch: Part 13 (RAPTOR) | 7:40 | NA
+15 | cN6S0Ehm7_8 | RAG From Scratch: Part 14 (ColBERT) | 7:13 | NA

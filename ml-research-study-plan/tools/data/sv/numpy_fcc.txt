@@ -1,0 +1,8 @@
+QUT1VHiLmmI | Python NumPy Tutorial for Beginners | 58:10 | freeCodeCamp.org
+zI5ducyfyNc | Learn NumPy in 40 Minutes - Python NumPy Tutorial | 40:51 | Tech With Tim
+VXU4LSAQDSc | Learn NumPy in 1 hour! 🔢 | 1:00:00 | Bro Code
+xECXZ3tyONo | Learn NUMPY in 5 minutes - BEST Python Library! | 13:38 | Python Programmer
+PM504XhEVCU | Solving 100 Python NumPy Problems! (From easy to difficult) | 3:44:58 | Keith Galli
+2uvysYbKdjM | Complete Python Pandas Data Science Tutorial! (2025 Updated Edition) | 1:34:11 | Keith Galli
+vmEHCJofslg | Complete Python Pandas Data Science Tutorial! (Reading CSV/Excel files, Sorting, Filtering, Groupby) | 1:00:27 | Keith Galli
+GPVsHOlRBBI | Data Analysis with Python Course - Numpy, Pandas, Data Visualization | 9:56:23 | freeCodeCamp.org

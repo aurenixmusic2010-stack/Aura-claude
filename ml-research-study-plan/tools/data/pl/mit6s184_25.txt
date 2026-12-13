@@ -1,0 +1,6 @@
+1 | GCoP2w-Cqtg | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 01 - Generative AI with SDEs (2025) | 1:25:12 | NA
+2 | yFD-JSSG-D0 | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 02 - Constructing a Training Target | 1:23:30 | NA
+3 | HhfLo1_yza4 | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 03 - Training Flow/Diffusion Models (2025) | 1:16:15 | NA
+4 | nfrZ30mnwP0 | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 04 - Building an Image Generator (2025) | 1:24:27 | NA
+5 | 7tsCN2hRBMg | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 05 - Diffusion for Robotics (2025) | 43:26 | NA
+6 | hi_s4T1-gBY | MIT 6.S184: Flow Matching and Diffusion Models - Lecture 06 - Diffusion for Proteins (2025) | 38:40 | NA

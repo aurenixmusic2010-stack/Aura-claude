@@ -1,0 +1,6 @@
+d0CF3d5aEGc | Convexity and The Principle of Duality | 10:04 | Visually Explained
+AM6BY4btj-M | What Is Mathematical Optimization? | 11:35 | Visually Explained
+uh1Dk68cfWs | The Karush–Kuhn–Tucker (KKT)  Conditions and the Interior Point Method for Convex Optimization | 21:58 | Visually Explained
+9WXVgQFFsDI | Convexity 101 [Optimization Bootcamp] | 14:58 | Steve Brunton
+LohbRSjnBRQ | Convex Functions - Explained | 9:44 | DataMListic
+PRC3DuzgnvM | Why Care About Convexity? Convex Optimization visually explained | 12:32 | LorenzMath

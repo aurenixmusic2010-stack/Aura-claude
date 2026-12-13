@@ -1,0 +1,6 @@
+qi_gcdi19zs | GloVe: Global Vector - Introduction | Glove Word - Word Co-Occurrence Matrix | NLP | #18 | 9:32 | Learnerea
+ASn7ExxLZws | Lecture 3 | GloVe: Global Vectors for Word Representation | 1:18:40 | Stanford University School of Engineering
+9S0-OC4LFNo | Word2Vec, GloVe, FastText- EXPLAINED! | 13:20 | CodeEmporium
+InCWrgrUJT8 | GloVe: Global Vectors for Word Representation - Paper Overview | 9:55 | Scarlett's Log
+Fn_U2OG1uqI | Introduction to NLP | GloVe Model Explained | 23:15 | Normalized Nerd
+zsekB2hXeEU | NLP12 The GloVe (Global Vectors for Word Representation) | 8:39 | ay

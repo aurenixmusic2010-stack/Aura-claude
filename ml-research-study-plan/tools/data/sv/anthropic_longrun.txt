@@ -1,0 +1,5 @@
+mR-WAvEPRwE | Anthropic Workshop: Build Agents That Run for Hours — Ash Prabaker & Andrew Wilson | 1:15:40 | AI Engineer
+BwXremQ-i6I | Context Engineering for AI Agents: 4 Failure Modes to Avoid | 10:21 | IBM Technology
+eW3oTyfeWZ0 | Context Management in Claude Code | 3:31 | Claude
+IMSYKloMFrE | Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead) | 16:34 | Jay E | RoboNuggets
+8Pg6G5h05hk | Anthropic Just Released the New Rules of Claude Code | 9:41 | Nate Herk | AI Automation

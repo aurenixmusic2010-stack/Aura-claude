@@ -1,0 +1,6 @@
+9QtL7m3YS9I | Kishan Manani - Feature Engineering for Time Series Forecasting | PyData London 2022 | 42:45 | PyData
+wcFdmQSX6hM | Feature Engineering for ML - Dmitry Larko, H2O.ai | 20:01 | H2O.ai
+dyfZk_cUZg8 | Lightning Talk: Optimizing Machine Learning Development with AutoFeature Engineering (ML Series 1/4) | 58:19 | White Prompt
+2vMNiSeNUjI | Feature Engineering for Time Series Forecasting - Kishan Manani | 1:02:14 | DataTalksClub ⬛
+5q87K1WaoFI | Computer Scientist Explains Machine Learning in 5 Levels of Difficulty | WIRED | 26:09 | WIRED
+H_jf-_BV79Q | Feature engineering in BigQuery and TensorFlow 2.0/Keras - Kirkland ML Summit ‘19 | 51:27 | Google for Developers

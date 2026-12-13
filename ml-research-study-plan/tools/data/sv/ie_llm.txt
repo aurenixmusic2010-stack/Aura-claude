@@ -1,0 +1,6 @@
+dJsTkj9xCKA | Structured Data Extraction from Unstructured Text Python LLMs Ollama Pydantic Llama 3.2 Granite 3.2 | 10:48 | Make Data Useful
+t-53fouKqWI | LangExtract - Google's New Library for NLP Tasks | 20:02 | Sam Witteveen
+XbYMf9fl7EE | The future of OCR? Structured text extraction with LLMs - Patrick Deziel | SciPy 2026 | 29:39 | SciPy
+edwCp-cSfOc | Google LangExtract is NOW LOCAL! Zero Hallucination Document AI | 9:29 | Ray Codes
+J5s_QHi_mLE | Unstract First Look & Local Setup – Open-Source AI Document Extraction! | 36:01 | Bijan Bowen
+Rpg9TQtqqhE | AI Structured Outputs with LLMs, LlamaIndex & Pydantic | 18:59 | BugBytes

@@ -1,0 +1,6 @@
+1 | ZDa-Z5JzLYM | Python OOP Tutorial 1: Classes and Instances | 15:24 | NA
+2 | BJ-VvGyQxho | Python OOP Tutorial 2: Class Variables | 11:41 | NA
+3 | rq8cL2XMM5M | Python OOP Tutorial 3: classmethods and staticmethods | 15:20 | NA
+4 | RSl87lqOXDE | Python OOP Tutorial 4: Inheritance - Creating Subclasses | 19:40 | NA
+5 | 3ohzBxoFHAY | Python OOP Tutorial 5: Special (Magic/Dunder) Methods | 13:50 | NA
+6 | jCzT9XFZ5bw | Python OOP Tutorial 6: Property Decorators - Getters, Setters, and Deleters | 9:33 | NA

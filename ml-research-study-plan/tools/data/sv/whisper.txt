@@ -1,0 +1,6 @@
+uFOkMme19Zs | OpenAI's Whisper Model Explained | 5:25 | What's AI by Louis-François Bouchard
+AwJf8aQfChE | OpenAI Whisper: Robust Speech Recognition via Large-Scale Weak Supervision | Paper and Code | 1:02:42 | Aleksa Gordić - The AI Epiphany
+Kh058oMt-08 | Whisper Paper Explained: Robust Speech Recognition via Large-Scale Weak Supervision | 33:17 | Aladdin Persson
+ydd32Nrvaa8 | Whisper explained: how 680,000 hours of weak supervision made speech recognition robust | 7:34 | speech world
+rLNLDA84YpY | OpenAI Whisper: Robust Speech Recognition via Large Scale Weak Supervision | 19:35 | Data Science Gems
+YYd6nMY72jo | OpenAI Whisper: Open Source Speech Recognition Explained | 10:00 | Tyler Bryden

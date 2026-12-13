@@ -1,0 +1,6 @@
+vV12dGe_Fho | Time Series Forecasting with XGBoost - Use python and machine learning to predict energy consumption | 23:09 | Rob Mulla
+z3ZnOW-S550 | Time Series Forecasting with XGBoost - Advanced Methods | 22:02 | Rob Mulla
+D9xPjkOwpNk | Hyperparameter Tuning Tips that 99% of Data Scientists Overlook | 18:26 | Rob Mulla
+C6aDw4y8qJ0 | Introduction to XGBOOST | Machine Learning | CampusX | 1:19:37 | CampusX
+4BOtr1PZ2D8 | Kaggle Competitions: A Beginner's Guide to Winning | 18:39 | Rob Mulla
+-8s9KuNo5SA | Complete Guide to Cross Validation | 29:49 | Rob Mulla

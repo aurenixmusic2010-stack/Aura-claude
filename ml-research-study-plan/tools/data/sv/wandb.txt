@@ -1,0 +1,6 @@
+_3z0r2k8Nh4 | Learn Weights and Biases Now! Beginner Tutorial | 21:11 | Michael Hammer
+tHAFujRhZLA | Weights & Biases End-to-End Demo | 14:56 | CoreWeave
+AU3SO1BTgWA | How to configure Weights & Biases for experiment management - Beginner Guide | 2:18 | Stepora
+TZGlUDeuGiA | Experiment Tracking with Weights and Biases: Model Training | 27:12 | Minich Vertex Analytics
+NS4YNlt4sac | How to install Weights & Biases for experiment tracking - Easy Tutorial | 2:19 | NextTutorial
+vbpvFO1m_ko | How to setup Weights & Biases for experiment tracking - Easy Tutorial | 3:00 | prime How guide 

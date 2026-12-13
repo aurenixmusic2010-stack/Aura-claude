@@ -1,0 +1,23 @@
+01 | MM48kc5Zq8A | CMU Advanced NLP Fall 2024 (1): Introduction to NLP | 1:13:57 | NA
+02 | F4ww_V6tA-w | CMU Advanced NLP Fall 2024 (2): Representing Words | 1:11:17 | NA
+03 | 111E7iaRgY4 | CMU Advanced NLP Fall 2024 (3): Language and Sequence Modeling | 1:16:55 | NA
+04 | vlAIa1eZVR4 | CMU Advanced NLP Fall 2024 (4): Attention and Transformers | 1:18:34 | NA
+05 | 2oO8dQwT0ek | CMU Advanced NLP Fall 2024 (5): Pre-training and Pre-trained Models | 1:16:45 | NA
+06 | iWcGS0gCL1E | CMU Advanced NLP Fall 2024 (6): Instruction Tuning | 1:06:13 | NA
+07 | 1Faf1cTe3T8 | CMU Advanced NLP Fall 2024 (7): Prompting and Complex Reasoning | 1:16:16 | NA
+08 | hCnKbwPntrE | CMU Advanced NLP Fall 2024 (8): Reinforcement Learning and Human Feedback | 1:15:46 | NA
+09 | hs37ze1j41A | CMU Advanced NLP Fall 2024 (9): Experimental Design and Data Annotation | 1:17:22 | NA
+10 | KfQaYk4k9eM | CMU Advanced NLP Fall 2024 (10): Retrieval and RAG | 1:17:54 | NA
+11 | DvVGkj4zhVU | CMU Advanced NLP Fall 2024 (11): Distillation, Quantization, and Pruning | 1:04:21 | NA
+12 | qHNUVpKO2dc | CMU Advanced NLP Fall 2024 (12): Domain Specific Modeling: Code and Math | 1:07:33 | NA
+13 | t_FZAGUjbks | CMU Advanced NLP Fall 2024 (13): Long Sequence Models | 57:11 | NA
+14 | E4Rg4qTw4xw | CMU Advanced NLP Fall 2024 (14): Ensembling and Mixture of Experts | 1:05:04 | NA
+15 | a3SjRsqV9ZA | CMU Advanced NLP Fall 2024 (15): Tool Use and LLM Agent Basics | 1:09:45 | NA
+16 | lcNVAyNlp20 | CMU Advanced NLP Fall 2024 (16): Agents for Software Development and Web Browsing | 1:14:08 | NA
+17 | iEinTXrwK8A | CMU Advanced NLP Fall 2024 (17): Evaluation and Multimodal | 1:10:57 | NA
+18 | 5qA0DtprgFY | CMU Advanced NLP Fall 2024 (18): Linguistics and Computational Linguistics | 1:10:16 | NA
+19 | qOVPZQtu4Vc | CMU Advanced NLP Fall 2024 (19): Learning From/For Knowledge Bases | 1:04:48 | NA
+20 | viORVn1TZ_E | CMU Advanced NLP Fall 2024 (20): Multilingual NLP | 1:13:50 | NA
+21 | nYp0hmwZBMY | CMU Advanced NLP Fall 2024 (21): Safety, Ethics, and Biase in NLP Systems | 1:16:10 | NA
+22 | 0s1gZe_BcQ0 | CMU Advanced NLP Fall 2024 (22): From Decoding to Meta Generation  Inference Time Algorithms for LMs | 1:14:44 | NA
+23 | bUqhwzl-Zlg | CMU Advanced NLP Fall 2024 (23): MagicPIG & Factor - Methods for Long Context LMs | 50:01 | NA

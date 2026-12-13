@@ -1,0 +1,5 @@
+H-slZ-dfAjo | Fault Tolerance Training at Pinterest - Chia-Wei Chen & Karthik Anantha Padmanabhan, Pinterest | 28:09 | PyTorch Foundation
+Yz12Aamnqh8 | Belayer Explained | Making Agentic RL Training Fault Tolerant | 9:07 | Computer Science Research
+XsT84pHwlNs | NSDI '26 - Sparse Checkpointing for Fast and Reliable MoE Training | 18:25 | USENIX
+7ode40Yy37s | How Large-Scale AI Clusters Survive GPU Failures | 7:10 | Parag Dhawan
+s2I5OeZtezs | cs.DC Research Highlights: Distributed Computing Breakthroughs (2025-09-01 to 2025-09-15) | 10:35 | AI Frontiers

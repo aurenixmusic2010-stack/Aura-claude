@@ -1,0 +1,19 @@
+01 | EvHRQhMX7_w | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 1: Class Intro | 52:59 | Stanford Online
+02 | WxRDyObrm_M | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 2: Imitation Learning | 1:07:05 | Stanford Online
+03 | KCAOXd4IO9o | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 3: Policy Gradients | 1:02:38 | Stanford Online
+04 | oejFZShW9hU | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 4: Actor-Critic Methods | 1:03:30 | Stanford Online
+05 | cRGKc-nAWho | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 5: Off-Policy Actor Critic | 1:09:22 | Stanford Online
+06 | -7kv6jf0isQ | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 6: Q-Learning | 1:01:40 | Stanford Online
+07 | lRDaXnPIzks | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 7: Offline RL | 1:07:51 | Stanford Online
+08 | PDIxDhA9Z6Y | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 8: Reward Learning | 1:05:59 | Stanford Online
+09 | XKLGuwvSKvI | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 9: RL for LLMs | 1:02:51 | Stanford Online
+10 | O2VpNnwB4lM | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 10: RL for LLM Reasoning | 1:10:30 | Stanford Online
+11 | PvqyGnOirgA | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 11: Model-Based RL | 1:13:20 | Stanford Online
+12 | qNdsI_4AQJw | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 12: Multi-Task RL | 1:10:30 | Stanford Online
+13 | wSiyEpvoGkA | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 13: Meta RL | 1:09:11 | Stanford Online
+14 | 4tlSKdi8teU | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 14: Exploration | 1:12:42 | Stanford Online
+15 | iKWYLSVAtfM | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 15: Hierarchical RL and IL | 1:09:33 | Stanford Online
+16 | rbaWQQLrzl0 | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 16: RL for Robots | 1:05:44 | Stanford Online
+17 | Hp1WBWghrak | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 17: Advancing Robot Intelligence | 49:49 | Stanford Online
+18 | 07MQNMcxhZU | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Tutorial Session: Review of Q-Learning | 50:39 | Stanford Online
+19 | FacJ_1tTSx4 | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 18: Frontiers | 1:10:49 | Stanford Online

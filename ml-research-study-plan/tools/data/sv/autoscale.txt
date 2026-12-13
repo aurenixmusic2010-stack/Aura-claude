@@ -1,0 +1,6 @@
+hsJ2qtwoWZw | Kubernetes Autoscaling: HPA vs. VPA vs. Keda vs. CA vs. Karpenter vs. Fargate | 14:38 | Anton Putra
+afUL5jGoLx0 | Day 17/40 - Kubernetes Autoscaling Explained| HPA Vs VPA | 25:50 | Tech Tutorials with Piyush
+HIO-yc4rBPU | Kubernetes HPA Explained | Horizontal Pod Autoscaler (HPA) Demo & Setup | Scale Pods Automatically 🚀 | 9:06 | SkillUpWithSachin
+jM36M39MA3I | Kubernetes cluster autoscaling for beginners | 12:55 | That DevOps Guy
+0clNwEjCrdw | Kubernetes HPA Explained | Auto Scaling Pods with traffic increase| No Application downtime Tutorial | 9:50 | Pydjango-Tutorial
+HQY2jgSN6pA | Scaling Explained Through Kubernetes HPA, VPA, KEDA & Cluster Autoscaler | 26:42 | DevOps & AI Toolkit

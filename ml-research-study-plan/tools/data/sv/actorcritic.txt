@@ -1,0 +1,6 @@
+w_3mmm0P0j8 | Actor Critic Algorithms | 9:44 | Siraj Raval
+oDdPcEanLwY | What is Actor-Critic? | 11:50 | Pourquoi (布瓜的世界)
+oejFZShW9hU | Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 4: Actor-Critic Methods | 1:03:30 | Stanford Online
+nKsbvbau0OI | Actor-Critic RL Explained: A2C, A3C, and GAE Made Simple | 8:53 | Engineering Insider
+K2qjAixgLqk | Reinforcement Learning Course: Intro to Advanced Actor Critic Methods | 5:54:32 | freeCodeCamp.org
+ax6uWHandgQ | Actor-Critic — A2C and A3C — AI Platform Engineering (9.7) | 10:41 | AI Platform Engineering

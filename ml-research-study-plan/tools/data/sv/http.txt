@@ -1,0 +1,6 @@
+iYM2zFP3Zn0 | HTTP Crash Course & Exploration | 38:30 | Traversy Media
+0OrmKCB0UrQ | Hyper Text Transfer Protocol Crash Course - HTTP 1.0, 1.1, HTTP/2, HTTP/3 | 45:35 | Hussein Nasser
+iD2fgC74ZtA | How websites and HTTP work? Web Basics Crash Course | 37:55 | Mehul Mohan
+BqBuO4un_00 | #40 HTTP Crash Course & Exploration | Breakdown of HTTP Request #http | 10:43 | CodePredator
+T-maA5iIoLc | Http Crash Course | شرح بروتوكول Http | 51:20 | Egy Omar 
+qgZiUvV41TI | HTTP crash course | HTTP Methods | HTTP headers | 24:19 | Chai aur Code

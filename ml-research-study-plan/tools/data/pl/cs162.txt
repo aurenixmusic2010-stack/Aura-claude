@@ -1,0 +1,27 @@
+01 | pPzVV2kkGHc | CS162 Lecture 1: What is an Operating System? | 1:23:03 | John Kubiatowicz
+02 | 4FpG1DcvHzc | CS162 Lecture 2: Four Fundamental OS Concepts | 1:22:19 | John Kubiatowicz
+03 | QSep-J6vtdc | CS162 Lecture 3: Abstractions 1: Threads and Processes | 1:27:53 | John Kubiatowicz
+04 | WHmmT_syaG8 | CS162 Lecture 4: Abstractions 2: Files and I/O | 1:28:16 | John Kubiatowicz
+05 | MKcSCaP0ZrQ | CS162 Lecture 5: Abstractions 3: IPC, Pipes and Sockets | 1:26:42 | John Kubiatowicz
+06 | 5uyGn147rr0 | CS162: Lecture 6: Synchronization 1: Concurrency and Mutual Exclusion | 1:30:29 | John Kubiatowicz
+07 | utYC2tKDdoQ | CS162: Lecture 6.5: Concurrency and Mutual Exclusion (Supplemental) | 47:30 | John Kubiatowicz
+08 | gRX-YxdFQzk | CS162 Lecture 7: Synchronization 2: Semaphores (Con't), Lock Implementation, Atomic Instructions | 1:27:34 | John Kubiatowicz
+09 | yqsqjqLGMe4 | CS162 Lecture 8: Synchronization 3: Atomic Instructions (Con't), Monitors, Readers/Writers | 1:28:31 | John Kubiatowicz
+10 | snp580kqCto | CS162 Lecture 9: Synchronization 4: Monitors and Readers/Writers (Con't), Process Structure | 1:29:08 | John Kubiatowicz
+11 | U7P4FbrraYs | CS162 Lecture 10: Scheduling 1: Concepts and Classic Policies | 1:28:06 | John Kubiatowicz
+12 | v388OYBkfME | CS162 Lecture 11: Scheduling 2: Case Studies, Real Time, and Forward Progress | 1:27:21 | John Kubiatowicz
+13 | FDwJ6EW4dCM | CS162 Lecture 12: Scheduling 3: Deadlock | 1:26:21 | John Kubiatowicz
+14 | 1SJeLcI8otk | CS162 Lecture 13: Memory 1: Address Translation and Virtual Memory | 1:28:41 | John Kubiatowicz
+15 | aaCeY4YCCmM | CS162 Lecture 14: Memory 2: Virtual Memory (Con't), Caching and TLBs | 1:24:33 | John Kubiatowicz
+16 | IBgkKX6DUTM | CS162 Lecture 15: Memory 3: Caching and TLBs (Con't), Demand Paging | 1:27:15 | John Kubiatowicz
+17 | THoYkBItSkk | CS162 Lecture 16: Memory 4: Demand Paging Policies | 1:29:40 | John Kubiatowicz
+18 | 5pXaixRmj8U | CS162 Lecture 17: Demand Paging (Finished), General I/O, Storage Devices | 1:24:31 | John Kubiatowicz
+19 | obZ3HQaDly4 | CS162 Lecture 18: General I/O (Con't), Storage Devices, Performance | 1:27:45 | John Kubiatowicz
+20 | CrpLw5s2HQs | CS162 Lecture 19: Filesystems 1: Performance (Con't), Queueing Theory, Filesystem Design | 1:28:51 | John Kubiatowicz
+21 | 9UQza7XNt6M | CS162 Lecture 20: Filesystems 2: Filesystem Design (Con't), Filesystem Case Studies | 1:29:04 | John Kubiatowicz
+22 | NpM0n6xBbrA | CS162 Lecture 21: Filesystems 3: Case Studies (Con't), Buffering, Reliability, and Transactions | 1:26:51 | John Kubiatowicz
+23 | 50IU9PwlKas | CS162 Lecture 22: Transactions (Con't), End-to-End Arguments, Distributed Decision Making | 1:27:13 | John Kubiatowicz
+24 | DDmExpQj1VI | CS162 Lecture 23: Distributed Decision Making (Con't), Networking and TCP/IP | 1:27:06 | John Kubiatowicz
+25 | nKqqtV-33k0 | CS162 Lecture 24: Networking and TCP/IP (Con't), RPC, Distributed File Systems | 1:28:50 | John Kubiatowicz
+26 | ROq0rGmR3GE | CS162 Lecture 25: Distributed Storage, NFS and AFS, Key Value Stores | 1:30:19 | John Kubiatowicz
+27 | cgsU5R5dY2Y | CS162 Lecture 26 (Optional): Key Value Stores (Con't), Chord, DataCapsules, Quantum Computing | 1:34:52 | John Kubiatowicz

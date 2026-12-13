@@ -1,0 +1,18 @@
+01 | XZ0PMRWXBEU | Stanford CS236: Deep Generative Models I 2023 I Lecture 1 - Introduction | 57:28 | NA
+02 | rNEujZmD2Tg | Stanford CS236: Deep Generative Models I 2023 I Lecture 2 - Background | 1:20:09 | NA
+03 | tRArbBf-AbI | Stanford CS236: Deep Generative Models I 2023 I Lecture 3 - Autoregressive Models | 1:21:24 | NA
+04 | bt3dqcbMLa0 | Stanford CS236: Deep Generative Models I 2023 I Lecture 4 - Maximum Likelihood Learning | 1:23:52 | NA
+05 | MAGBUh77bNg | Stanford CS236: Deep Generative Models I 2023 I Lecture 5 - VAEs | 1:21:02 | NA
+06 | 8cO61e_8oPY | Stanford CS236: Deep Generative Models I 2023 I Lecture 6 - VAEs | 1:22:01 | NA
+07 | m6dKKRsZwBQ | Stanford CS236: Deep Generative Models I 2023 I Lecture 7 - Normalizing Flows | 1:23:02 | NA
+08 | qgTvgBCOyn8 | Stanford CS236: Deep Generative Models I 2023 I Lecture 8 - Normalizing Flows | 1:22:58 | NA
+09 | 3Zv-gokhLu8 | Stanford CS236: Deep Generative Models I 2023 I Lecture 9 - GANs | 1:18:40 | NA
+10 | M3Fkvu78ZXc | Stanford CS236: Deep Generative Models I 2023 I Lecture 10 - GANs | 1:27:30 | NA
+11 | m61KiAMCJ5Q | Stanford CS236: Deep Generative Models I 2023 I Lecture 11 - Energy Based Models | 1:24:48 | NA
+12 | Nci1Bepcy0g | Stanford CS236: Deep Generative Models I 2023 I Lecture 12 - Energy Based Models | 1:23:15 | NA
+13 | 8G-OsDs1RLI | Stanford CS236: Deep Generative Models I 2023 I Lecture 13 - Score Based Models | 1:21:56 | NA
+14 | E69Lp_T9nVg | Stanford CS236: Deep Generative Models I 2023 I Lecture 14 - Energy Based Models | 1:25:03 | NA
+15 | MJt_ahtO-to | Stanford CS236: Deep Generative Models I 2023 I Lecture 15 - Evaluation of Generative Models | 1:21:34 | NA
+16 | VsllsC2JMGY | Stanford CS236: Deep Generative Models I 2023 I Lecture 16 - Score Based Diffusion Models | 1:09:37 | NA
+17 | vBv7Mf1zsg8 | Stanford CS236: Deep Generative Models I 2023 I Lecture 17 - Discrete Latent Variable Models | 1:13:35 | NA
+18 | mCaRNnEnYwA | Stanford CS236: Deep Generative Models I 2023 I Lecture 18 - Diffusion Models for Discrete Data | 1:00:03 | NA

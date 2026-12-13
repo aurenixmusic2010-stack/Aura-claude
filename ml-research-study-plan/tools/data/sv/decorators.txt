@@ -1,0 +1,8 @@
+FsAPt_9Bf3U | Python Tutorial: Decorators - Dynamically Alter The Functionality Of Your Functions | 30:28 | Corey Schafer
+KlBPCzcQNU8 | Python Tutorial: Decorators With Arguments | 6:13 | Corey Schafer
+jCzT9XFZ5bw | Python OOP Tutorial 6: Property Decorators - Getters, Setters, and Deleters | 9:33 | Corey Schafer
+3tyaO-OE0K0 | Python Decorators - Visually Explained | 16:00 | Visually Explained
+U-G-mSd4KAE | Learn Python DECORATORS in 7 minutes! 🎊 | 7:22 | Bro Code
+RwH2UzC2rIo | Python Tutorial: Type Hints - From Basic Annotations to Advanced Generics | 40:59 | Corey Schafer
+oAkLSJNr5zY | Python Tutorial: AsyncIO - Complete Guide to Asynchronous Programming with Animations | 1:42:41 | Corey Schafer
+9Os0o3wzS_I | Python Tutorial for Beginners 8: Functions | 21:48 | Corey Schafer

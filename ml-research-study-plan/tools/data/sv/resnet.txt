@@ -1,0 +1,6 @@
+ZILIbUvp5lk | C4W2L03 Resnets | 7:08 | DeepLearningAI
+RYth6EbBUqM | C4W2L04 Why ResNets Work | 9:13 | DeepLearningAI
+cFFu__mcoIw | C4W2L08 Using Open Source Implementation | 4:57 | DeepLearningAI
+yofjFQddwHE | Transfer Learning (C3W2L07) | 11:18 | DeepLearningAI
+FQM13HkEfBk | C4W2L09 Transfer Learning | 8:48 | DeepLearningAI
+C86ZXvgpejM | C4W2L06 Inception Network Motivation | 10:15 | DeepLearningAI

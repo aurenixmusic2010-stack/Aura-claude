@@ -1,0 +1,6 @@
+PZXN7jm9IC0 | Chinchilla Explained: Compute-Optimal Massive Language Models | 32:46 | Edan Meyer
+-WfiGN1jJ6w | Why a 70B Model Beat a 280B Model - Scaling Laws, Visually Explained (Stanford CS336 Lec 9) | 23:44 | Stats_With_Sakhala_ji
+Q15rhEWZPQ4 | Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 9: Scaling Laws | 1:17:57 | Stanford Online
+Zy23dMqk_Rs | LLM Scaling Laws Explained: Kaplan vs. Chinchilla vs. Inference-Optimal (Why We Over-Train LLMs now) | 12:35 | Ryan Rad
+_Ij_d6RB-6o | Chinchilla: Optimal Language Model Scaling | 6:48 | GenAI Level UP
+5eqRuVp65eY | AI can't cross this line and we don't know why. | 24:07 | Welch Labs

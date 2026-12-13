@@ -1,0 +1,5 @@
+UqqPm-Q4aMo | Anomaly Detection | ML-005 Lecture 15 | Stanford University | Andrew Ng | 1:30:57 | Machine Learning and AI
+7FjapNRy5YA | Anomaly Detection Explained | Unsupervised Machine Learning with Real-World Examples | 5:33 | Coursesteach
+7Rz84cp1xQA | AI Testing Talks 2023 – Anomaly Detection. Part 2 – Statistical Methods | 38:43 | Exactpro 
+lAq96T8FkTw | Exponentially Weighted Averages (C2W2L03) | 5:59 | DeepLearningAI
+wT2yLNUfyoM | Gaussian Mixture Models (GMM) Explained | 4:49 | DataMListic

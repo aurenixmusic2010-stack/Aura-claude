@@ -1,0 +1,12 @@
+01 | ti6yPE2VPZc | Adv. LLM Agents MOOC | UC Berkeley CS294-280 Sp25 | Towards Safe & Secure Agentic AI by Dawn Song | 1:50:44 | Berkeley RDI
+02 | IHc0TEMrEdY | Adv. LLM Agents MOOC | UC Berkeley Sp25 | Abstraction, Discovery w/ LLM Agents by Swarat Chaudhuri | 1:27:38 | Berkeley RDI
+03 | Gy5Nm17l9oo | Adv. LLM Agents MOOC | UC Berkeley CS294-280 Sp25 | Informal+Formal MathReasoning by Sean Welleck | 1:12:12 | Berkeley RDI
+04 | cLhWEyMQ4mQ | Adv. LLM Agents MOOC | UC Berkeley Sp25 | LMs for Autoformalization+Theorem Proving by Kaiyu Yang | 52:07 | Berkeley RDI
+05 | 3gaEMscOMAU | Adv. LLM Agents MOOC | UC Berkeley CS294-280 Sp25 | AlphaProof RL Meets Formal Math by Thomas Hubert | 1:14:08 | Berkeley RDI
+06 | n__Tim8K2IY | Adv. LLM Agents MOOC | UC Berkeley Sp25 | Multimodal Agents – Perception to Action by Caiming Xiong | 1:28:22 | Berkeley RDI
+07 | RPINOYM12RU | Adv. LLM Agents MOOC | UC Berkeley Sp25 | Multimodal Autonomous AI Agents by Ruslan Salakhutdinov | 1:17:42 | Berkeley RDI
+08 | JCk6qJtaCSU | Adv. LLM Agents MOOC | UC Berkeley Sp25 | Code Agents & AI Vulnerability Detection by Charles Sutton | 1:27:03 | Berkeley RDI
+09 | cMiu3A7YBks | Adv. LLM Agents MOOC | UC Berkeley Sp25 | Open Training Recipes: LLM Reasoning by Hanna Hajishirzi | 1:20:53 | Berkeley RDI
+10 | zvI4UN2_i-w | Adv. LLM Agents MOOC | UC Berkeley Sp25 | Reasoning, Memory & Planning of Language Agents by Yu Su | 1:32:39 | Berkeley RDI
+11 | _MNlLhU33H0 | Adv. LLM Agents MOOC | UC Berkeley CS294-280 Sp25 | Learning to Reason with LLMs by Jason Weston | 1:16:47 | Berkeley RDI
+12 | g0Dwtf3BH-0 | Adv. LLM Agents MOOC | UC Berkeley Sp25 | Inference-Time Techniques for LLM Reasoning by Xinyun Chen | 1:21:32 | Berkeley RDI

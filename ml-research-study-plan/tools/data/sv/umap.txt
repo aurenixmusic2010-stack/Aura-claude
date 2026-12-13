@@ -1,0 +1,6 @@
+eN0wFzBA4Sc | UMAP Dimension Reduction, Main Ideas!!! | 18:52 | StatQuest with Josh Starmer
+jth4kEvJ3P8 | UMAP: Mathematical Details (clearly explained!!!) | 16:02 | StatQuest with Josh Starmer
+8h_kLF0crZ4 | UMAP - Explained | 2:38 | DataMListic
+nq6iPZVUxZU | UMAP Uniform Manifold Approximation and Projection for Dimension Reduction | SciPy 2018 | | 26:06 | Enthought
+m3s0Tgh8ofg | UMAP - simple explanation with an example! | 11:39 | Biostatsquid
+AMF1zMN4M8o | UMAP explained simply | 20:50 | TileStats

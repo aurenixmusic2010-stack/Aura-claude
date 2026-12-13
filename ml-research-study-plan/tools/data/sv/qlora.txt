@@ -1,0 +1,6 @@
+fQirE9N5q_Y | QLoRA: Efficient Finetuning of Quantized LLMs | Tim Dettmers | 30:48 | AMLD Intelligence Summit
+y9PHWGOa8HA | Tim Dettmers | QLoRA: Efficient Finetuning of Quantized Large Language Models | 1:01:53 | London Machine Learning Meetup
+LR3BmWCg7Y0 | QLoRA: Efficient Finetuning of Quantized Large Language Models (Tim Dettmers) | 57:58 | MLOps Learners
+EsMcVkTXZrk | Democratizing Foundation Models via k-bit Quantization - Tim Dettmers | Stanford MLSys #82 | 58:26 | Stanford MLSys Seminars
+jyOqtw4ry2w | 8-bit Methods for Efficient Deep Learning with Tim Dettmers | 58:41 | Cohere
+uVhSs3nYDCo | FREE LLM fine-tuning with QLORA | 14:45 | Open-Source Coder

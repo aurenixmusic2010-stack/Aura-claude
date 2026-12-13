@@ -1,0 +1,6 @@
+f_oh1x9j8Dg | Neural audio codecs: how to get audio into LLMs | 7:09 | Vinh Nguyen
+HmaeGjD2Lno | Generative Audio Models Explained: Neural Codecs, Transformers, Diffusion & Flow Matching | 10:43 | Engineering Insider
+eWAJZfD-aR0 | Can Speech Be Tokenized Like Text? A Brief Exploration of Neural Codec Models | 40:03 | Priyam Mazumdar
+Qxa3EnA-Wq4 | Diff-SAGe: End-to-end spatial audio generation using diffusion models | 7:36 | saksham singh
+iv-5mZ_9CPY | But how do AI images and videos actually work? | Guest video by Welch Labs | 37:20 | 3Blue1Brown and Welch Labs
+6KiV40XQXZ4 | Building a Music Generation Model From Scratch - Simply Explained | 23:22 | The Bearded AI Guy

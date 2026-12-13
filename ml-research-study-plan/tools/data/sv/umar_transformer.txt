@@ -1,0 +1,6 @@
+bCz4OMemCcA | Attention is all you need (Transformer) - Model explanation (including math), Inference and Training | 58:04 | Umar Jamil
+avjX3QrYkls | Transformers Step-by-Step Explained (Attention Is All You Need) | 10:04 | ByteByteGo and ByteByteAI
+ISNdQcPhsts | Coding a Transformer from scratch on PyTorch, with full explanation, training and inference. | 2:59:24 | Umar Jamil
+ZhAz268Hdpw | Transformers Explained | Simple Explanation of Transformers | 57:31 | codebasics
+90mGPxR2GgY | BERT explained: Training, Inference,  BERT vs GPT/LLamA, Fine tuning, [CLS] token | 54:52 | Umar Jamil
+zy8ChVd_oTM | Flash Attention derived and coded from first principles with Triton (Python) | 7:38:18 | Umar Jamil

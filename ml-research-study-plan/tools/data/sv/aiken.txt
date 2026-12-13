@@ -1,0 +1,6 @@
+WRmqcw8jKMo | 1   1   01 01 Introduction 8m20s | 8:21 | jasonofthel33t
+lOA-XyHRHAE | 01-01: Introduction | Based on The Dragon Book | 8:21 | Gate2Tech
+rZFeTTFp7x4 | CS Distinguished Lecture -  "STOKE: Search-Based Compiler Optimization" Alex Aiken,  Stanford | 1:08:00 | UCIBrenICS
+bt26YlTG7gY | 01-02: Structure of a Compiler | Based on The Dragon Book | 13:53 | Gate2Tech
+riv6frwYv40 | Compiler Construction | 1:11 | Tariq Shahzad
+k_zZkgOgE3A | 1   Compiler Construction | 9:45 | amro43210

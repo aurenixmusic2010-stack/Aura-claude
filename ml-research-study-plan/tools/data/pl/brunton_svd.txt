@@ -1,0 +1,43 @@
+01 | gXbThCXjZFM | Singular Value Decomposition (SVD): Overview | 6:44 | NA
+02 | nbBvuuNVfco | Singular Value Decomposition (SVD): Mathematical Overview | 12:51 | NA
+03 | xy3QyyhiuY4 | Singular Value Decomposition (SVD): Matrix Approximation | 14:54 | NA
+04 | WmDnaoY2Ivs | Singular Value Decomposition (SVD): Dominant Correlations | 11:20 | NA
+05 | QQ8vxj-9OfQ | SVD: Image Compression [Matlab] | 14:19 | NA
+06 | H7qMMudo3e8 | SVD: Image Compression [Python] | 9:46 | NA
+07 | Gt56YxMBlVA | The Frobenius Norm for Matrices | 2:15 | NA
+08 | rs63fnUWJkk | SVD Method of Snapshots | 4:15 | NA
+09 | sooj-_bXWgk | Matrix Completion and the Netflix Prize | 6:14 | NA
+10 | 46Hpy4FiGls | Unitary Transformations | 12:11 | NA
+11 | _wOt50VnJw4 | Unitary Transformations and the SVD [Matlab] | 11:12 | NA
+12 | MJAvyt9v0g4 | Unitary Transformations and the SVD [Python] | 6:34 | NA
+13 | PjeOmOz9jSY | Linear Systems of Equations, Least Squares Regression, Pseudoinverse | 11:53 | NA
+14 | 02QCtHM1qb4 | Least Squares Regression and the SVD | 5:43 | NA
+15 | N9uf0YGDaWk | Linear Systems of Equations, Ax=b | 10:04 | NA
+16 | EDPCsD6BzWE | Linear Regression | 10:56 | NA
+17 | AX_ZDX6aTT0 | Linear Regression 1 [Matlab] | 12:05 | NA
+18 | _HTjxl_sdUA | Linear Regression 2 [Matlab] | 15:35 | NA
+19 | q6ksri0LeDE | Linear Regression 1 [Python] | 6:25 | NA
+20 | 88_wgLgx0_k | Linear Regression 2 [Python] | 5:54 | NA
+21 | vNjLugdaGvs | Linear Regression 3 [Python] | 10:42 | NA
+22 | fkf4IBRSeEc | Principal Component Analysis (PCA) | 13:46 | NA
+23 | VqjJ5YYt78Y | Principal Component Analysis (PCA) [Matlab] | 15:56 | NA
+24 | Oi4SJqJIL2E | Principal Component Analysis (PCA) 1 [Python] | 7:37 | NA
+25 | fu7uXxZMzC8 | Principal Component Analysis (PCA) 2 [Python] | 7:56 | NA
+26 | XwTW_YA3HG0 | SVD: Eigenfaces 1 [Matlab] | 7:02 | NA
+27 | I6cmIKIdROU | SVD: Eigenfaces 2 [Matlab] | 8:52 | NA
+28 | dN4hIUhjUt0 | SVD: Eigenfaces 3 [Matlab] | 10:05 | NA
+29 | 0y1LzRhQ4-I | SVD: Eigenfaces 4 [Matlab] | 6:36 | NA
+30 | SD4NfEKZ_p8 | SVD: Eigen Action Heros [Matlab] | 16:54 | NA
+31 | ofWji_wQBEE | SVD: Eigenfaces 1 [Python] | 4:21 | NA
+32 | yYdYrAKghF4 | SVD: Eigenfaces 2 [Python] | 10:42 | NA
+33 | SsNXg6KpLSU | SVD: Eigenfaces 3 [Python] | 5:01 | NA
+34 | 9vJDjkx825k | SVD and Optimal Truncation | 11:45 | NA
+35 | u4LG9z4AAdM | SVD: Optimal Truncation [Matlab] | 12:32 | NA
+36 | epoHE2rex0g | SVD: Optimal Truncation [Python] | 8:17 | NA
+37 | qfZcTtjBTSA | SVD and Alignment: A Cautionary Tale | 7:34 | NA
+38 | 5s2XU6FHoCs | SVD: Importance of Alignment [Python] | 6:18 | NA
+39 | OaCmD08xxGw | SVD: Importance of Alignment [Matlab] | 6:26 | NA
+40 | fJ2EyvR85ro | Randomized Singular Value Decomposition (SVD) | 13:12 | NA
+41 | UXXMbpLI7AM | Randomized SVD: Power Iterations and Oversampling | 4:32 | NA
+42 | AFyfEqh6g3I | Randomized SVD Code [Matlab] | 9:19 | NA
+43 | vDSi271vUWk | Randomized SVD Code [Python] | 10:28 | NA

@@ -1,0 +1,6 @@
+luCBXCErkCs | MedAI #41: Efficiently Modeling Long Sequences with Structured State Spaces | Albert Gu | 1:06:35 | Stanford MedAI
+HbZD0XoN5fc | What are State Space Models? Redefining AI & Machine Learning with Data | 11:40 | IBM Technology
+X-7rgesJaGM | Mamba: Linear-Time Sequence Modeling with Selective State Spaces (COLM Oral 2024) | 15:57 | Conference on Language Modeling
+vrF3MtGwD0Y | MAMBA and State Space Models explained | SSM explained | 22:27 | AI Coffee Break with Letitia
+iUfUFKQLGBQ | State Space Models w/ Albert Gu & Karan Goel (Cartesia AI) | 1:03:40 | Aleksa Gordić - The AI Epiphany
+8Q_tqwpTpVU | Mamba and S4 Explained: Architecture, Parallel Scan, Kernel Fusion, Recurrent, Convolution, Math | 1:14:29 | Umar Jamil

@@ -1,0 +1,6 @@
+1 | _i3aqgKVNQI | C5W3L01 Basic Models | 6:19 | NA
+2 | Er2ucMxjdHE | C5W3L02 Picking the most likely sentence | 8:57 | NA
+3 | DejHQYAGb7Q | C5W3L06 Bleu Score (Optional) | 16:26 | NA
+4 | SysgYptB198 | C5W3L07 Attention Model Intuition | 9:42 | NA
+5 | quoGRI-1l0A | C5W3L08 Attention Model | 12:23 | NA
+6 | vm2SI8AJY0s | C5W3L09 SpeechRecog | 8:54 | NA

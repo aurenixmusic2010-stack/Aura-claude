@@ -1,0 +1,62 @@
+01 | qBigTkBLU6g | StatQuest: Histograms, Clearly Explained | 3:42 | StatQuest with Josh Starmer
+02 | oI3hZJqXJuc | The Main Ideas behind Probability Distributions | 5:15 | StatQuest with Josh Starmer
+03 | rzFX5NWojp0 | The Normal Distribution, Clearly Explained!!! | 5:13 | StatQuest with Josh Starmer
+04 | -14BImgVENA | The mean, the median, and the mode. | 13 | StatQuest with Josh Starmer
+05 | wtLQUjfomig | The Exponential Distribution | 16 | StatQuest with Josh Starmer
+06 | vikkiwjQqfU | Population and Estimated Parameters, Clearly Explained!!! | 14:31 | StatQuest with Josh Starmer
+07 | SzZ6GpcfoQY | Calculating the Mean, Variance and Standard Deviation, Clearly Explained!!! | 14:22 | StatQuest with Josh Starmer
+08 | yQhTtdq_y9M | What is a (mathematical) model? | 3:45 | StatQuest with Josh Starmer
+09 | 0oc49DyA3hU | Hypothesis Testing and The Null Hypothesis, Clearly Explained!!! | 14:41 | StatQuest with Josh Starmer
+10 | 5koKb5B_YWo | Alternative Hypotheses: Main Ideas!!! | 9:50 | StatQuest with Josh Starmer
+11 | vemZtEM63GY | p-values: What they are and how to interpret them | 11:21 | StatQuest with Josh Starmer
+12 | udyAvvaMjfM | Fisher's Exact Test and the Hypergeometric Distribution | 5:15 | StatQuest with Josh Starmer
+13 | JQc3yx0-Q9E | How to calculate p-values | 25:15 | StatQuest with Josh Starmer
+14 | HDCOUXE3HMM | p-hacking: What it is and how to avoid it! | 13:45 | StatQuest with Josh Starmer
+15 | L3nlGfSyHV0 | False Discovery Rates, FDR, clearly explained | 18:27 | StatQuest with Josh Starmer
+16 | Rsc5znwR5FA | Statistical Power, Clearly Explained!!! | 8:19 | StatQuest with Josh Starmer
+17 | VX_M3tIyiYk | Power Analysis, Clearly Explained!!! | 16:45 | StatQuest with Josh Starmer
+18 | qtaqvPAeEJY | Covariance, Clearly Explained!!! | 22:23 | StatQuest with Josh Starmer
+19 | xZ_z8KWkhXE | Pearson's Correlation, Clearly Explained!!! | 19:13 | StatQuest with Josh Starmer
+20 | _IgyaD7vOOA | Conditional Probabilities, Clearly Explained!!! | 10:56 | StatQuest with Josh Starmer
+21 | 9wCnvr7Xw4E | Bayes' Theorem, Clearly Explained!!!! | 14:00 | StatQuest with Josh Starmer
+22 | KLs_7b7SKi4 | Expected Values, Main Ideas!!! | 13:39 | StatQuest with Josh Starmer
+23 | OSPr6G6Ka-U | Expected Values for Continuous Variables!!! | 19:44 | StatQuest with Josh Starmer
+24 | J8jNoF-K8E8 | The Binomial Distribution and Test, Clearly Explained!!! | 15:47 | StatQuest with Josh Starmer
+25 | YAlJCEDH2uY | The Central Limit Theorem, Clearly Explained!!! | 7:35 | StatQuest with Josh Starmer
+26 | Exk0OoRG0PQ | The Difference Between Technical and Biological Replicates | 5:27 | StatQuest with Josh Starmer
+27 | 67zCIqdeXpo | Sample Size and Effective Sample Size, Clearly Explained!!! | 6:33 | StatQuest with Josh Starmer
+28 | A82brFpdr9g | Standard Deviation vs Standard Error, Clearly Explained!!! | 2:52 | StatQuest with Josh Starmer
+29 | XNgt7F6FqDU | The standard error, Clearly Explained!!! | 11:44 | StatQuest with Josh Starmer
+30 | Xz0x-8-cgaQ | Bootstrapping Main Ideas!!! | 9:27 | StatQuest with Josh Starmer
+31 | N4ZQQqyIf6k | Using Bootstrapping to Calculate p-values!!! | 8:08 | StatQuest with Josh Starmer
+32 | RiEZ_hEf96A | Bar Charts Are Better than Pie Charts | 1:45 | StatQuest with Josh Starmer
+33 | fHLhBnmwUM0 | Boxplots are Awesome!!! | 2:33 | StatQuest with Josh Starmer
+34 | VSi0Z04fWj0 | Logs (logarithms), Clearly Explained!!! | 15:37 | StatQuest with Josh Starmer
+35 | TqOeMYtOc1w | Confidence Intervals, Clearly Explained!!! | 6:42 | StatQuest with Josh Starmer
+36 | 2AQKmw14mHM | R-squared, Clearly Explained!!! | 11:01 | StatQuest with Josh Starmer
+37 | aFDOzpTeg0s | The Essence of Linear Regression!!! | 32:01 | StatQuest with Josh Starmer
+38 | PaFPbb66DxQ | The Main Ideas of Fitting a Line to Data (The Main Ideas of Least Squares and Linear Regression.) | 9:22 | StatQuest with Josh Starmer
+39 | Vf7oJ6z2LCc | Lowess and Loess, Clearly Explained!!! | 10:10 | StatQuest with Josh Starmer
+40 | 7ArmBVF2dCs | Linear Regression, Clearly Explained!!! | 27:27 | StatQuest with Josh Starmer
+41 | u1cc1r_Y7M0 | Linear Regression in R, Step-by-Step | 5:01 | StatQuest with Josh Starmer
+42 | zITIFTsivN8 | Multiple Regression, Clearly Explained!!! | 5:25 | StatQuest with Josh Starmer
+43 | hokALdIst8k | Multiple Regression in R, Step-by-Step!!! | 7:43 | StatQuest with Josh Starmer
+44 | NF5_btOaCig | Using Linear Models for t-tests and ANOVA, Clearly Explained!!! | 11:38 | StatQuest with Josh Starmer
+45 | CqLGvwi-5Pc | Design Matrices For Linear Models, Clearly Explained!!! | 14:40 | StatQuest with Josh Starmer
+46 | XLCWeSVzHUU | Sampling from a Distribution, Clearly Explained!!! | 3:49 | StatQuest with Josh Starmer
+47 | i4iUvjsGCMc | Bam!!! Clearly Explained!!! | 2:49 | StatQuest with Josh Starmer
+48 | KEofcJ1tfkI | StatQuickie: Thresholds for Significance | 6:40 | StatQuest with Josh Starmer
+49 | nnBJeb_I-q8 | StatQuickie: Which t test to use | 5:10 | StatQuest with Josh Starmer
+50 | bsZGt-caXO4 | StatQuest:  One or Two Tailed P-Values | 7:06 | StatQuest with Josh Starmer
+51 | IFKQLDmRK0Y | Quantiles and Percentiles, Clearly Explained!!! | 6:30 | StatQuest with Josh Starmer
+52 | okjYjClSjOg | Quantile-Quantile Plots (QQ plots), Clearly Explained!!! | 6:56 | StatQuest with Josh Starmer
+53 | ecjN6Xpv6SE | Quantile Normalization, Clearly Explained!!! | 4:52 | StatQuest with Josh Starmer
+54 | pYxNSUDSFH4 | In Statistics, Probability is not Likelihood. | 5:01 | StatQuest with Josh Starmer
+55 | XepXtl9YKwc | Maximum Likelihood, clearly explained!!! | 6:12 | StatQuest with Josh Starmer
+56 | p3T-_LMrvBc | Maximum Likelihood for the Exponential Distribution, Clearly Explained!!! | 9:39 | StatQuest with Josh Starmer
+57 | 4KKV9yZCoM4 | Maximum Likelihood for the Binomial Distribution, Clearly Explained!!! | 11:24 | StatQuest with Josh Starmer
+58 | Dn6b9fCIUpM | Maximum Likelihood For the Normal Distribution, step-by-step!!! | 19:50 | StatQuest with Josh Starmer
+59 | ARfXDSkQf1Y | Odds and Log(Odds), Clearly Explained!!! | 11:31 | StatQuest with Josh Starmer
+60 | 8nm0G-1uJzA | Odds Ratios and Log(Odds Ratios), Clearly Explained!!! | 16:20 | StatQuest with Josh Starmer
+61 | 6fWk_lQ_K5A | Frank Starmer Clearly Explained (How my pop influenced StatQuest!!!) | 6:28 | StatQuest with Josh Starmer
+62 | sHRBg6BhKjI | Why Dividing By N Underestimates the Variance | 17:15 | StatQuest with Josh Starmer

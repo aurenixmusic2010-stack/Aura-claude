@@ -1,0 +1,43 @@
+01 | 74sEFYBBRAY | 1.1 Introduction (reposted) - What is the Internet | 13:36 | JimKurose
+02 | k8NmM-hImBU | 1.2 The network edge | 15:57 | JimKurose
+03 | -YaGGf8C1A4 | Who uses the Internet? (supplementary Chapter 1 video) | 12:56 | JimKurose
+04 | f1nUcCdQJ8Y | 1.3 The network core | 19:04 | JimKurose
+05 | xrd4hD_9fS8 | Who Controls the Internet? (supplementary Chapter 1 video) | 21:52 | JimKurose
+06 | hm1y4LsphQQ | 1.4 Performance | 13:56 | JimKurose
+07 | IZ_PnVXtMeY | 1.5 Layering, encapsulation | 10:50 | JimKurose
+08 | yukwBqSwAkg | 1.6 Networks Under Attack | 6:31 | JimKurose
+09 | l4q8iuqbuiQ | 1.7 History of Computer Networking, and Chapter 1 (Introduction to Networking) wrap-up. | 12:33 | JimKurose
+10 | abeupgK5z48 | 2.1 Principles of the Application Layer | 24:29 | JimKurose
+11 | S9GEPaQ1lFs | 2.2 The Web and HTTP (part 1) | 18:19 | JimKurose
+12 | 4M39gEPWPYs | 2.2 The Web and HTTP part 2 | 13:44 | JimKurose
+13 | D3GMrOMR2dk | 2.3 Email | 10:29 | JimKurose
+14 | 6lRcMh5Yphg | 2.4 The Domain Name System (DNS) | 19:08 | JimKurose
+15 | _iHMMo7SDfQ | 2.7 Socket programming | 21:12 | JimKurose
+16 | ak5bbb-xHLI | 2.6 Video Streaming and Content Distribution Networks | 16:41 | JimKurose
+17 | MCNtav3d_y8 | Web tracking, 3rd party cookies, GDPR | 15:54 | JimKurose
+18 | lAvhH0XJLNE | 3.1 Introduction and Transport-layer Services | 9:00 | JimKurose
+19 | CekW6ipRrGA | 3.2 Transport layer multiplexing and demultiplexing | 14:20 | JimKurose
+20 | VjBDgcNno-Q | 3.3 Connectionless Transport: UDP | 12:20 | JimKurose
+21 | nyUHUtmxWg0 | 3.4-1 Principles of Reliable Data Transfer  (Part 1) | 24:04 | JimKurose
+22 | vxgH6r-II2Q | 3.4-2 Principles of Reliable Data Transfer  (Part 2) | 20:52 | JimKurose
+23 | E4I6t0mI_is | 3.5-2 TCP Reliability, Flow Control, and Congestion Control (part 2/2) | 11:47 | JimKurose
+24 | UYJP-6mhF6E | 3.5-1 TCP Reliability, Flow Control, and Connection Management | 14:20 | JimKurose
+25 | Fm92xvIp6JY | 3.6 Principles of Congestion Control | 15:00 | JimKurose
+26 | cIHiSR4j3g4 | 3 7 TCP Congestion Control | 22:28 | JimKurose
+27 | oRUIEmpzk0Y | 3.8 Evolution of Transport-layer Functionality | 6:20 | JimKurose
+28 | olbr3WZwrdU | 4.1 Introduction to the Network Layer | 15:44 | JimKurose
+29 | NfHR94JAO-s | 4.2 What's inside a router?  Part 1. | 14:37 | JimKurose
+30 | zfzzz9KQOog | 4.2 What's inside a router?  Part 2. | 21:55 | JimKurose
+31 | sdIpLuIR1ZY | 4.3 The Internet Protocol, part 1 | 30:14 | JimKurose
+32 | H9DivCEFuUg | 4.3 The Internet Protocol, part 2 | 20:50 | JimKurose
+33 | HIPVDxTrHqI | 4.4 Generalized Forwarding | 11:07 | JimKurose
+34 | kKZlPeyef0k | 4 5 Middleboxes, Internet architecture | 12:00 | JimKurose
+35 | Aeb80Q_mJp4 | 5.1 Introduction to the Network-layer Control Plane | 6:33 | JimKurose
+36 | bdh2kfgxVuw | 5.2 Routing algorithms: link state routing | 20:18 | JimKurose
+37 | jJU2AVX6gpU | 5.2-2 Bellman Ford Distance Vector Routing (updated) | 21:56 | JimKurose
+38 | iUQmn3nNjaI | 5.3 Open Shortest Path First (OSPF) | 10:45 | JimKurose
+39 | 2rV4tJkP-CQ | 5.4 BGP: the Border Gateway Protocol | 18:07 | JimKurose
+40 | EHV0Q0R--Ns | 5.6 ICMP: Internet Control Message Protocol | 4:53 | JimKurose
+41 | lMGWJZLTulY | 6.1 Introduction to the Link Layer | 11:13 | JimKurose
+42 | x-rQ3RiI7I0 | 6.2 Error detection and correction | 8:48 | JimKurose
+43 | X2cLpzFRMT4 | 6.3 Multiple Access links  and protocols | 28:06 | JimKurose

@@ -1,0 +1,6 @@
+uQQa3wQgG_s | Partial Dependence Plots (Opening the Black Box) | 10:54 | ritvikmath
+yF6nCOGcCuA | Permutation Feature Importance | Machine Learning Interpretability | 4:05 | Soledad Galli | Data Scientist @ Train in Data
+dEhbS37Kglc | Partial Dependence (PDPs) and Individual Conditional Expectation (ICE) Plots | Intuition and Math | 11:55 | A Data Odyssey
+U-iahfXlSoY | Permutation Feature Importance from Scratch | Explanation & Python Code | 13:10 | A Data Odyssey
+FHooiNyREvg | Partial Dependence Plots (PDPs)  maths explained | 4:51 | Data Science in your pocket
+oPOGYesFWyE | Explainable AI – Permutation Feature Importance | 5:25 | Helmholtz AI

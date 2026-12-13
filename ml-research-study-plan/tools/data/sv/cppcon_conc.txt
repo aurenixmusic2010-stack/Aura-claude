@@ -1,0 +1,8 @@
+F6Ipn7gCOsY | Back to Basics: Concurrency - Arthur O'Dwyer - CppCon 2020 | 1:04:28 | CppCon
+8rEGu20Uw4g | Back to Basics: C++ Concurrency - David Olsen - CppCon 2023 | 1:00:58 | CppCon
+pfIC-kle4b0 | Back to Basics: Concurrency - Mike Shah - CppCon 2021 | 1:02:07 | CppCon
+A7sVFJLJM-A | An Introduction to Multithreading in C++20 - Anthony Williams - CppCon 2022 | 1:06:45 | CppCon
+7Qgd9B1KuMQ | Back to Basics: RAII and the Rule of Zero - Arthur O'Dwyer - CppCon 2019 | 1:02:18 | CppCon
+Rfu06XAhx90 | Back to Basics:  RAII in C++ - Andre Kostur - CppCon 2022 | 44:17 | CppCon
+ZQFzMfHIxng | CppCon 2017: Fedor Pikus “C++ atomics, from basic to advanced.  What do they really do?” | 1:14:22 | CppCon
+YokY6HzLkXs | Back to Basics: C++ Smart Pointers - David Olsen - CppCon 2022 | 49:07 | CppCon

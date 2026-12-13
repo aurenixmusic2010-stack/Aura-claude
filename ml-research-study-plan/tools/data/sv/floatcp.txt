@@ -1,0 +1,8 @@
+PZRI1IfStY0 | Floating Point Numbers - Computerphile | 9:16 | Computerphile
+f4ekifyijIg | Floating Point Numbers (Part1: Fp vs Fixed) - Computerphile | 15:41 | Computerphile
+bbkcEiUjehk | How Floating-Point Numbers Are Represented | 9:56 | Spanning Tree
+782QWNOD_Z0 | Floating Point Numbers (Part2: Fp Addition) - Computerphile | 8:09 | Computerphile
+lUdRbZDBgEE | How do Floating Point Numbers Work? | 3:27 | Alex Mux
+dQhj5RGtag0 | how floating point works | 17:48 | jan Misali
+yvdtwKF87Ts | Representations of Floating Point Numbers | 13:50 | Neso Academy
+k12BJGSc2Nc | CppCon 2015: John Farrier “Demystifying Floating Point" | 47:34 | CppCon

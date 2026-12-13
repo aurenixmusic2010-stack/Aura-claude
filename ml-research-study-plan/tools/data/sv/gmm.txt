@@ -1,0 +1,6 @@
+wT2yLNUfyoM | Gaussian Mixture Models (GMM) Explained | 4:49 | DataMListic
+REypj2sy_5U | EM algorithm: how it works | 7:53 | Victor Lavrenko
+qMTuMa86NzU | Clustering (4): Gaussian Mixture Models and EM | 17:11 | Alexander Ihler
+3zbAsgCf1Sw | The EM Algorithm Clearly Explained (Expectation-Maximization Algorithm) | 30:49 | Stats with Brian
+KTZjFbMJrxg | Expectation-Maximization - Explained | 2:34 | DataMListic
+C7jhwN6H9LU | What are Gaussian Mixture Models? | Soft clustering | Unsupervised Machine Learning | Data Science | 9:41 | Six Sigma Pro SMART

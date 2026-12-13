@@ -1,0 +1,6 @@
+GgzwT2cx3Bk | Ray Serve for IOT at Samsara | 11:10 | Anyscale
+TJ5K1CO9Wbs | Enabling Cost-Efficient LLM Serving with Ray Serve | 30:28 | Anyscale
+FhXfEXUUQp0 | Beginner's Guide to Ray! Ray Explained | 11:36 | The Data and AI Guy
+Y9cZhBPLikA | Ray Serve: Scalable Model Serving for AI and Python Applications | Uplatz | 6:50 | Uplatz
+QUYucglQzBw | Deploying Many Models Efficiently with Ray Serve | 25:42 | Anyscale
+UtH-CMpmxvI | Productionizing ML at scale with Ray Serve | 1:49:44 | Anyscale

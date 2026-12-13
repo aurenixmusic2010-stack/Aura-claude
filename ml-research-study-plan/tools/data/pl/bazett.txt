@@ -1,0 +1,85 @@
+01 | rdXw7Ps9vxc | Intro to Discrete Math - Welcome to the Course! | 5:59 | NA
+02 | B1v2-nGXNzs | Intro to Sets | Examples, Notation & Properties | 7:12 | NA
+03 | aTlR03t1dTQ | Set-Roster vs Set-Builder notation | 5:15 | NA
+04 | GqvX4Fi0jbM | The Empty Set & Vacuous Truth | 4:07 | NA
+05 | ufjEv-5nmcA | Cartesian Product of Two Sets A x B | 7:10 | NA
+06 | 0dzNlrNJYdc | Relations between two sets | Definition + First Examples | 6:39 | NA
+07 | G8qvOZ9DE3c | The intuitive idea of a function | 5:51 | NA
+08 | -a5FaFp87N4 | Formal Definition of a Function using the Cartesian Product | 5:47 | NA
+09 | b_sxTCjruJE | Example: Is this relation a function? | 5:09 | NA
+10 | q2eyZZK-OIk | Intro to Logical Statements | 6:19 | NA
+11 | 7mulE-zramc | Intro to Truth Tables |  Negation, Conjunction, and Disjunction | 5:53 | NA
+12 | LNSfM86I8is | Truth Table Example: ~p V ~q | 3:24 | NA
+13 | U2zPxuj8mnI | Logical Equivalence of Two Statements | 3:42 | NA
+14 | Ji2vr-9duPI | Tautologies and Contradictions | 3:41 | NA
+15 | 93CxSLi89Ok | 3 Ways to Show a Logical Equivalence | Ex: DeMorgan's Laws | 5:29 | NA
+16 | F3544ZyO-eU | Conditional Statements: if p then q | 7:09 | NA
+17 | AQ0f4rsbsrQ | Vacuously True Statements | 2:01 | NA
+18 | j7qVcc6X8g4 | Negating a Conditional Statement | 2:52 | NA
+19 | h83bzYAfgrM | Contrapositive of a Conditional Statement | 5:00 | NA
+20 | BNhp6LXncI0 | The converse and inverse of a conditional statement | 5:05 | NA
+21 | oHijygNdx_8 | Biconditional Statements | "if and only if" | 2:54 | NA
+22 | NTSZMdGlo4g | Logical Arguments - Modus Ponens & Modus Tollens | 8:44 | NA
+23 | pHWaxuyfK2s | Logical Argument Forms: Generalizations, Specialization, Contradiction | 3:23 | NA
+24 | ON7yAw6W9VY | Analyzing an argument for validity | 2:13 | NA
+25 | 9MPA_LUmmoo | Predicates and their Truth Sets | 6:04 | NA
+26 | GJpezCUMOxA | Universal and Existential Quantifiers,  ∀ "For All" and ∃ "There Exists" | 9:32 | NA
+27 | q1rKFGSiZE8 | Negating Universal and Existential Quantifiers | 8:03 | NA
+28 | jLVKV5LJjaw | Negating Logical Statements with Multiple Quantifiers | 8:35 | NA
+29 | 4XrfeNIGUKM | Universal Conditionals P(x) implies Q(x) | 3:27 | NA
+30 | KCMGWRoPuMY | Necessary and Sufficient Conditions | 7:37 | NA
+31 | dlKcfGu-WpI | Formal Definitions in Math | Ex: Even & Odd Integers | 3:23 | NA
+32 | L74bnJWdHDo | How to Prove Math Theorems | 1st Ex: Even + Odd = Odd | 8:35 | NA
+33 | oqTg3D_jZWo | Step-By-Step Guide to Proofs | Ex: product of two evens is even | 18:41 | NA
+34 | JL2DXGFO8S8 | Rational Numbers | Definition + First Proof | 6:40 | NA
+35 | F78_7Lv-7vM | Proving that divisibility is transitive | 11:09 | NA
+36 | TcfVpnRRAvk | Disproving implications with Counterexamples | 8:18 | NA
+37 | 2A-EaY78bwc | Proof by Division Into Cases | 5:41 | NA
+38 | huGWXh4l1M0 | Proof by Contradiction | Method & First Example | 9:00 | NA
+39 | 0YqZIHFmVzg | Proof by Contrapositive | Method & First Example | 3:38 | NA
+40 | jCUOhbk1O_o | Quotient-Remainder Theorem and Modular Arithmetic | 9:30 | NA
+41 | inUkhh8-h-I | Proof: There are infinitely many primes numbers | 7:09 | NA
+42 | VG9ft4_dK24 | Introduction to sequences | 6:14 | NA
+43 | 3kezO88rEvE | The formal definition of a sequence. | 3:50 | NA
+44 | q7jHR9ar1Fo | The sum and product of finite sequences | 9:20 | NA
+45 | GdM_iA1Zek4 | Intro to Mathematical Induction | 12:15 | NA
+46 | L5iCGi3dW-Y | Induction Proofs Involving Inequalities. | 6:34 | NA
+47 | rfA0h9udl7E | Strong Induction // Intro and Full Example | 10:09 | NA
+48 | 0OcUAjOXmFc | Recursive Sequences | 7:37 | NA
+49 | qmm9GPhA1MY | The Miraculous Fibonacci Sequence | 6:23 | NA
+50 | 3qzykhjtQzU | Prove A is a subset of B with the ELEMENT METHOD | 6:36 | NA
+51 | oSV4qwO_kNY | Proving equalities of sets using the element method | 3:01 | NA
+52 | EF3m9bSbtdI | The union of two sets | 5:07 | NA
+53 | zEvQTK17xzY | The Intersection of Two Sets | 5:47 | NA
+54 | G4NLidjwbEA | Universes and Complements in Set Theory | 2:50 | NA
+55 | CKuV0WxNVUU | Using the Element Method to prove a Set Containment w/ Modus Tollens | 3:42 | NA
+56 | -P1zMabaQi8 | Power Sets and the Cardinality of the Continuum | 14:43 | NA
+57 | cQiyDUiIcOQ | Relations and their Inverses | 2:49 | NA
+58 | q0xN_N7l_Kw | Reflexive, Symmetric, and Transitive Relations on a Set | 6:54 | NA
+59 | T6RUxvJR8i4 | Equivalence Relations  - Reflexive, Symmetric, and Transitive | 4:36 | NA
+60 | TctNssYMXJE | You need to check EVERY spot for reflexivity, symmetry, and transitivity | 3:40 | NA
+61 | 4wV9xGJXFjg | Introduction to probability  // Events, Sample Space, Formula, Independence | 8:52 | NA
+62 | NBy1j5PZfjk | Example: Computing Probabilities using P(E)=N(E)/N(S) | 2:02 | NA
+63 | RQPLqE2EQe4 | What is the probability of guessing a 4 digit pin code? | 6:22 | NA
+64 | 41TcebW7-4c | Counting with Triple Intersections // Example & Formula | 11:07 | NA
+65 | a7X8N1h0yWg | Permutations: How many ways to rearrange the letters in a word? | 6:53 | NA
+66 | gLfpNYg9Hyk | The summation rule for disjoint unions | 5:55 | NA
+67 | U_kOuvs6zcw | Counting formula for two intersecting sets: N(A union B)=N(A)+N(B)-N(A intersect B) | 7:32 | NA
+68 | 6KYp4zjqT6s | Combinations Formula: Counting the number of ways to choose r items from n items. | 6:33 | NA
+69 | je6xyt2UZCw | How many ways are there to reorder the word MISSISSIPPI?  // Choose Formula Example | 7:04 | NA
+70 | LtgT1cuUkP8 | Counting and Probability Walkthrough | 17:18 | NA
+71 | ibINrxJLvlM | Intro to Conditional Probability | 6:14 | NA
+72 | OYT0AcuLXu8 | Two Conditional Probability Examples (what's the difference???) | 6:16 | NA
+73 | nz-ADHZrYxk | Conditional Probability With Tables | Chance of an Orange M&M??? | 9:37 | NA
+74 | XQoLVl31ZfQ | Bayes' Theorem - The Simplest Case | 5:31 | NA
+75 | HaYbxQC61pw | Bayes' Theorem Example: Surprising False Positives | 12:37 | NA
+76 | k6Dw0on6NtM | Bayes' Theorem - Example: A disjoint union | 8:32 | NA
+77 | dejy4PPCFHY | IS CHESS A GAME OF CHANCE? Classical vs Frequentist vs Bayesian Probability | 13:26 | NA
+78 | rHdX3ANxofs | Intro to Markov Chains & Transition Diagrams | 11:25 | NA
+79 | 1GKtfgwf3ig | Markov Chains & Transition Matrices | 6:54 | NA
+80 | K7TL5NMlKIk | Intro to Linear Programming | 14:23 | NA
+81 | C7YrMRdLkqo | Intro to Graph Theory | Definitions & Ex: 7 Bridges of Konigsberg | 5:53 | NA
+82 | gC0RNpD2P1Y | Properties in Graph Theory: Complete, Connected, Subgraph, Induced Subgraph | 4:03 | NA
+83 | WTNBNSUhSTY | Degree of Vertices | Definition, Theorem & Example | Graph Theory | 4:57 | NA
+84 | dSK5jTEe-AM | Euler Paths & the 7 Bridges of Konigsberg | Graph Theory | 6:24 | NA
+85 | L_n6zn_CRrU | The End of Discrete Math - Congrats! Some final thoughts... | 4:22 | NA

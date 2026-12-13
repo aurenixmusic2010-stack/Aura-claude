@@ -1,0 +1,23 @@
+01 | iCwMQJnKk2c | Audio Signal Processing for Machine Learning | 9:37 | NA
+02 | bnHHVo3j124 | Sound and Waveforms | 26:53 | NA
+03 | Jkoysm1fHUw | Intensity, Loudness, and Timbre | 37:14 | NA
+04 | daB9naGBVv4 | Understanding Audio Signals for Machine Learning | 25:16 | NA
+05 | ZZ9u1vUtcIA | Types of Audio Features for Machine Learning | 22:42 | NA
+06 | 8A-W1xk7qs8 | How to Extract Audio Features | 22:19 | NA
+07 | SRrQ_v-OOSg | Understanding Time Domain Audio Features | 19:41 | NA
+08 | rlypsap6Wow | Extracting the amplitude envelope feature from scratch in Python | 33:39 | NA
+09 | EycaSbIRx-0 | How to Extract Root-Mean Square Energy and Zero-Crossing Rate from Audio | 32:16 | NA
+10 | XQ45IgG6rJ4 | Demystifying the Fourier Transform: The Intuition | 37:17 | NA
+11 | DgF4m0AWCgA | Complex Numbers for Audio Signal Processing | 25:41 | NA
+12 | KxRmbtJWUzI | Defining the Fourier Transform with Complex Numbers | 44:32 | NA
+13 | ZUi_jdOyxIQ | Discrete Fourier Transform Explained Easily | 25:46 | NA
+14 | R-5uxKTRjzM | How to Extract the Fourier Transform with Python | 28:24 | NA
+15 | -Yxj3yfvY-4 | Short-Time Fourier Transform Explained Easily | 34:47 | NA
+16 | 3gzI4Z2OFgY | How to Extract Spectrograms from Audio with Python | 23:26 | NA
+17 | 9GHCiiDLHQ4 | Mel Spectrograms Explained Easily | 30:31 | NA
+18 | TdnVE5m3o_0 | Extracting Mel Spectrograms with Python | 13:00 | NA
+19 | 4_SH2nfbQZ8 | Mel-Frequency Cepstral Coefficients Explained Easily | 57:43 | NA
+20 | WJI-17MNpdE | Extracting Mel-Frequency Cepstral Coefficients with Python | 10:52 | NA
+21 | 3-bjAoAxQ9o | Frequency-Domain Audio Features | 16:51 | NA
+22 | 8UJ8ZDR7yUs | Implementing Band Energy Ratio in Python from Scratch | 28:19 | NA
+23 | j6NTatoi928 | Extracting Spectral Centroid and Bandwidth with Python and Librosa | 16:45 | NA

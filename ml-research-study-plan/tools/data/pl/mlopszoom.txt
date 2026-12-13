@@ -1,0 +1,43 @@
+01 | s0uaFZSzwfI | MLOps Zoomcamp 1.1 - Introduction | 3:35 | NA
+02 | MzcmWXYxi2s | MLOps Zoomcamp 1.2 - Configuring Environment with GitHub Codespaces | 15:48 | NA
+03 | IXSiYkP23zo | MLOps Zoomcamp 1.2 - Environment preparation | 15:54 | NA
+04 | r94QjpX9vSE | MLOps Zoomcamp 1.3 - Reading Parquet files instead of CSV | 3:29 | NA
+05 | iRunifGSHFc | MLOps Zoomcamp 1.3 - (Optional) Training a ride duration prediction model | 40:56 | NA
+06 | teP9KWkP6SM | MLOps Zoomcamp 1.4 - Course overview | 13:59 | NA
+07 | XwTH8BDGzYk | MLOps Zoomcamp 1.5 - MLOps maturity model | 14:25 | NA
+08 | MiA7LQin9c8 | MLOps Zoomcamp 2.1 - Experiment tracking intro | 14:33 | NA
+09 | cESCQE9J3ZE | MLOps Zoomcamp 2.2 - Getting started with MLflow | 11:45 | NA
+10 | iaJz-T7VWec | MLOps Zoomcamp 2.3 - Experiment tracking with MLflow | 24:05 | NA
+11 | OVUPIX88q88 | MLOps Zoomcamp 2.4 - Model management | 16:23 | NA
+12 | TKHU7HAvGH8 | MLOps Zoomcamp 2.5 - Model registry | 35:21 | NA
+13 | 1ykg4YmbFVA | MLOps Zoomcamp 2.6 - MLflow in practice | 42:19 | NA
+14 | Lugy1JPsBRY | MLOps Zoomcamp 2.7 - MLflow: benefits, limitations and alternatives | 11:42 | NA
+15 | uAR4BhVCNbI | MLOps Zoomcamp 3.1 - Machine Learning Pipelines | 13:04 | NA
+16 | 3_Uu0rInxWI | MLOps Zoomcamp 3.2 - Turning the Notebook into a Python Script | 28:20 | NA
+17 | JMGe4yIoBRA | MLOps Zoomcamp 4.1 - Three ways of deploying a model | 13:21 | NA
+18 | D7wfMAdgdF8 | MLOps Zoomcamp 4.2 - Web-services: Deploying models with Flask and Docker | 28:42 | NA
+19 | aewOpHSCkqI | MLOps Zoomcamp 4.3 - Web-services: Getting the models from the model registry (MLflow) | 19:16 | NA
+20 | TCqr9HNcrsI | MLOps Zoomcamp 4.4 - (Optional) Streaming: Deploying models with Kinesis and Lambda | 1:06:20 | NA
+21 | 18Lbaaeigek | MLOps Zoomcamp 4.5 - Batch: Preparing a scoring script | 25:38 | NA
+22 | SQ0jBwd_3kk | MLOps Zoomcamp 5.1 - Intro to ML monitoring | 12:18 | NA
+23 | yixA3C1xSxc | MLOps Zoomcamp 5.2 - Environment setup | 9:20 | NA
+24 | IjNrkqMYQeQ | MLOps Zoomcamp 5.3 - Prepare reference and model | 20:51 | NA
+25 | kP3lzh_HfWY | MLOps Zoomcamp 5.4 - Evidently metrics calculation | 10:41 | NA
+26 | zjvYhDPzFlY | MLOps Zoomcamp  5.5 - Evidently Monitoring Dashboard | 15:54 | NA
+27 | s3G4PMsOMOA | MLOps Zoomcamp 5.6 - Dummy monitoring | 13:52 | NA
+28 | fytrmPbcLhI | MLOps Zoomcamp 5.7 - Data quality monitoring | 13:43 | NA
+29 | -c4iumyZMyw | MLOps Zoomcamp 5.8 - Save Grafana Dashboard | 4:33 | NA
+30 | sNSk3ojISh8 | MLOps Zoomcamp 5.9 - Debugging with test suites and reports | 16:59 | NA
+31 | CJp1eFQP5nk | MLOps Zoomcamp 6.1 - Testing Python code with pytest | 31:39 | NA
+32 | lBX0Gl7Z1ck | MLOps Zoomcamp 6.2 - Integration tests with docker-compose | 33:25 | NA
+33 | 9yMO86SYvuI | MLOps Zoomcamp 6.3 - Testing cloud services with LocalStack | 17:56 | NA
+34 | uImvWE-iSDQ | MLOps Zoomcamp 6.4 - Code quality: linting and formatting | 32:19 | NA
+35 | lmMZ7Axk2T8 | MLOps Zoomcamp 6.5 - Git pre-commit hooks | 17:53 | NA
+36 | F6DZdvbRZQQ | MLOps Zoomcamp 6.6 - Makefiles and make | 15:37 | NA
+37 | zRcLgT7Qnio | MLOps Zoomcamp 6b.1 - Terraform: Introduction | 7:01 | NA
+38 | -6scXrFcPNk | MLOps Zoomcamp 6b.2 - Terraform: Modules and outputs variables | 34:27 | NA
+39 | JVydd1K6R7M | MLOps Zoomcamp 6b.3 - Terraform: Build an e2e workflow for ride predictions | 1:12:34 | NA
+40 | YWao0rnqVoI | MLOps Zoomcamp 6b.4 - Terraform: Demo and closing notes | 11:31 | NA
+41 | OMwwZ0Z_cdk | MLOps Zoomcamp 6b.5 - CI/CD: Introduction | 3:50 | NA
+42 | xkTWF9c33mU | MLOps Zoomcamp 6b.6 - CI/CD: Continuous integration workflow | 23:13 | NA
+43 | jCNxqXCKh2s | MLOps Zoomcamp 6b.7 - CI/CD: Continuous deployment | 23:15 | NA
