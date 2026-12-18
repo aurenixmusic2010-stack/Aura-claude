@@ -97,7 +97,26 @@ Hands-on projects to back up an application for a fully funded electrical engine
 
 ---
 
-## Part 3: Mechatronics project, a self-balancing robot
+## Part 3: Mechatronics from absolute zero (Paul McWhorter)
+
+The most complete free path, nothing skipped. Two series, watched in order.
+
+**Step 1. Arduino Tutorials (68 lessons, roughly 32 hours)**
+Starts from setting up the board and writing your first program, then covers LEDs, breadboards, binary, analog reading, loops, buttons, pull-up/pull-down resistors, servos, motors, sensors and remote control. Each lesson ends with a homework build.
+- Full ordered list: https://www.classcentral.com/classroom/youtube-new-arduino-tutorials-53893
+- Lesson 1 page with code: https://toptechboy.com/arduino-tutorial-1-getting-started-with-the-arduino-for-beginners/
+- Rule: watch in order, do every homework, do not skip lessons.
+
+**Step 2. Robotics Training (18 lessons)**
+Builds and programs a robot car from the box: mechanical build of both decks, motor control with the L298N driver, speed control, calibrating distance and speed, calibrating turn angles with linear regression, IR remote control, ultrasonic distance sensing, and obstacle avoidance.
+- Full ordered list: https://classcentral.com/classroom/youtube-introduction-to-robotics-and-robots-for-beginners-tutorial-46791
+- Lesson index with code: https://toptechboy.com/?p=1877
+
+**Parts:** an Arduino starter kit for Step 1, then the Elegoo Smart Robot Car kit for Step 2. Paul uses version 3.0 of the car; the kit sold now is version 4.0, so a few mechanical steps will differ. Check Amazon India prices before buying.
+**Your twist:** after lesson 18, add one feature he did not cover (line following, a phone app, a gripper) and document it.
+**Rating:** 9/10 for completeness
+
+### Follow-on build: self-balancing robot
 
 **Video:** Build a Self-Balancing Robot with Arduino for Beginners, Rachel De Barros
 https://www.youtube.com/watch?v=eud5v0AUQew
@@ -121,9 +140,34 @@ https://www.youtube.com/watch?v=eud5v0AUQew
 
 ---
 
+## Part 4: Bionic hand controlled by your own muscle signals
+
+**Tutorial:** Controlling Prosthetic Hand (cardboard version) Using EMG Sensor, Upside Down Labs (New Delhi)
+https://www.instructables.com/Controlling-Prosthetic-Hand-cardboard-Version-Usin
+
+**What it is:** a cardboard hand with thread tendons and straws for finger channels, pulled by a servo. Electrodes on your forearm pick up muscle signals (EMG), the Muscle BioAmp Shield amplifies and filters them, and the Arduino moves the hand when you flex. This is the same principle real myoelectric prosthetic hands use.
+**Why it stands out:** it touches biology, electronics and mechanics at once, and the kit maker says it teaches instrumentation amplifiers, active band-pass filtering, soldering and programming.
+**What it covers:** building the cardboard hand, assembling the shield (separate soldering video if you buy the DIY kit), placing electrodes, the Arduino code, and controlling the hand.
+
+**Parts:**
+- Muscle BioAmp Shield kit (Upside Down Labs store or Amazon India)
+- Arduino Uno
+- Servo motor
+- BioAmp cable, gel electrodes, skin prep gel, wet wipe
+- Cardboard, 5 straws, thick thread, a pencil, glue gun
+
+**Safety:** keep the laptop unplugged from its charger, running on battery, whenever electrodes are on your skin. Never connect anything on your body to mains power. This is an educational build, not a medical device.
+**Your twist:** record your EMG signal at different grip strengths and set the hand's threshold from your own data. Then upgrade to individual fingers.
+**Cheaper alternative (no EMG):** a glove with flex sensors that controls 5 servos. Low-cost version with homemade flex sensors and a foam hand: https://www.instructables.com/Arduino-Make-a-Robotic-Hand-Low-Cost
+**Rating:** 9/10 for uniqueness
+
+---
+
 ## Suggested plan
-1. Start the copper solar cell and the crystal radio (cheapest, fastest, most semiconductor-focused).
-2. Do the chip design in Wokwi in parallel (free).
-3. Build the self-balancing robot as your mechatronics piece.
-4. Start the 8-bit computer clock module and add modules as money allows.
-5. Write up each project properly before the application window opens.
+1. Start Paul McWhorter's Arduino Tutorials now. Everything else gets easier after it.
+2. In parallel, do the copper solar cell and the crystal radio (cheapest, most semiconductor-focused).
+3. Do the chip design in Wokwi (free).
+4. After about lesson 30 of the Arduino series, build the EMG bionic hand.
+5. Finish the Robotics Training series, then the self-balancing robot.
+6. Start the 8-bit computer clock module and add modules as money allows.
+7. Write up each project properly before the application window opens.
